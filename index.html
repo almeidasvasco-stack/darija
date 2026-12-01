@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Darija</title>
+<meta name="description" content="Personal app to learn Moroccan Darija">
+<meta name="theme-color" content="#1F5E4B">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Darija">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1 id="title">Darija</h1>
+  <div class="streak" id="streakBadge" title="Day streak">🔥 0</div>
+</header>
+<main id="view"></main>
+<nav class="tabs" id="tabs">
+  <button data-tab="today" class="on"><span>🏠</span>Today</button>
+  <button data-tab="study"><span>🃏</span>Study</button>
+  <button data-tab="practice"><span>🎧</span>Practice</button>
+  <button data-tab="words"><span>📒</span>My words</button>
+  <button data-tab="more"><span>📊</span>Progress</button>
+</nav>
+<div id="toast" class="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
