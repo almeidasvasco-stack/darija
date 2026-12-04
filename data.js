@@ -175,6 +175,28 @@ const PACKS = [
     { d: "mzuwwej", ar: "مزوج", en: "married (man)", n: "Woman: mzuwwja." },
     { d: "3ndek d-drari?", ar: "عندك الدراري؟", en: "do you have kids?" },
   ]},
+  { id: "game", name: "Pizza & corner shop", icon: "🍕", words: [
+    { d: "pizza", ar: "بيتزا", en: "pizza" },
+    { d: "l-formaj", ar: "الفرماج", en: "cheese", n: "From French 'fromage'." },
+    { d: "t-tun", ar: "التون", en: "tuna" },
+    { d: "z-zitun", ar: "الزيتون", en: "olives" },
+    { d: "l-bsla", ar: "البصلة", en: "onion" },
+    { d: "l-felfla", ar: "الفلفلة", en: "pepper (vegetable)" },
+    { d: "l-kefta", ar: "الكفتة", en: "minced meat (kefta)" },
+    { d: "bghit pizza b...", ar: "بغيت بيتزا ب", en: "I want a pizza with..." },
+    { d: "b", ar: "ب", en: "with (b l-formaj = with cheese)" },
+    { d: "bla", ar: "بلا", en: "without" },
+    { d: "khobza", ar: "خبزة", en: "a loaf of bread" },
+    { d: "9er3a d lma", ar: "قرعة د الما", en: "a bottle of water" },
+    { d: "ha", ar: "ها", en: "here you go / here is" },
+    { d: "l-baqi", ar: "الباقي", en: "the change (money back) / the rest" },
+    { d: "ha l-baqi dyalek", ar: "ها الباقي ديالك", en: "here's your change" },
+    { d: "dyali", ar: "ديالي", en: "mine / my" },
+    { d: "tlatin", ar: "تلاتين", en: "30 (thirty)" },
+    { d: "rb3in", ar: "ربعين", en: "40 (forty)" },
+    { d: "khmstash", ar: "خمسطاش", en: "15 (fifteen)" },
+    { d: "khamsa w 3eshrin", ar: "خمسة و عشرين", en: "25 (twenty-five)" },
+  ]},
 ];
 
 // The hard sounds drill.

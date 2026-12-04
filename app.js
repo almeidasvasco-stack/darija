@@ -1,6 +1,6 @@
 /* Darija learning app – v1. All data stays on this device (localStorage). */
 "use strict";
-const APP_VERSION = "1.1.0";
+const APP_VERSION = "1.2.0";
 const KEY = "darija.v1";
 
 // ---------- words ----------
@@ -9,7 +9,7 @@ PACKS.forEach(p => p.words.forEach(w => { w.id = p.id + ":" + w.d; w.pack = p.id
 const BY_ID = Object.fromEntries(WORDS.map(w => [w.id, w]));
 
 // ---------- state ----------
-const DEFAULTS = { cards: {}, days: {}, settings: { goal: 20, newPerDay: 10, dir: "d2e", showAr: true, claudeUrl: "" }, selPacks: [] };
+const DEFAULTS = { cards: {}, days: {}, game: { coins: 0, served: 0, best: {} }, settings: { goal: 20, newPerDay: 10, dir: "d2e", showAr: true, claudeUrl: "" }, selPacks: [] };
 let S = load();
 function load() {
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) return { ...DEFAULTS, ...s, settings: { ...DEFAULTS.settings, ...s.settings } }; } catch (e) {}
@@ -118,7 +118,8 @@ function show(t) {
   tab = t;
   document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
   window.scrollTo(0, 0);
-  ({ today: vToday, study: vStudy, practice: vPractice, words: vWords, more: vMore })[t]();
+  if (typeof stopGameTimers === "function") stopGameTimers();
+  ({ today: vToday, study: vStudy, practice: vPractice, games: () => vTown(), words: vWords, more: vMore })[t]();
 }
 $("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) show(b.dataset.tab); });
 
@@ -258,6 +259,7 @@ function vPractice() {
       <button class="opt" id="qMeaning">📖 <b>Meaning quiz</b><br><small class="muted">See a Darija word, pick the meaning</small></button>
       <button class="opt" id="qReverse">🔁 <b>Say it in Darija</b><br><small class="muted">See the English, pick the Darija</small></button>
       <button class="opt" id="qListen">🎧 <b>Listen and choose</b><br><small class="muted">${canSpeak() ? "Hear the word, pick what it means" : "Needs an Arabic voice on this device (see below)"}</small></button>
+      <button class="opt" id="qBuild">🧱 <b>Word builder</b><br><small class="muted">Build the Darija word from letter tiles</small></button>
       <button class="opt" id="qSounds">🗣️ <b>Hard sounds drill</b><br><small class="muted">3, 7, 9, kh, gh... what they mean and how to say them</small></button>
     </div>
     ${canSpeak() ? `<p class="note">Voice: ${esc(arVoice.name)}. ${/MA/i.test(arVoice.lang) ? "A Moroccan voice 👍" : "A standard-Arabic voice, so it is only close to real Darija. On the PC, the Edge browser has real Moroccan voices."}</p>`
@@ -267,6 +269,7 @@ function vPractice() {
   $("#qReverse").onclick = () => startQuiz("reverse");
   $("#qListen").onclick = () => canSpeak() ? startQuiz("listen") : toast("No Arabic voice found on this device");
   $("#qSounds").onclick = vSounds;
+  $("#qBuild").onclick = startBuilder;
 }
 function startQuiz(mode) {
   const pool = learnedWords();
@@ -315,6 +318,65 @@ function renderQuiz() {
   if (q.answered) $("#next").onclick = () => { q.i++; q.answered = false; q.opts = null; renderQuiz(); };
   $("#quit").onclick = () => show("practice");
 }
+// ---- Word builder ----
+let build = null;
+function tilesFor(d) {
+  // phrases: one tile per word; single words: letters, keeping kh / gh / sh together
+  d = d.replace(/[?!.,…؟]/g, "").trim();
+  if (/\s/.test(d)) return d.split(/\s+/);
+  return d.match(/kh|gh|sh|./g);
+}
+function startBuilder() {
+  const pool = learnedWords();
+  if (pool.length < 4) { toast("Study at least 4 words in Flashcards first"); return; }
+  build = { items: shuffle(pool).slice(0, 8), i: 0, score: 0 };
+  newBuild(); renderBuild();
+}
+function newBuild() {
+  const w = build.items[build.i], t = tilesFor(w.d);
+  let extra = [];
+  if (t.length > 1 && !/\s/.test(w.d.trim())) extra = shuffle("abdfiklmnorstuwyz3779".split("")).slice(0, 2);
+  else if (t.length > 1) extra = shuffle(WORDS.flatMap(x => tilesFor(x.d)).filter(x => !t.includes(x) && x.length > 1)).slice(0, 2);
+  build.tiles = shuffle([...t, ...extra].map((x, k) => ({ x, k })));
+  build.placed = []; build.done = false; build.target = t;
+}
+function renderBuild() {
+  const b = build;
+  if (b.i >= b.items.length) {
+    $("#view").innerHTML = `<div class="card center"><div class="big">${b.score}/${b.items.length}</div><p>${b.score >= 6 ? "Great builder! 🧱🎉" : "Keep practising 💪"}</p>
+      <div class="row" style="justify-content:center"><button class="btn" id="again">Again</button><button class="btn alt" id="back">Back</button></div></div>`;
+    $("#again").onclick = startBuilder; $("#back").onclick = () => show("practice"); return;
+  }
+  const w = b.items[b.i], phrase = /\s/.test(w.d.trim());
+  const built = b.placed.map(k => b.tiles.find(t => t.k === k).x).join(phrase ? " " : "");
+  const correct = b.done && built === b.target.join(phrase ? " " : "");
+  $("#view").innerHTML = `
+  <div class="row muted" style="justify-content:space-between;margin-bottom:8px"><span>Word ${b.i + 1}/${b.items.length}</span><span>Score ${b.score}</span></div>
+  ${b.done ? (correct ? `<div class="verdict good">✅ Correct!</div>` : `<div class="verdict bad">❌ Not quite. It's: <b>${esc(w.d)}</b></div>`) : ""}
+  <div class="card flash">
+    <div class="muted">Build the Darija for</div>
+    <div class="en" style="font-size:24px;font-weight:700">${esc(w.en)} ${speakBtn(w.id)}</div>
+    <div class="slot">${b.placed.length ? b.placed.map(k => `<button class="tile on" data-un="${k}">${esc(b.tiles.find(t => t.k === k).x)}</button>`).join("") : `<span class="muted">tap the tiles below</span>`}</div>
+    ${b.done ? soundChips(w) + (S.settings.showAr ? `<div class="ar">${esc(w.ar)}</div>` : "") : ""}
+  </div>
+  <div class="tiles">${b.tiles.filter(t => !b.placed.includes(t.k)).map(t => `<button class="tile" data-t="${t.k}">${esc(t.x)}</button>`).join("")}</div>
+  <div class="row" style="margin-top:14px;justify-content:center">
+    ${b.done ? `<button class="btn" id="next">Next</button>` : `<button class="btn" id="check" ${b.placed.length ? "" : "disabled"}>Check</button><button class="btn alt small" id="hint">Hint</button>`}
+    <button class="btn alt small" id="quit">Stop</button></div>`;
+  if (!b.done) {
+    document.querySelectorAll("[data-t]").forEach(x => x.onclick = () => { b.placed.push(+x.dataset.t); renderBuild(); });
+    document.querySelectorAll("[data-un]").forEach(x => x.onclick = () => { b.placed = b.placed.filter(k => k !== +x.dataset.un); renderBuild(); });
+    $("#check").onclick = () => { b.done = true; const ok = b.placed.map(k => b.tiles.find(t => t.k === k).x).join(phrase ? " " : "") === b.target.join(phrase ? " " : ""); if (ok) b.score++; addActivity(false); renderBuild(); speak(w, true); };
+    $("#hint").onclick = () => { // place the next correct tile
+      const need = b.target[b.placed.length]; if (need == null) return;
+      const ok = b.placed.every((k, n) => b.tiles.find(t => t.k === k).x === b.target[n]);
+      if (!ok) { b.placed = []; toast("Started again from the first tile"); }
+      const t = b.tiles.find(t => t.x === b.target[b.placed.length] && !b.placed.includes(t.k)); if (t) b.placed.push(t.k); renderBuild();
+    };
+  } else $("#next").onclick = () => { b.i++; if (b.i < b.items.length) newBuild(); renderBuild(); };
+  $("#quit").onclick = () => show("practice");
+}
+
 function vSounds() {
   $("#view").innerHTML = `
   <div class="card">

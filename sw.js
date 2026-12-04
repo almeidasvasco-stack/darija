@@ -1,6 +1,6 @@
 // Bump VERSION on every release so phones and PCs pick up the new app.
-const VERSION = "darija-v1.1.0";
-const FILES = ["./", "index.html", "style.css", "app.js", "data.js", "manifest.webmanifest",
+const VERSION = "darija-v1.2.0";
+const FILES = ["./", "index.html", "style.css", "app.js", "data.js", "games.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-512-maskable.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
