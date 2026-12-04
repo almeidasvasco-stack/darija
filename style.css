@@ -118,3 +118,17 @@ pre.instr{white-space:pre-wrap;font-size:13px;background:var(--bg);padding:10px;
 .coins{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
 .coin{width:54px;height:54px;border-radius:50%;border:3px solid #a8892e;background:radial-gradient(#f3d77a,#d4af37);font-weight:800;font-size:17px;color:#4a3a00;cursor:pointer}
 .coin.note{width:70px;height:42px;border-radius:6px;border-color:#2e6b4f;background:linear-gradient(135deg,#8fd1ae,#4f9e78);color:#0f3a26}
+.road{position:relative;height:56px;background:linear-gradient(#777 0 0) center/100% 4px no-repeat,#8a8a8a;border-radius:10px;margin:8px 0 12px;background-color:#6d6d6d}
+.road .car{position:absolute;top:10px;font-size:30px;transition:left .5s;transform:scaleX(-1)}
+.road .flag{position:absolute;right:8px;top:10px;font-size:30px}
+.dirs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dir{font-size:34px;padding:10px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}
+.dir.right{border-color:var(--ok);background:rgba(46,125,79,.15)}.dir.wrong{border-color:var(--bad);background:rgba(179,38,30,.12)}
+.vhud{display:flex;justify-content:space-between;gap:8px;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:8px}
+.vwrap{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.vwrap canvas{display:block;width:100%;touch-action:manipulation}
+.vact{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);box-shadow:0 4px 14px rgba(0,0,0,.25);white-space:nowrap}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center;padding:12px 12px calc(76px + env(safe-area-inset-bottom))}
+.modal{background:var(--bg);border-radius:18px;padding:16px;width:100%;max-width:520px;max-height:80vh;overflow:auto}
+.modal h3{margin:4px 0 8px}
+.buyrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
