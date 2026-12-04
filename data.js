@@ -66,8 +66,8 @@ const PACKS = [
   { id: "food", name: "Food & café", icon: "🍲", words: [
     { d: "khobz", ar: "خبز", en: "bread" },
     { d: "atay", ar: "أتاي", en: "(mint) tea" },
-    { d: "qahwa", ar: "قهوة", en: "coffee", n: "Often written 9ahwa." },
-    { d: "qahwa nss nss", ar: "قهوة نص نص", en: "coffee half-half (with milk)", u: 1 },
+    { d: "9ahwa", ar: "قهوة", en: "coffee", n: "Also written qahwa." },
+    { d: "9ahwa nss nss", ar: "قهوة نص نص", en: "coffee half-half (with milk)", u: 1 },
     { d: "lma", ar: "الما", en: "water" },
     { d: "l-7lib", ar: "الحليب", en: "milk" },
     { d: "l-l7em", ar: "اللحم", en: "meat" },
@@ -100,7 +100,7 @@ const PACKS = [
     { d: "ghali", ar: "غالي", en: "expensive" },
     { d: "ghali bzaf", ar: "غالي بزاف", en: "too expensive" },
     { d: "rkhis", ar: "رخيص", en: "cheap" },
-    { d: "nqes shwiya", ar: "نقص شوية", en: "lower it a bit (the price)" },
+    { d: "n9es shwiya", ar: "نقص شوية", en: "lower it a bit (the price)" },
     { d: "akhir taman?", ar: "آخر تمن؟", en: "last / final price?" },
     { d: "bzaf", ar: "بزاف", en: "a lot / too much" },
     { d: "shwiya", ar: "شوية", en: "a little" },
@@ -126,7 +126,7 @@ const PACKS = [
     { d: "7bes hna", ar: "حبس هنا", en: "stop here" },
     { d: "hna", ar: "هنا", en: "here" },
     { d: "temma", ar: "تما", en: "there" },
-    { d: "qrib", ar: "قريب", en: "near" },
+    { d: "9rib", ar: "قريب", en: "near" },
     { d: "b3id", ar: "بعيد", en: "far" },
     { d: "b-shwiya", ar: "بشوية", en: "slowly" },
     { d: "dghya", ar: "دغيا", en: "quickly" },
@@ -179,11 +179,12 @@ const PACKS = [
 
 // The hard sounds drill.
 const SOUNDS = [
-  { sym: "3", ar: "ع", name: "3ayn", how: "Squeeze the throat as if gagging slightly, then voice it. A tight, deep 'a'.", ex: ["3afak", "3ashra", "b3id"] },
-  { sym: "7", ar: "ح", name: "7a", how: "A strong breathy 'h' from the throat, like breathing on glasses but tighter. No scraping.", ex: ["l-7ut", "l-7lib", "sh7al"] },
-  { sym: "kh", ar: "خ", name: "kha", n: "Sometimes written 5", how: "Scrape at the back of the mouth, like Spanish 'j' (jota) or German 'ach'.", ex: ["khobz", "khuya", "l-khir"] },
-  { sym: "gh", ar: "غ", name: "ghayn", n: "Sometimes written 8", how: "Like a French/Portuguese guttural 'r' (Paris 'r'), voiced and gargled.", ex: ["ghali", "bghit", "sghir"] },
-  { sym: "q", ar: "ق", name: "qaf", n: "Often written 9", how: "A 'k' made much further back, at the uvula. Short and dry.", ex: ["qahwa", "qrib", "nqes"] },
-  { sym: "2", ar: "ء", name: "hamza", how: "A short stop in the throat, like the break in 'uh-oh'.", ex: ["insha2allah", "l-3a2ila"] },
-  { sym: "h", ar: "ه", name: "ha", how: "A normal soft English 'h'. Compare with 7, which is much stronger.", ex: ["hna", "hada", "howa"] },
+  { sym: "3", ar: "ع", name: "3ayn", short: "tight throat 'a'", how: "Squeeze the throat as if gagging slightly, then voice it. A tight, deep 'a'.", ex: ["3afak", "3ashra", "b3id"] },
+  { sym: "7", ar: "ح", name: "7a", short: "strong breathy h", how: "A strong breathy 'h' from the throat, like breathing on glasses but tighter. No scraping.", ex: ["l-7ut", "l-7lib", "sh7al"] },
+  { sym: "9", ar: "ق", name: "qaf", n: "also written q", short: "deep k from the throat", how: "A 'k' made much further back, at the uvula. Short and dry.", ex: ["9ahwa", "9rib", "n9es shwiya"] },
+  { sym: "kh", ar: "خ", name: "kha", n: "sometimes written 5", short: "like Spanish 'j' / German 'ach'", how: "Scrape at the back of the mouth, like Spanish 'j' (jota) or German 'ach'.", ex: ["khobz", "khuya", "khamsa"] },
+  { sym: "gh", ar: "غ", name: "ghayn", n: "sometimes written 8", short: "like the French/Portuguese 'r' of Paris", how: "Like a French guttural 'r' (Paris 'r'), voiced and gargled.", ex: ["ghali", "bghit", "sghir"] },
+  { sym: "2", ar: "ء", name: "hamza", short: "tiny stop, like 'uh-oh'", how: "A short stop in the throat, like the break in 'uh-oh'.", ex: ["insha2allah", "l-3a2ila"] },
+  { sym: "sh", ar: "ش", name: "shin", short: "like 'ch' in Portuguese 'chave'", how: "Like English 'sh' or Portuguese 'ch' (chave).", ex: ["shukran", "shwiya"] },
+  { sym: "h", ar: "ه", name: "ha", short: "soft English h", how: "A normal soft English 'h'. Compare with 7, which is much stronger.", ex: ["hna", "hada", "howa"] },
 ];

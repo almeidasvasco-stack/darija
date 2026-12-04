@@ -1,5 +1,5 @@
 // Bump VERSION on every release so phones and PCs pick up the new app.
-const VERSION = "darija-v1.0.0";
+const VERSION = "darija-v1.1.0";
 const FILES = ["./", "index.html", "style.css", "app.js", "data.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-512-maskable.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", e => {

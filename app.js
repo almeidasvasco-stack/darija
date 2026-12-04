@@ -1,6 +1,6 @@
 /* Darija learning app – v1. All data stays on this device (localStorage). */
 "use strict";
-const APP_VERSION = "1.0.0";
+const APP_VERSION = "1.1.0";
 const KEY = "darija.v1";
 
 // ---------- words ----------
@@ -15,6 +15,9 @@ function load() {
   try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) return { ...DEFAULTS, ...s, settings: { ...DEFAULTS.settings, ...s.settings } }; } catch (e) {}
   return JSON.parse(JSON.stringify(DEFAULTS));
 }
+// words whose spelling changed in v1.1 (keep their progress)
+const RENAMED = { "food:qahwa": "food:9ahwa", "food:qahwa nss nss": "food:9ahwa nss nss", "souk:nqes shwiya": "souk:n9es shwiya", "taxi:qrib": "taxi:9rib" };
+for (const [a, b] of Object.entries(RENAMED)) if (S.cards[a] && !S.cards[b]) { S.cards[b] = S.cards[a]; delete S.cards[a]; }
 function save() { localStorage.setItem(KEY, JSON.stringify(S)); }
 
 // ---------- dates ----------
@@ -81,8 +84,8 @@ function pickVoice() {
 }
 if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 function canSpeak() { return !!arVoice; }
-function speak(w) {
-  if (!canSpeak()) { toast("No Arabic voice on this device yet"); return; }
+function speak(w, quiet) {
+  if (!canSpeak()) { if (!quiet) toast("No Arabic voice on this device yet"); return; }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(w.ar.replace(/[؟?…\.]/g, ""));
   u.voice = arVoice; u.lang = arVoice.lang; u.rate = 0.8; speechSynthesis.speak(u);
@@ -125,9 +128,20 @@ document.addEventListener("click", e => {
   const a = e.target.closest("[data-ask]"); if (a) { askClaude(wordQuestion(BY_ID[a.dataset.ask])); return; }
 });
 
+// Which special sounds does a word contain? (3, 7, 9, 2, kh, gh, sh)
+function soundsIn(d) {
+  const found = [], t = d.toLowerCase();
+  for (const s of SOUNDS) { if (s.sym === "h") continue; if (t.includes(s.sym) && !found.includes(s)) found.push(s); }
+  return found;
+}
+function soundChips(w) {
+  const f = soundsIn(w.d); if (!f.length) return "";
+  return `<div class="chips">${f.map(s => `<span class="chip"><b>${esc(s.sym)}</b> <span class="arc">${s.ar}</span> ${esc(s.short)}</span>`).join("")}</div>`;
+}
 function wordBlock(w, opts = {}) {
   return `<div class="big">${esc(w.d)} ${speakBtn(w.id)}</div>` +
     (S.settings.showAr ? `<div class="ar">${esc(w.ar)}</div>` : "") +
+    soundChips(w) +
     (opts.hideEn ? "" : `<div class="en">${esc(w.en)}</div>`) +
     (w.n && !opts.hideEn ? `<div class="note">${esc(w.n)}</div>` : "") +
     (w.u && !opts.hideEn ? `<div class="warn">⚠️ Double-check this one</div>` : "");
@@ -225,7 +239,7 @@ function renderCard() {
     <div class="row" style="margin-top:12px;justify-content:center">${askBtn(w.id)}<button class="btn alt small" id="quit">Stop</button></div>`
     : `<button class="btn block" id="flip">Show answer</button>
        <div class="row" style="margin-top:12px;justify-content:center"><button class="btn alt small" id="quit">Stop</button></div>`}`;
-  if (!session.flipped) { $("#flip").onclick = () => { session.flipped = true; renderCard(); }; if (dir === "d2e" && canSpeak()) speak(w); }
+  if (!session.flipped) { $("#flip").onclick = () => { session.flipped = true; renderCard(); speak(w, true); }; if (dir === "d2e" && canSpeak()) speak(w); }
   else document.querySelectorAll("[data-g]").forEach(b => b.onclick = () => {
     const g = +b.dataset.g; grade(w.id, g); session.queue.shift(); session.done++;
     if (g === 0) session.queue.splice(Math.min(3, session.queue.length), 0, w.id);  // see it again soon
@@ -244,10 +258,10 @@ function vPractice() {
       <button class="opt" id="qMeaning">📖 <b>Meaning quiz</b><br><small class="muted">See a Darija word, pick the meaning</small></button>
       <button class="opt" id="qReverse">🔁 <b>Say it in Darija</b><br><small class="muted">See the English, pick the Darija</small></button>
       <button class="opt" id="qListen">🎧 <b>Listen and choose</b><br><small class="muted">${canSpeak() ? "Hear the word, pick what it means" : "Needs an Arabic voice on this device (see below)"}</small></button>
-      <button class="opt" id="qSounds">🗣️ <b>Hard sounds drill</b><br><small class="muted">3, 7, kh, gh, q... what they mean and how to say them</small></button>
+      <button class="opt" id="qSounds">🗣️ <b>Hard sounds drill</b><br><small class="muted">3, 7, 9, kh, gh... what they mean and how to say them</small></button>
     </div>
-    ${canSpeak() ? `<p class="note">The voice is your device's standard-Arabic voice, so pronunciation is only close to real Darija. Real Moroccan voices come in a later version.</p>`
-      : `<p class="note">To enable listening: on iPhone, Settings › Accessibility › Spoken Content › Voices › Arabic. On Windows, Settings › Time & language › Speech › Add voices › Arabic.</p>`}
+    ${canSpeak() ? `<p class="note">Voice: ${esc(arVoice.name)}. ${/MA/i.test(arVoice.lang) ? "A Moroccan voice 👍" : "A standard-Arabic voice, so it is only close to real Darija. On the PC, the Edge browser has real Moroccan voices."}</p>`
+      : `<p class="note">To enable listening: on iPhone, Settings › Accessibility › Spoken Content › Voices › Arabic. On the PC, use the app in Microsoft Edge, which has Moroccan voices built in.</p>`}
   </div>`;
   $("#qMeaning").onclick = () => startQuiz("meaning");
   $("#qReverse").onclick = () => startQuiz("reverse");
@@ -255,9 +269,20 @@ function vPractice() {
   $("#qSounds").onclick = vSounds;
 }
 function startQuiz(mode) {
-  let pool = learnedWords(); if (pool.length < 8) pool = WORDS;
+  const pool = learnedWords();
+  if (pool.length < 4) { toast("Study at least 4 words in Flashcards first, then the quiz uses only those"); return; }
   quiz = { mode, items: shuffle(pool).slice(0, 10), i: 0, score: 0, answered: false };
   renderQuiz();
+}
+// Wrong answers that look like the right one: words you studied, same theme first, similar length.
+function distractors(w) {
+  const ok = x => x.id !== w.id && x.en !== w.en && x.d !== w.d;
+  const studied = learnedWords().filter(ok), samePack = studied.filter(x => x.pack === w.pack);
+  const close = a => a.sort((x, y) => Math.abs(x.d.length - w.d.length) - Math.abs(y.d.length - w.d.length) + (Math.random() - 0.5) * 3);
+  let pick = close(shuffle(samePack)).slice(0, 3);
+  if (pick.length < 3) pick = pick.concat(close(shuffle(studied.filter(x => !pick.includes(x)))).slice(0, 3 - pick.length));
+  if (pick.length < 3) pick = pick.concat(shuffle(WORDS.filter(x => ok(x) && x.pack === w.pack && !pick.includes(x))).slice(0, 3 - pick.length));
+  return pick;
 }
 function renderQuiz() {
   const q = quiz;
@@ -268,8 +293,7 @@ function renderQuiz() {
   }
   const w = q.items[q.i];
   if (!q.opts) {
-    const others = shuffle(WORDS.filter(x => x.id !== w.id && x.en !== w.en)).slice(0, 3);
-    q.opts = shuffle([w, ...others]);
+    q.opts = shuffle([w, ...distractors(w)]);
   }
   const label = x => q.mode === "reverse" ? x.d : x.en;
   const prompt = q.mode === "meaning" ? wordBlock(w, { hideEn: true })
@@ -277,15 +301,18 @@ function renderQuiz() {
     : `<div class="center"><button class="btn terra" data-speak="${esc(w.id)}" style="font-size:22px">🔊 Play again</button></div>`;
   $("#view").innerHTML = `
   <div class="row muted" style="justify-content:space-between;margin-bottom:8px"><span>Question ${q.i + 1}/${q.items.length}</span><span>Score ${q.score}</span></div>
-  <div class="card flash">${prompt}${q.answered ? `<hr><div class="big" style="font-size:22px">${esc(w.d)}</div><div class="en">${esc(w.en)}</div>${w.n ? `<div class="note">${esc(w.n)}</div>` : ""}<div class="row" style="justify-content:center;margin-top:10px">${askBtn(w.id)}</div>` : ""}</div>
-  <div class="opts">${q.opts.map((o, k) => `<button class="opt ${q.answered ? (o.id === w.id ? "right" : (k === q.pick ? "wrong" : "")) : ""}" data-k="${k}">${esc(label(o))}</button>`).join("")}</div>
+  ${q.answered ? (q.opts[q.pick].id === w.id ? `<div class="verdict good">✅ Correct!</div>` : `<div class="verdict bad">❌ Not quite. The answer is: <b>${esc(label(w))}</b></div>`) : ""}
+  <div class="card flash">${prompt}${q.answered ? `<hr><div class="big" style="font-size:22px">${esc(w.d)} ${speakBtn(w.id)}</div>${soundChips(w)}<div class="en">${esc(w.en)}</div>${w.n ? `<div class="note">${esc(w.n)}</div>` : ""}<div class="row" style="justify-content:center;margin-top:10px">${askBtn(w.id)}</div>` : ""}</div>
+  <div class="opts">${q.opts.map((o, k) => `<div class="optrow"><button class="opt ${q.answered ? (o.id === w.id ? "right" : (k === q.pick ? "wrong" : "")) : ""}" data-k="${k}">${q.answered && o.id === w.id ? "✅ " : q.answered && k === q.pick ? "❌ " : ""}${esc(label(o))}${q.answered && q.mode !== "reverse" ? `<small class="muted"> · ${esc(o.d)}</small>` : ""}</button>${(q.mode === "reverse" || q.answered) && canSpeak() ? `<button class="icon-btn" data-speak="${esc(o.id)}" title="Listen">🔊</button>` : ""}</div>`).join("")}</div>
+  ${q.mode === "reverse" && !q.answered && canSpeak() ? `<p class="note center">Tap 🔊 to hear a choice before you answer.</p>` : ""}
   <div class="row" style="margin-top:12px;justify-content:center">${q.answered ? `<button class="btn" id="next">Next</button>` : ""}<button class="btn alt small" id="quit">Stop</button></div>`;
   if (q.mode === "listen" && !q.answered) speak(w);
   if (!q.answered) document.querySelectorAll("[data-k]").forEach(b => b.onclick = () => {
     q.pick = +b.dataset.k; q.answered = true; if (q.opts[q.pick].id === w.id) q.score++;
-    addActivity(false); renderQuiz();
+    addActivity(false); renderQuiz(); speak(w, true);
   });
-  else $("#next").onclick = () => { q.i++; q.answered = false; q.opts = null; renderQuiz(); };
+  else { document.querySelectorAll("[data-k]").forEach(b => b.onclick = () => speak(q.opts[+b.dataset.k], true)); }
+  if (q.answered) $("#next").onclick = () => { q.i++; q.answered = false; q.opts = null; renderQuiz(); };
   $("#quit").onclick = () => show("practice");
 }
 function vSounds() {
