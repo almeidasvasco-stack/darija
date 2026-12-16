@@ -1,7 +1,9 @@
 // Bump VERSION on every release so phones and PCs pick up the new app.
-const VERSION = "darija-v1.3.0";
-const FILES = ["./", "index.html", "style.css", "app.js", "data.js", "games.js", "village.js", "manifest.webmanifest",
+const VERSION = "darija-v1.4.0";
+const FILES = ["./", "index.html", "style.css", "app.js", "data.js", "games.js", "village.js", "audio/clips.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-512-maskable.png", "icons/apple-touch-icon.png"];
+// Recorded word clips are listed in audio/clips.js; cache them too so they play offline.
+try { importScripts("audio/clips.js"); FILES.push(...Object.values(AUDIO)); } catch (e) {}
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
 });

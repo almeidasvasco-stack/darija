@@ -1,6 +1,6 @@
 /* Darija learning app – v1. All data stays on this device (localStorage). */
 "use strict";
-const APP_VERSION = "1.3.0";
+const APP_VERSION = "1.4.0";
 const KEY = "darija.v1";
 
 // ---------- words ----------
@@ -76,17 +76,32 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 function learnedWords() { return WORDS.filter(w => S.cards[w.id] && S.cards[w.id].learned); }
 function dueCount() { const t = dayStr(); return Object.entries(S.cards).filter(([id, c]) => BY_ID[id] && c.due <= t).length; }
 
-// ---------- speech (built-in voice; standard Arabic, so only approximate for Darija) ----------
+// ---------- speech ----------
+// Recorded clips (audio/clips.js, AUDIO = { wordId: "audio/file.mp3" }) play first.
+// Words without a clip fall back to the device's built-in Arabic voice, which is only approximate for Darija.
+const CLIPS = (typeof AUDIO === "object" && AUDIO) || {};
 let arVoice = null;
 function pickVoice() {
   const vs = speechSynthesis ? speechSynthesis.getVoices() : [];
   arVoice = vs.find(v => /^ar[-_]MA/i.test(v.lang)) || vs.find(v => /^ar/i.test(v.lang)) || null;
 }
 if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-function canSpeak() { return !!arVoice; }
+const hasClips = () => Object.keys(CLIPS).length > 0;
+function canSpeak() { return !!arVoice || hasClips(); }
+let player = null;
 function speak(w, quiet) {
-  if (!canSpeak()) { if (!quiet) toast("No Arabic voice on this device yet"); return; }
-  speechSynthesis.cancel();
+  if (!w) return;
+  if (player) { player.pause(); player = null; }
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (CLIPS[w.id]) {
+    player = new Audio(CLIPS[w.id]);
+    player.play().catch(() => robotSpeak(w, quiet));
+    return;
+  }
+  robotSpeak(w, quiet);
+}
+function robotSpeak(w, quiet) {
+  if (!arVoice) { if (!quiet) toast("No recording for this word yet"); return; }
   const u = new SpeechSynthesisUtterance(w.ar.replace(/[؟?…\.]/g, ""));
   u.voice = arVoice; u.lang = arVoice.lang; u.rate = 0.8; speechSynthesis.speak(u);
 }
@@ -262,7 +277,8 @@ function vPractice() {
       <button class="opt" id="qBuild">🧱 <b>Word builder</b><br><small class="muted">Build the Darija word from letter tiles</small></button>
       <button class="opt" id="qSounds">🗣️ <b>Hard sounds drill</b><br><small class="muted">3, 7, 9, kh, gh... what they mean and how to say them</small></button>
     </div>
-    ${canSpeak() ? `<p class="note">Voice: ${esc(arVoice.name)}. ${/MA/i.test(arVoice.lang) ? "A Moroccan voice 👍" : "A standard-Arabic voice, so it is only close to real Darija. On the PC, the Edge browser has real Moroccan voices."}</p>`
+    ${hasClips() ? `<p class="note">Words play recorded Darija clips (${Object.keys(CLIPS).length} of ${WORDS.length} words)${arVoice ? "; the rest use this device's voice" : ""}.</p>`
+      : canSpeak() ? `<p class="note">Voice: ${esc(arVoice.name)}. ${/MA/i.test(arVoice.lang) ? "A Moroccan voice 👍" : "A standard-Arabic voice, so it is only close to real Darija. On the PC, the Edge browser has real Moroccan voices."}</p>`
       : `<p class="note">To enable listening: on iPhone, Settings › Accessibility › Spoken Content › Voices › Arabic. On the PC, use the app in Microsoft Edge, which has Moroccan voices built in.</p>`}
   </div>`;
   $("#qMeaning").onclick = () => startQuiz("meaning");
@@ -274,7 +290,10 @@ function vPractice() {
 function startQuiz(mode) {
   const pool = learnedWords();
   if (pool.length < 4) { toast("Study at least 4 words in Flashcards first, then the quiz uses only those"); return; }
-  quiz = { mode, items: shuffle(pool).slice(0, 10), i: 0, score: 0, answered: false };
+  // Without a device voice, the listening quiz can only ask words that have a recorded clip.
+  const items = mode === "listen" && !arVoice ? pool.filter(w => CLIPS[w.id]) : pool;
+  if (!items.length) { toast("None of your studied words has a recording yet"); return; }
+  quiz = { mode, items: shuffle(items).slice(0, 10), i: 0, score: 0, answered: false };
   renderQuiz();
 }
 // Wrong answers that look like the right one: words you studied, same theme first, similar length.
