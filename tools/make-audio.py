@@ -40,6 +40,7 @@ def main():
     ap.add_argument("--voice", default=DEFAULT_VOICE)
     ap.add_argument("--model", default=DEFAULT_MODEL)
     ap.add_argument("--only", help="only this pack id")
+    ap.add_argument("--limit", type=int, help="make at most this many clips")
     ap.add_argument("--redo", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -48,11 +49,14 @@ def main():
         sys.exit("Set ELEVENLABS_API_KEY first.")
     words = load_words()
     todo = [w for w in words if (not a.only or w["pack"] == a.only)]
-    chars = 0
+    chars = 0; made = 0
     for w in todo:
         path = os.path.join(ROOT, clip_name(w))
         if os.path.exists(path) and not a.redo:
             continue
+        if a.limit is not None and made >= a.limit:
+            break
+        made += 1
         text = spoken_text(w); chars += len(text)
         if a.dry_run:
             print("would make", clip_name(w), text); continue
