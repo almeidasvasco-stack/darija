@@ -10,7 +10,8 @@ costs credits for new or changed words. Words are read from data.js.
 import argparse, hashlib, json, os, re, subprocess, sys, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_VOICE = "OfGMGmhShO8iL9jCkXy8"  # "Ghizlane", a Moroccan Darija voice in the ElevenLabs voice library
+DEFAULT_VOICE = "EXAVITQu4vr4xnSDxMaL"  # "Sarah", a free ElevenLabs voice; approved by a Darija speaker (2026-12-16)
+# Moroccan library voice "Ghizlane" (OfGMGmhShO8iL9jCkXy8) needs a paid plan for API use.
 DEFAULT_MODEL = "eleven_v3"
 
 def load_words():
