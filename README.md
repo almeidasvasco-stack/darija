@@ -12,6 +12,7 @@ A daily session of 10 to 45 minutes: recall what is about to be forgotten, meet 
 
 - `js/content.js`: the course. 14 units with words, a pattern, a dialogue and a speaking task, plus the ear-training pairs.
 - `js/srs.js` scheduling, `js/store.js` saved progress and session data, `js/session.js` the study screens, `js/views.js` the five tabs, `js/audio.js` playback and recording, `js/ui.js` shared pieces.
+- `js/talk.js`: spoken conversations. The browser connects straight to Google's Gemini Live with a key the learner pastes in; the key is kept in that browser's `localStorage` under `darija.google` and is never in the code or the backup. The learner taps to start and stop each turn, so pauses don't cut them off. Afterwards a text model listens to the recorded turns and returns corrections, which feed the next conversation.
 - `audio/`: one clip per text and voice. `clips.js` is generated.
 - `CLAUDE-PROJECT-INSTRUCTIONS.md`: text to paste into the "Darija Tutor" Claude project.
 

@@ -1,6 +1,6 @@
 // Course index, saved progress, dates and the learning model.
 "use strict";
-const APP_VERSION = "2.0.0";
+const APP_VERSION = "2.1.0";
 const KEY = "darija.v2", OLD_KEY = "darija.v1";
 
 // ---------- course ----------
@@ -22,8 +22,8 @@ function daysBetween(a, b) { return Math.round((toDate(b) - toDate(a)) / 864e5);
 // ---------- state ----------
 // cards[id] = { seen, L: memory, S: memory }   L = understand it by ear, S = say it from English
 // memory    = { s, d, due, last, n, miss }
-const DEFAULTS = { v: 2, cards: {}, days: {}, pat: {}, ear: {}, dlg: {}, sprint: {}, check: {}, session: null,
-  settings: { minutes: 20, showAr: true, claudeUrl: "", theme: "auto", mic: true } };
+const DEFAULTS = { v: 2, cards: {}, days: {}, pat: {}, ear: {}, dlg: {}, sprint: {}, check: {}, talks: [], session: null,
+  settings: { minutes: 20, showAr: true, claudeUrl: "", theme: "auto", mic: true, nti: false } };
 const RENAMED = { "qahwa": "9ahwa", "qahwa nss nss": "9ahwa nss nss", "nqes shwiya": "n9es shwiya", "qrib": "9rib", "z-zenqa": "z-zen9a" };
 const fill = s => ({ ...structuredClone(DEFAULTS), ...s, settings: { ...DEFAULTS.settings, ...(s.settings || {}) } });
 

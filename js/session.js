@@ -2,7 +2,7 @@
 // A step is { k: kind, ph: phase, ... }. Kinds: rev, new, chk, rule, drill, build, ear, mc, dlg, sprint.
 const PHASES = {
   recall: { name: "Recall", icon: "repeat" }, fresh: { name: "New words", icon: "plus" }, pattern: { name: "Pattern", icon: "grammar" },
-  ear: { name: "Ear training", icon: "ear" }, dialogue: { name: "Dialogue", icon: "talk" }, sprint: { name: "Speaking sprint", icon: "clock" },
+  ear: { name: "Ear training", icon: "ear" }, dialogue: { name: "Dialogue", icon: "talk" }, sprint: { name: "Speaking sprint", icon: "clock" }, talk: { name: "Conversation", icon: "talk" },
 };
 const LENGTHS = {   // minutes: what fits
   10: { rev: 25, fresh: 4, drill: 4, ear: 5, extra: 0 }, 20: { rev: 45, fresh: 7, drill: 6, ear: 8, extra: 1 },
@@ -69,11 +69,11 @@ function startPractice(steps, title, onEnd) { if (!steps.length) return toast("N
 function openRun() { document.body.classList.add("running"); $("#run").classList.add("on"); history.pushState({ run: 1 }, ""); renderStep(); }
 function closeRun(viaBack) {
   if (!R) return;
-  clock(); persist(); clearInterval(tick); Sound.stop(); Mic.stop(); Mic.clear(); R = null; keys = {};
+  clock(); persist(); clearInterval(tick); stopTalk(); Sound.stop(); Mic.stop(); Mic.clear(); R = null; keys = {};
   document.body.classList.remove("running"); $("#run").classList.remove("on"); if (!viaBack && history.state?.run) history.back(); show(tab);
 }
 window.addEventListener("popstate", () => closeRun(true));
-function clock() { if (stepStart && R) { const s = (Date.now() - stepStart) / 1000, cap = R.steps[R.i]?.k === "dlg" || R.steps[R.i]?.k === "sprint" ? 90 : 60; addTime(Math.min(cap, s)); R.sec += Math.min(cap, s); } stepStart = Date.now(); }
+function clock() { if (stepStart && R) { const s = (Date.now() - stepStart) / 1000, cap = ["dlg", "sprint", "talk"].includes(R.steps[R.i]?.k) ? 90 : 60; addTime(Math.min(cap, s)); R.sec += Math.min(cap, s); } stepStart = Date.now(); }
 function persist() { if (R?.daily && S.session) { const { steps, i, ok, n, missed, fresh, sec } = R; Object.assign(S.session, { steps, i, ok, n, missed, fresh, sec }); } save(); }
 function nextStep() { clock(); Sound.stop(); clearInterval(tick); if (Mic.on) Mic.stop(); Mic.clear(); R.i++; persist(); renderStep(); }
 function result(ok) { R.n++; if (ok) R.ok++; }
@@ -93,7 +93,7 @@ function renderTop() {
 function renderStep() {
   if (R.i >= R.steps.length) return finish();
   renderTop(); stepStart = Date.now();
-  const s = R.steps[R.i]; ({ rev: stepRecall, chk: stepRecall, new: stepNew, rule: stepRule, drill: stepDrill, build: stepBuild, ear: stepEar, mc: stepChoice, dlg: stepDialogue, sprint: stepSprint })[s.k](s);
+  const s = R.steps[R.i]; ({ rev: stepRecall, chk: stepRecall, new: stepNew, rule: stepRule, drill: stepDrill, build: stepBuild, ear: stepEar, mc: stepChoice, dlg: stepDialogue, sprint: stepSprint, talk: stepTalk })[s.k](s);
 }
 document.addEventListener("keydown", e => {
   if (!R || e.metaKey || e.ctrlKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
@@ -341,8 +341,8 @@ function finish() {
   draw(`<h1>${r.daily ? "Session done" : esc(r.title)}</h1><div class="stats"><div><b>${pct}%</b><span>correct, ${r.ok} of ${r.n}</span></div><div><b>${Math.max(1, Math.round(r.sec / 60))}</b><span>minutes</span></div>${r.daily ? `<div><b>${tomorrow}</b><span>to recall tomorrow</span></div>` : ""}</div>
     ${r.daily && r.n ? `<p class="soft">${pct > 95 ? "Very high. You could take a longer session, or press Easy more often." : pct < 75 ? "That was a hard one. Missed words come back tomorrow, so there's nothing to fix now." : "Right in the zone where memory grows: hard enough to work for, not so hard you guess."}</p>` : ""}
     ${words.length ? `<div class="card"><h3>New today</h3><div class="words">${words.map(wordRow).join("")}</div></div>` : ""}
-    ${r.daily ? `<div class="card"><h3>Best next step: use it with someone</h3><p class="soft">Ten minutes of conversation with today's words. This opens Claude with a ready-made role-play.</p><button class="btn alt" id="talk">Talk with Claude</button></div>` : ""}`,
+    ${r.daily ? `<div class="card"><h3>Best next step: use it with someone</h3><p class="soft">Five minutes of conversation, out loud, with the words you know.</p><button class="btn alt" id="talk">Start a conversation</button></div>` : ""}`,
     `<button class="btn wide" id="ok">Finish <kbd>space</kbd></button>`, { go: () => closeRun() });
-  $("#ok").onclick = () => closeRun(); const t = $("#talk"); if (t) t.onclick = () => askClaude(askTalk(practisedUnit()));
+  $("#ok").onclick = () => closeRun(); const t = $("#talk"); if (t) t.onclick = () => startTalk(practisedUnit().id);
   R.i = R.steps.length;
 }
