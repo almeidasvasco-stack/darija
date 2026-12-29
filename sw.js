@@ -1,7 +1,7 @@
 // Bump VERSION on every release so phones and PCs pick up the new app.
-const VERSION = "darija-v2.0.0", VOICES = "darija-voices";
+const VERSION = "darija-v2.1.0", VOICES = "darija-voices";
 const FILES = ["./", "index.html", "style.css", "manifest.webmanifest", "audio/clips.js",
-  ...["content", "srs", "store", "audio", "ui", "session", "views"].map(f => `js/${f}.js`),
+  ...["content", "srs", "store", "audio", "ui", "session", "talk", "views"].map(f => `js/${f}.js`),
   "fonts/hanken.woff2", "fonts/plex-arabic.woff2", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-512-maskable.png", "icons/apple-touch-icon.png"];
 importScripts("audio/clips.js");
 const CLIP_FILES = Object.values(AUDIO).flatMap(c => Object.values(c).flat());

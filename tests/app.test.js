@@ -97,11 +97,43 @@ const server = http.createServer((q, r) => { let f = decodeURIComponent(q.url.sp
       const q = await open(); q.on("dialog", x => x.accept()); await q.evaluate(() => show("progress", "settings")); await q.setInputFiles("#rsFile", copy); await q.waitForFunction(() => learned().length === 9); assert.deepEqual(q.errors, []);
     }),
     () => test("Claude role-play prompt includes known words", async () => { const p = await open(); await p.evaluate(() => { window.open = u => { window.opened = u; }; S.cards.salam = { seen: dayStr() }; show("practice"); }); await p.click("[data-go=claude]"); await p.waitForFunction(() => window.opened); assert.match(await p.evaluate(() => navigator.clipboard.readText()), /Words I know \(1\): salam/); }),
+    ...["ok", "drop", "mid"].map(mode => () => test(`spoken conversation with a stand-in for Google (${mode})`, async () => {
+      const p = await open(); const seen = [], asks = []; let sockets = 0, chunks = 0;
+      const tone = Buffer.from(Int16Array.from({ length: 12000 }, (_, i) => Math.sin(i / 12) * 6000).buffer).toString("base64");
+      await p.route("https://generativelanguage.googleapis.com/**", r => {
+        const u = r.request().url(), json = (b, status = 200) => r.fulfill({ status, contentType: "application/json", headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*" }, body: JSON.stringify(b) });
+        if (r.request().method() === "OPTIONS") return json({}); if (r.request().headers()["x-goog-api-key"] !== "key-123") return json({ error: { message: "API key not valid.", details: [{ reason: "API_KEY_INVALID" }] } }, 400);
+        if (/models\?/.test(u)) return json({ models: ["gemini-4-live", "gemini-helium", "gemini-4-hydrogen"].map(n => ({ name: "models/" + n })) });
+        const body = JSON.parse(r.request().postData()); asks.push([u, body]); if (/helium/.test(u)) return json({ error: { message: "Quota exceeded" } }, 429);   // the next model takes over
+        const type = body.generationConfig.responseSchema, a = type.type === "ARRAY" ? [{ latin: "labas, w nta?", ar: "لاباس، ونتا؟", en: "Fine, and you?" }, { latin: "l-7amdulillah", ar: "الحمد لله", en: "Thank God" }] : type.properties.fixes ? { good: "You answered quickly.", fixes: [{ heard: "ana labas", better: "labas 3liya", ar: "لاباس عليا", en: "I'm fine", why: "<b>Moroccans</b> say it this way." }], words: [{ latin: "daba", ar: "دابا", en: "now" }] } : { latin: "salam, kidayr?", en: "Hi, how are you?" };
+        return json({ candidates: [{ content: { parts: [{ text: JSON.stringify(a) }] } }] });
+      });
+      await p.routeWebSocket(/generativelanguage/, ws => {
+        const n = ++sockets, tell = o => ws.send(Buffer.from(JSON.stringify(o))); assert.match(ws.url(), /key=key-123$/);
+        const turn = () => { tell({ serverContent: { modelTurn: { parts: [{ inlineData: { mimeType: "audio/pcm;rate=24000", data: tone } }] } } }); tell({ serverContent: { outputTranscription: { text: "سلام، " } } }); tell({ serverContent: { outputTranscription: { text: "كيداير؟" } } }); tell({ serverContent: { turnComplete: true } }); if (mode === "drop" && n === 1) setTimeout(() => ws.close({ code: 1008, reason: "Inactive" }), 100); };
+        ws.onMessage(m => { const o = JSON.parse(m); if (mode === "mid" && n === 1 && o.realtimeInput?.audio && ++chunks === 5) { seen.splice(1); return ws.close({ code: 1011, reason: "Internal error" }); } seen.push(o); if (o.setup) tell({ setupComplete: {} }); if (o.clientContent) turn(); if (o.realtimeInput?.activityEnd) { tell({ serverContent: { inputTranscription: { text: "لاباس" } } }); turn(); } });
+      });
+      await p.reload();   // a stand-in socket only works on pages loaded after it is set up
+      await p.evaluate(() => { S.cards.salam = { seen: dayStr() }; show("practice"); }); await p.click("[data-go=talk]"); await p.fill("#gkey", "bad"); await p.click("#gsave"); await p.waitForSelector("#gerr:not([hidden])"); assert.match(await p.textContent("#gerr"), /didn't accept/);
+      await p.fill("#gkey", "key-123"); await p.click("#gsave"); await p.waitForSelector("[data-talk]"); assert.equal(await fits(p), ""); await p.click(".btn[data-talk]");
+      const yours = () => p.waitForSelector("#tap.you:not(:disabled)", { timeout: 8000 }).catch(async e => { throw new Error(JSON.stringify(await p.evaluate(() => T && [T.state, T.busy, T.open, T.err?.message, T.err?.code, PCM.left, T.lines.length])) + p.errors + JSON.stringify(seen).slice(0, 200)); }); await yours(); assert.equal(await fits(p), "");
+      const setup = seen[0].setup; assert.equal(setup.model, "models/gemini-4-live"); assert.equal(setup.realtimeInputConfig.automaticActivityDetection.disabled, true); assert.match(setup.systemInstruction.parts[0].text, /salam/);
+      await p.click("[data-tr]"); await p.waitForSelector(".say1 b"); assert.match(await p.textContent(".say1"), /kidayr.*how are you/s); await p.click("#help"); await p.waitForSelector("#hint b"); assert.equal(await fits(p), "");
+      await p.click("#tap"); await p.waitForTimeout(100); await p.click("#tap"); await yours(); assert.equal(seen.filter(o => o.realtimeInput).length, 0);   // an accidental tap sends nothing
+      for (let i = 0; i < 2; i++) { await p.click("#tap"); await p.waitForTimeout(1500); await p.click("#tap"); await yours(); }
+      const input = seen.filter(o => o.realtimeInput).map(o => Object.keys(o.realtimeInput)[0]); assert.equal(input[0], "activityStart"); assert.equal(input.at(-1), "activityEnd"); assert.equal(input.filter(x => x === "activityStart").length, 2);
+      const bytes = seen.reduce((a, o) => a + (o.realtimeInput?.audio ? Buffer.from(o.realtimeInput.audio.data, "base64").length : 0), 0) / 32000; assert(bytes > 2 && bytes < 4.5, "sent seconds " + bytes);
+      assert.equal(sockets, mode === "ok" ? 1 : 2); if (mode !== "ok") assert.match(seen.filter(o => o.setup)[1].setup.systemInstruction.parts[0].text, /SO FAR[^]*You: سلام، كيداير؟/);
+      await p.click("[data-hear='1']"); await p.click("#end"); await p.waitForSelector(".fix"); assert.equal(await fits(p), ""); assert.match(await p.textContent("#rbody"), /<b>Moroccans<\/b>/);
+      const rv = asks.at(-1)[1].contents[0].parts; assert.equal(rv.filter(x => x.inlineData?.mimeType === "audio/wav").length, 2); assert(asks.some(a => /helium/.test(a[0])));
+      await p.click("#ok"); const r = await p.evaluate(() => ({ n: S.talks.length, fix: S.talks[0].fixes[0].better, T, leak: localStorage["darija.v2"].includes("key-123"), prompt: talkPrompt("u1") })); assert.equal(r.n, 1); assert.equal(r.fix, "labas 3liya"); assert.equal(r.T, null); assert.equal(r.leak, false); assert.match(r.prompt, /EARLIER MISTAKES[^]*labas 3liya/);
+      await p.click("[data-go=talk]"); await p.click(".past summary"); assert.equal(await fits(p), ""); assert.deepEqual(p.errors.filter(e => !/400|429/.test(e)), []);
+    })),
     () => test("offline: app and voices work without a network, ranges included", async () => {
       const c = await b.newContext({ serviceWorkers: "allow" }), p = await c.newPage(); await p.goto(URL_); const full = () => p.evaluate(async () => !!navigator.serviceWorker.controller && (await (await caches.open("darija-voices")).keys()).length >= new Set(Object.values(AUDIO).flatMap(x => Object.values(x).flat())).size); for (let n = 0; n < 120 && !await full(); n++) await p.waitForTimeout(250);
       await c.setOffline(true); await p.reload(); assert.match(await p.textContent("h1"), /session/); const r = await p.evaluate(async () => { const f = Object.values(AUDIO)[0].f[0], x = await fetch(f, { headers: { Range: "bytes=0-1" } }), y = await Sound.play(ITEMS[3].ar); return [x.status, (await x.arrayBuffer()).byteLength, x.headers.get("content-range").startsWith("bytes 0-1/"), y]; }); assert.deepEqual(r, [206, 2, true, true]);
     }),
   ];
-  const queue = suites.slice(); await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) await queue.shift()(); }));
+  const only = process.argv[2], queue = only ? suites.filter(f => f.toString().includes(only)) : suites.slice(); await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) await queue.shift()(); }));
   await b.close(); server.close(); console.log(failed ? failed + " failed" : "all passed"); process.exit(failed ? 1 : 0);
 })();

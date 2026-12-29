@@ -53,7 +53,8 @@ function vUnit(u) {
     ${link("drill", "grammar", "Pattern drills", esc(u.pattern.title))}
     ${link("dlg", "talk", "Dialogue", esc(u.dialogue.title) + (S.dlg[u.id] ? `, done ${plural(S.dlg[u.id].n, "time")}` : ""))}
     ${link("sprint", "clock", "Speaking sprint", "The same talk three times, faster each round", "say")}
-    ${link("claude", "mic", "Role-play with Claude", "Opens Claude with this situation and the words you know", "say")}
+    ${link("talk", "mic", "Talk out loud", "A spoken conversation in this situation, with corrections", "say")}
+    ${link("claude", "talk", "Role-play with Claude", "The same situation in writing, in your own Claude", "say")}
     ${link("check", "check", "Checkpoint", c ? `Best ${c.best}%. 80% means the unit is yours` : "15 mixed questions, no help. Aim for 80%")}
   </div>
   <div class="card"><h2>${esc(u.pattern.title)}</h2><p>${esc(u.pattern.rule)}</p>${formsTable(u.pattern)}</div>
@@ -61,7 +62,7 @@ function vUnit(u) {
   <div class="card"><h2>${esc(u.dialogue.title)}</h2><p class="soft">${esc(u.dialogue.scene)} Tap a line for the English.</p><div>${dialogueLines(u.dialogue)}</div></div>`);
   $("#back").onclick = () => show("course"); wireLines();
   const go = { learn: () => startPractice(freshSteps(fresh.slice(0, 5)), "New words"), drill: () => startPractice(drillSteps(u, 8), "Pattern"), dlg: () => startPractice([dialogueStep(u, true)], "Dialogue"),
-    sprint: () => startPractice([{ k: "sprint", u: u.id, ph: "sprint" }], "Sprint"), claude: () => askClaude(askTalk(u)),
+    sprint: () => startPractice([{ k: "sprint", u: u.id, ph: "sprint" }], "Sprint"), talk: () => startTalk(u.id), claude: () => askClaude(askTalk(u)),
     check: () => startPractice(checkSteps(u), "Checkpoint", pct => { const r = S.check[u.id] ||= { best: 0 }; r.best = Math.max(r.best, pct); r.last = dayStr(); }) };
   on("[data-go]", b => go[b.dataset.go]());
 }
@@ -78,11 +79,13 @@ function vWord(w, from) {
 
 // ---------- practice ----------
 function vPractice() {
+  if (sub === "talk") return vTalk();
   const weak = weakest(12), known = learned(), u = practisedUnit();
   page(`<div class="head"><h1>Practice</h1><p class="soft">Extra work on one skill. These don't move the review dates, except where noted.</p></div>
   <div class="card" data-list>
+    ${link("talk", "talk", "Talk out loud", "A spoken conversation in Darija, with corrections", "say")}
     ${link("say", "mic", "Say it", "English to Darija, out loud, words you know", "say")}
-    ${link("claude", "talk", "Talk with Claude", "A role-play that uses the words you know", "say")}
+    ${link("claude", "book", "Role-play with Claude", "In writing, with the words you know", "say")}
     ${link("sprint", "clock", "Speaking sprint", "One talk in 60, 45, then 30 seconds", "say")}
     ${link("hear", "ear", "Listen and choose", "Words you know, by ear only")}
     ${link("ear", "practice", "Ear training", "7 or h, 9 or k: hear the difference")}
@@ -92,7 +95,7 @@ function vPractice() {
   </div>
   <div class="card"><h2>Dialogues</h2><div>${UNITS.map(x => `<button class="link" data-dlg="${x.id}"><span class="uno">${x.n}</span><span><b>${esc(x.dialogue.title)}</b><span class="soft small" style="display:block">${esc(x.dialogue.scene)}</span></span>${S.dlg[x.id] ? `<span class="tag good num">${S.dlg[x.id].n}x</span>` : icon("next")}</button>`).join("")}</div></div>`);
   const test = (list, skill) => shuffle(list).slice(0, 12).map(w => ({ k: "chk", id: w.id, skill, test: true, ph: "check" })), need = fn => known.length < 4 ? toast("Do your first session, then come back here") : fn();
-  const go = { say: () => need(() => startPractice(test(known, "S"), "Say it")), hear: () => need(() => startPractice(shuffle(known).slice(0, 12).map(w => ({ k: "mc", id: w.id, ph: "check" })), "Listening")),
+  const go = { talk: () => show("practice", "talk"), say: () => need(() => startPractice(test(known, "S"), "Say it")), hear: () => need(() => startPractice(shuffle(known).slice(0, 12).map(w => ({ k: "mc", id: w.id, ph: "check" })), "Listening")),
     ear: () => startPractice(earSteps(16), "Ear training"), drill: () => { const us = UNITS.filter(x => S.pat[x.id]); us.length ? startPractice(shuffle(us.flatMap(x => x.pattern.drills.map((d, i) => ({ k: buildable(d) && Math.random() < .5 ? "build" : "drill", u: x.id, i, ph: "pattern" })))).slice(0, 12), "Patterns") : startPractice(drillSteps(u, 6), "Pattern"); },
     weak: () => startPractice(shuffle(weak).flatMap(w => [{ k: "chk", id: w.id, skill: "L", test: true, ph: "check" }, { k: "chk", id: w.id, skill: "S", test: true, ph: "check" }]), "Weak spots"),
     ahead: () => startPractice(dueList(addDays(dayStr(), 1)).filter(x => card(x.id)[x.skill]?.last !== dayStr()).slice(0, 40).map(x => ({ k: "rev", ph: "recall", id: x.id, skill: x.skill })), "Review ahead"), sprint: () => startPractice([{ k: "sprint", u: u.id, ph: "sprint" }], "Sprint"), claude: () => askClaude(askTalk(u)) };
@@ -145,7 +148,7 @@ const METHOD = [
   ["Learn the pattern, then use it", "Good evidence", "A meta-analysis of 34 studies found that explaining a rule works better than leaving you to guess it. One short rule per unit, then you produce sentences with it.", "Goo et al. 2015", "https://www.degruyterbrill.com/document/doi/10.1075/sibil.48.18goo/html"],
   ["Same talk, less time", "Promising, small studies", "Repeating the same talk with a shrinking clock made people pause less, and it carried over to new topics weeks later. It trains fluency, not accuracy, so get corrections separately.", "de Jong & Perfetti 2011", "https://www.lrdc.pitt.edu/perfettilab/pubpdfs/de%20Jong%20Language%20Learning.pdf"],
   ["Speak along with the voice", "Promising", "A review of 44 studies found that shadowing seems to help rhythm, fluency and being understood. For single sounds it is unclear, which is why ear training is separate.", "Whitworth 2024", "https://ora.ox.ac.uk/objects/uuid:3104cae1-3a6b-400a-b173-de44384238d2"],
-  ["Talk with someone", "Strong evidence", "Two meta-analyses found large gains from real back-and-forth conversation. An app can't replace that. Use the Claude role-play, and any Moroccan who will talk to you.", "Loewen & Sato 2018", "https://www.cambridge.org/core/product/78A156EE200F744F5978F99BFB073DBE/core-reader"],
+  ["Talk with someone", "Strong evidence", "Two meta-analyses found large gains from real back-and-forth conversation. An app can't replace that. Use Talk out loud for practice, and any Moroccan who will talk to you.", "Loewen & Sato 2018", "https://www.cambridge.org/core/product/78A156EE200F744F5978F99BFB073DBE/core-reader"],
   ["Guess first on new words", "Mixed evidence", "Guessing before you see the meaning helps you recognise a word later, but in some studies did not help link word and meaning. It takes seconds, so the app keeps it.", "Seabrooke et al. 2021", "https://link.springer.com/article/10.3758/s13421-021-01218-6"],
 ];
 function vMethod() {
@@ -172,11 +175,11 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change", theme);
 function vSettings() {
   const s = S.settings;
   page(`<div><button class="back" id="back">${icon("back")}Progress</button><h1>Settings</h1></div>
-  <div class="card"><label class="switch">Show Arabic script <input type="checkbox" id="sAr" ${s.showAr ? "checked" : ""}></label><label class="switch">Offer to record my voice <input type="checkbox" id="sMic" ${s.mic ? "checked" : ""}></label><p class="soft small">Recordings stay on this device and are deleted when you move on.</p>
+  <div class="card"><label class="switch">Show Arabic script <input type="checkbox" id="sAr" ${s.showAr ? "checked" : ""}></label><label class="switch">Offer to record my voice <input type="checkbox" id="sMic" ${s.mic ? "checked" : ""}></label><p class="soft small">Recordings stay on this device and are deleted when you move on. Talk out loud is the exception: it sends your voice to Google.</p>
     <div class="field"><label for="sTheme">Appearance</label><select id="sTheme"><option value="auto">Same as the device</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
     <div class="field"><label for="sUrl">Link to my Claude project</label><input type="url" id="sUrl" placeholder="https://claude.ai/project/..." value="${esc(s.claudeUrl)}"><span class="soft small">Open your Darija Tutor project, copy its address and paste it here. Empty opens a new chat.</span></div></div>
   <div class="card"><h2>Backup</h2><p class="soft">Progress lives on this device only. To move it to your phone or PC, save a file here and restore it there.</p><div class="row"><button class="btn alt" id="bk">Save backup</button><button class="btn alt" id="rs">Restore backup</button><input type="file" id="rsFile" accept=".json,application/json" hidden></div></div>
-  <p class="soft small">Version ${APP_VERSION}. Voices made with ElevenLabs. Spellings checked against the <a href="https://github.com/darija-open-dataset/dataset" target="_blank" rel="noopener">Darija Open Dataset</a>.</p>`);
+  <p class="soft small">Version ${APP_VERSION}. Word voices made with ElevenLabs, conversations with Google Gemini. Spellings checked against the <a href="https://github.com/darija-open-dataset/dataset" target="_blank" rel="noopener">Darija Open Dataset</a>.</p>`);
   $("#back").onclick = () => show("progress"); $("#sTheme").value = s.theme;
   $("#sTheme").onchange = e => { s.theme = e.target.value; save(); theme(); }; $("#sAr").onchange = e => { s.showAr = e.target.checked; save(); }; $("#sMic").onchange = e => { s.mic = e.target.checked; save(); };
   $("#sUrl").onchange = e => { const v = e.target.value.trim(); if (v && !/^https:\/\//.test(v)) return toast("The link should start with https://"); s.claudeUrl = v; save(); toast("Saved"); };
