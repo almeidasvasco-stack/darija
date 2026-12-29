@@ -2,3326 +2,9487 @@
 const AUDIO = {
 "سلام": {
 "f": [
-"audio/sarah-fa65ac7860.mp3"
+"audio/ghizlane-fa65ac7860.mp3"
+],
+"m": [
+"audio/hamid-fa65ac7860.mp3",
+"audio/jawad-fa65ac7860.mp3"
 ]
 },
 "السلام عليكم": {
 "f": [
-"audio/sarah-43f86f3264.mp3"
+"audio/ghizlane-43f86f3264.mp3"
 ],
 "m": [
-"audio/george-43f86f3264.mp3"
+"audio/hamid-43f86f3264.mp3",
+"audio/jawad-43f86f3264.mp3"
 ]
 },
 "وعليكم السلام": {
 "f": [
-"audio/sarah-ae09ecdfca.mp3"
+"audio/ghizlane-ae09ecdfca.mp3"
+],
+"m": [
+"audio/hamid-ae09ecdfca.mp3",
+"audio/jawad-ae09ecdfca.mp3"
 ]
 },
 "لاباس": {
 "f": [
-"audio/sarah-d960285b58.mp3"
+"audio/ghizlane-d960285b58.mp3"
+],
+"m": [
+"audio/hamid-d960285b58.mp3",
+"audio/jawad-d960285b58.mp3"
 ]
 },
 "لاباس الحمد لله": {
 "f": [
-"audio/sarah-7c32ca64b6.mp3"
+"audio/ghizlane-7c32ca64b6.mp3"
+],
+"m": [
+"audio/hamid-7c32ca64b6.mp3",
+"audio/jawad-7c32ca64b6.mp3"
 ]
 },
 "بخير": {
 "f": [
-"audio/sarah-3a13490346.mp3"
+"audio/ghizlane-3a13490346.mp3"
+],
+"m": [
+"audio/hamid-3a13490346.mp3",
+"audio/jawad-3a13490346.mp3"
 ]
 },
 "شكرا": {
 "f": [
-"audio/sarah-f0ad7ac205.mp3"
+"audio/ghizlane-f0ad7ac205.mp3"
+],
+"m": [
+"audio/hamid-f0ad7ac205.mp3",
+"audio/jawad-f0ad7ac205.mp3"
 ]
 },
 "بلا جميل": {
 "f": [
-"audio/sarah-5034cdf13e.mp3"
+"audio/ghizlane-5034cdf13e.mp3"
+],
+"m": [
+"audio/hamid-5034cdf13e.mp3",
+"audio/jawad-5034cdf13e.mp3"
 ]
 },
 "عافاك": {
 "f": [
-"audio/sarah-6f65d78972.mp3"
+"audio/ghizlane-6f65d78972.mp3"
+],
+"m": [
+"audio/hamid-6f65d78972.mp3",
+"audio/jawad-6f65d78972.mp3"
 ]
 },
 "سمح ليا": {
 "f": [
-"audio/sarah-63cf1b2501.mp3"
+"audio/ghizlane-63cf1b2501.mp3"
+],
+"m": [
+"audio/hamid-63cf1b2501.mp3",
+"audio/jawad-63cf1b2501.mp3"
 ]
 },
 "إيه": {
 "f": [
-"audio/sarah-c6d6d2bac5.mp3"
+"audio/ghizlane-c6d6d2bac5.mp3"
+],
+"m": [
+"audio/hamid-c6d6d2bac5.mp3",
+"audio/jawad-c6d6d2bac5.mp3"
 ]
 },
 "لا": {
 "f": [
-"audio/sarah-5c528d9fa3.mp3"
+"audio/ghizlane-5c528d9fa3.mp3"
+],
+"m": [
+"audio/hamid-5c528d9fa3.mp3",
+"audio/jawad-5c528d9fa3.mp3"
 ]
 },
 "واخا": {
 "f": [
-"audio/sarah-a097ff561e.mp3"
+"audio/ghizlane-a097ff561e.mp3"
+],
+"m": [
+"audio/hamid-a097ff561e.mp3",
+"audio/jawad-a097ff561e.mp3"
 ]
 },
 "ما فهمتش": {
 "f": [
-"audio/sarah-849c9187b0.mp3"
+"audio/ghizlane-849c9187b0.mp3"
+],
+"m": [
+"audio/hamid-849c9187b0.mp3",
+"audio/jawad-849c9187b0.mp3"
 ]
 },
 "عاود عافاك": {
 "f": [
-"audio/sarah-cfc2255b87.mp3"
+"audio/ghizlane-cfc2255b87.mp3"
+],
+"m": [
+"audio/hamid-cfc2255b87.mp3",
+"audio/jawad-cfc2255b87.mp3"
 ]
 },
 "هضر بشوية عافاك": {
 "f": [
-"audio/sarah-4b35486f71.mp3"
+"audio/ghizlane-4b35486f71.mp3"
+],
+"m": [
+"audio/hamid-4b35486f71.mp3",
+"audio/jawad-4b35486f71.mp3"
 ]
 },
 "كنتعلّم الدارجة": {
 "f": [
-"audio/sarah-3a1e259341.mp3"
+"audio/ghizlane-3a1e259341.mp3"
+],
+"m": [
+"audio/hamid-3a1e259341.mp3",
+"audio/jawad-3a1e259341.mp3"
 ]
 },
 "شنو كتعني هاد الكلمة": {
 "f": [
-"audio/sarah-aa1e066597.mp3"
+"audio/ghizlane-aa1e066597.mp3"
+],
+"m": [
+"audio/hamid-aa1e066597.mp3",
+"audio/jawad-aa1e066597.mp3"
 ]
 },
 "كيداير": {
 "f": [
-"audio/sarah-d9510bb6b9.mp3"
+"audio/ghizlane-d9510bb6b9.mp3"
+],
+"m": [
+"audio/hamid-d9510bb6b9.mp3",
+"audio/jawad-d9510bb6b9.mp3"
 ]
 },
 "كيدايرة": {
 "f": [
-"audio/sarah-a6f896e9dc.mp3"
+"audio/ghizlane-a6f896e9dc.mp3"
+],
+"m": [
+"audio/hamid-a6f896e9dc.mp3",
+"audio/jawad-a6f896e9dc.mp3"
 ]
 },
 "صباح الخير": {
 "f": [
-"audio/sarah-5561c3919d.mp3"
+"audio/ghizlane-5561c3919d.mp3"
+],
+"m": [
+"audio/hamid-5561c3919d.mp3",
+"audio/jawad-5561c3919d.mp3"
 ]
 },
 "مسا الخير": {
 "f": [
-"audio/sarah-d2b3b23f03.mp3"
+"audio/ghizlane-d2b3b23f03.mp3"
+],
+"m": [
+"audio/hamid-d2b3b23f03.mp3",
+"audio/jawad-d2b3b23f03.mp3"
 ]
 },
 "مرحبا": {
 "f": [
-"audio/sarah-98d448a1d1.mp3"
+"audio/ghizlane-98d448a1d1.mp3"
+],
+"m": [
+"audio/hamid-98d448a1d1.mp3",
+"audio/jawad-98d448a1d1.mp3"
 ]
 },
 "مزيان": {
 "f": [
-"audio/sarah-5648209e60.mp3"
+"audio/ghizlane-5648209e60.mp3"
+],
+"m": [
+"audio/hamid-5648209e60.mp3",
+"audio/jawad-5648209e60.mp3"
 ]
 },
 "بسلامة": {
 "f": [
-"audio/sarah-392c528e34.mp3"
+"audio/ghizlane-392c528e34.mp3"
+],
+"m": [
+"audio/hamid-392c528e34.mp3",
+"audio/jawad-392c528e34.mp3"
 ]
 },
 "تصبح على خير": {
 "f": [
-"audio/sarah-bb2f76e752.mp3"
+"audio/ghizlane-bb2f76e752.mp3"
+],
+"m": [
+"audio/hamid-bb2f76e752.mp3",
+"audio/jawad-bb2f76e752.mp3"
 ]
 },
 "الله يخليك": {
 "f": [
-"audio/sarah-080071165b.mp3"
+"audio/ghizlane-080071165b.mp3"
+],
+"m": [
+"audio/hamid-080071165b.mp3",
+"audio/jawad-080071165b.mp3"
 ]
 },
 "ما عرفتش": {
 "f": [
-"audio/sarah-f2a9b62331.mp3"
+"audio/ghizlane-f2a9b62331.mp3"
+],
+"m": [
+"audio/hamid-f2a9b62331.mp3",
+"audio/jawad-f2a9b62331.mp3"
 ]
 },
 "ما بغيتش": {
 "f": [
-"audio/sarah-16bf0a8254.mp3"
+"audio/ghizlane-16bf0a8254.mp3"
+],
+"m": [
+"audio/hamid-16bf0a8254.mp3",
+"audio/jawad-16bf0a8254.mp3"
 ]
 },
 "ما كاينش": {
 "f": [
-"audio/sarah-af0b95f52c.mp3"
+"audio/ghizlane-af0b95f52c.mp3"
+],
+"m": [
+"audio/hamid-af0b95f52c.mp3",
+"audio/jawad-af0b95f52c.mp3"
 ]
 },
 "ما كنفهمش": {
 "f": [
-"audio/sarah-ae7dc62a2f.mp3"
+"audio/ghizlane-ae7dc62a2f.mp3"
+],
+"m": [
+"audio/hamid-ae7dc62a2f.mp3"
 ]
 },
 "فهمت شكرا": {
 "f": [
-"audio/sarah-be9688a139.mp3"
+"audio/ghizlane-be9688a139.mp3"
+],
+"m": [
+"audio/hamid-be9688a139.mp3"
 ]
 },
 "سمح ليا ما فهمتش": {
 "f": [
-"audio/sarah-281e4935a1.mp3"
+"audio/ghizlane-281e4935a1.mp3"
+],
+"m": [
+"audio/hamid-281e4935a1.mp3"
 ]
 },
 "وعليكم السلام لاباس": {
 "f": [
-"audio/sarah-0e91e5c8d5.mp3"
+"audio/ghizlane-0e91e5c8d5.mp3"
 ]
 },
 "لاباس الحمد لله و نتا": {
 "m": [
-"audio/george-2fee3cd688.mp3"
+"audio/hamid-2fee3cd688.mp3"
 ]
 },
 "بخير شكرا": {
 "f": [
-"audio/sarah-a088e525c5.mp3"
+"audio/ghizlane-a088e525c5.mp3"
 ]
 },
 "كتهضر الدارجة": {
 "m": [
-"audio/george-7139ef7ebe.mp3"
+"audio/hamid-7139ef7ebe.mp3"
 ]
 },
 "شوية كنتعلّم": {
 "f": [
-"audio/sarah-492647c1f5.mp3"
+"audio/ghizlane-492647c1f5.mp3"
 ]
 },
 "تبارك الله عليك": {
 "m": [
-"audio/george-488b314795.mp3"
+"audio/hamid-488b314795.mp3"
 ]
 },
 "الله يخليك بسلامة": {
 "f": [
-"audio/sarah-134a2fc555.mp3"
+"audio/ghizlane-134a2fc555.mp3"
 ]
 },
 "أنا": {
 "f": [
-"audio/sarah-941ddf4bb6.mp3"
+"audio/ghizlane-941ddf4bb6.mp3"
+],
+"m": [
+"audio/hamid-941ddf4bb6.mp3",
+"audio/jawad-941ddf4bb6.mp3"
 ]
 },
 "نتا": {
 "f": [
-"audio/sarah-156884f887.mp3"
+"audio/ghizlane-156884f887.mp3"
+],
+"m": [
+"audio/hamid-156884f887.mp3",
+"audio/jawad-156884f887.mp3"
 ]
 },
 "نتي": {
 "f": [
-"audio/sarah-8c2954858f.mp3"
+"audio/ghizlane-8c2954858f.mp3"
+],
+"m": [
+"audio/hamid-8c2954858f.mp3",
+"audio/jawad-8c2954858f.mp3"
 ]
 },
 "سميتي": {
 "f": [
-"audio/sarah-c72c208648.mp3"
+"audio/ghizlane-c72c208648.mp3"
+],
+"m": [
+"audio/hamid-c72c208648.mp3",
+"audio/jawad-c72c208648.mp3"
 ]
 },
 "شنو سميتك": {
 "f": [
-"audio/sarah-e2020709ed.mp3"
+"audio/ghizlane-e2020709ed.mp3"
+],
+"m": [
+"audio/hamid-e2020709ed.mp3",
+"audio/jawad-e2020709ed.mp3"
 ]
 },
 "متشرفين": {
 "f": [
-"audio/sarah-34f47126db.mp3"
+"audio/ghizlane-34f47126db.mp3"
+],
+"m": [
+"audio/hamid-34f47126db.mp3",
+"audio/jawad-34f47126db.mp3"
 ]
 },
 "منين نتا": {
 "f": [
-"audio/sarah-f14910dc8b.mp3"
+"audio/ghizlane-f14910dc8b.mp3"
+],
+"m": [
+"audio/hamid-f14910dc8b.mp3",
+"audio/jawad-f14910dc8b.mp3"
 ]
 },
 "أنا من البرتغال": {
 "f": [
-"audio/sarah-b99bbb8529.mp3"
+"audio/ghizlane-b99bbb8529.mp3"
+],
+"m": [
+"audio/hamid-b99bbb8529.mp3",
+"audio/jawad-b99bbb8529.mp3"
 ]
 },
 "فين ساكن": {
 "f": [
-"audio/sarah-d38f0b0dfe.mp3"
+"audio/ghizlane-d38f0b0dfe.mp3"
+],
+"m": [
+"audio/hamid-d38f0b0dfe.mp3",
+"audio/jawad-d38f0b0dfe.mp3"
 ]
 },
 "أنا ساكن فالمدينة": {
 "f": [
-"audio/sarah-248965ed52.mp3"
+"audio/ghizlane-248965ed52.mp3"
+],
+"m": [
+"audio/hamid-248965ed52.mp3",
+"audio/jawad-248965ed52.mp3"
 ]
 },
 "شحال فعمرك": {
 "f": [
-"audio/sarah-00459140ab.mp3"
+"audio/ghizlane-00459140ab.mp3"
+],
+"m": [
+"audio/hamid-00459140ab.mp3",
+"audio/jawad-00459140ab.mp3"
 ]
 },
 "شنو كتدير": {
 "f": [
-"audio/sarah-1e1a57f413.mp3"
+"audio/ghizlane-1e1a57f413.mp3"
+],
+"m": [
+"audio/hamid-1e1a57f413.mp3",
+"audio/jawad-1e1a57f413.mp3"
 ]
 },
 "كنخدم": {
 "f": [
-"audio/sarah-490fd4055d.mp3"
+"audio/ghizlane-490fd4055d.mp3"
+],
+"m": [
+"audio/hamid-490fd4055d.mp3",
+"audio/jawad-490fd4055d.mp3"
 ]
 },
 "كنقرا": {
 "f": [
-"audio/sarah-eb13e869b6.mp3"
+"audio/ghizlane-eb13e869b6.mp3"
+],
+"m": [
+"audio/hamid-eb13e869b6.mp3",
+"audio/jawad-eb13e869b6.mp3"
 ]
 },
 "الخدمة": {
 "f": [
-"audio/sarah-900d22dc4b.mp3"
+"audio/ghizlane-900d22dc4b.mp3"
+],
+"m": [
+"audio/hamid-900d22dc4b.mp3",
+"audio/jawad-900d22dc4b.mp3"
 ]
 },
 "هو": {
 "f": [
-"audio/sarah-1b78792ee7.mp3"
+"audio/ghizlane-1b78792ee7.mp3"
+],
+"m": [
+"audio/hamid-1b78792ee7.mp3",
+"audio/jawad-1b78792ee7.mp3"
 ]
 },
 "هي": {
 "f": [
-"audio/sarah-7a89871587.mp3"
+"audio/ghizlane-7a89871587.mp3"
+],
+"m": [
+"audio/hamid-7a89871587.mp3",
+"audio/jawad-7a89871587.mp3"
 ]
 },
 "حنا": {
 "f": [
-"audio/sarah-d2bf992b80.mp3",
-"audio/laura-d2bf992b80.mp3"
+"audio/ghizlane-d2bf992b80.mp3"
 ],
 "m": [
-"audio/george-d2bf992b80.mp3"
+"audio/hamid-d2bf992b80.mp3",
+"audio/jawad-d2bf992b80.mp3"
 ]
 },
 "نتوما": {
 "f": [
-"audio/sarah-62274d79d2.mp3"
+"audio/ghizlane-62274d79d2.mp3"
+],
+"m": [
+"audio/hamid-62274d79d2.mp3",
+"audio/jawad-62274d79d2.mp3"
 ]
 },
 "هوما": {
 "f": [
-"audio/sarah-fb640a6542.mp3"
+"audio/ghizlane-fb640a6542.mp3"
+],
+"m": [
+"audio/hamid-fb640a6542.mp3",
+"audio/jawad-fb640a6542.mp3"
 ]
 },
 "و نتا": {
 "f": [
-"audio/sarah-8eee347282.mp3"
+"audio/ghizlane-8eee347282.mp3"
+],
+"m": [
+"audio/hamid-8eee347282.mp3",
+"audio/jawad-8eee347282.mp3"
 ]
 },
 "حتى أنا": {
 "f": [
-"audio/sarah-dbc08c10b3.mp3"
+"audio/ghizlane-dbc08c10b3.mp3"
+],
+"m": [
+"audio/hamid-dbc08c10b3.mp3",
+"audio/jawad-dbc08c10b3.mp3"
 ]
 },
 "صاحبي": {
 "f": [
-"audio/sarah-cbab1f2c46.mp3"
+"audio/ghizlane-cbab1f2c46.mp3"
+],
+"m": [
+"audio/hamid-cbab1f2c46.mp3",
+"audio/jawad-cbab1f2c46.mp3"
 ]
 },
 "شكون": {
 "f": [
-"audio/sarah-4fcf3b7fea.mp3"
+"audio/ghizlane-4fcf3b7fea.mp3"
+],
+"m": [
+"audio/hamid-4fcf3b7fea.mp3",
+"audio/jawad-4fcf3b7fea.mp3"
 ]
 },
 "كتهضر الإنجليزية": {
 "f": [
-"audio/sarah-83d0f4d809.mp3"
+"audio/ghizlane-83d0f4d809.mp3"
+],
+"m": [
+"audio/hamid-83d0f4d809.mp3",
+"audio/jawad-83d0f4d809.mp3"
 ]
 },
 "كتهضر الفرنساوية": {
 "f": [
-"audio/sarah-20abd82c7d.mp3"
+"audio/ghizlane-20abd82c7d.mp3"
+],
+"m": [
+"audio/hamid-20abd82c7d.mp3",
+"audio/jawad-20abd82c7d.mp3"
 ]
 },
 "هو صاحبي": {
 "f": [
-"audio/sarah-ba5d00535d.mp3"
+"audio/ghizlane-ba5d00535d.mp3"
+],
+"m": [
+"audio/hamid-ba5d00535d.mp3"
 ]
 },
 "هي عيانة": {
 "f": [
-"audio/sarah-9272abf645.mp3"
+"audio/ghizlane-9272abf645.mp3"
+],
+"m": [
+"audio/hamid-9272abf645.mp3"
 ]
 },
 "حنا عيانين": {
 "f": [
-"audio/sarah-54dda3114a.mp3"
+"audio/ghizlane-54dda3114a.mp3"
+],
+"m": [
+"audio/hamid-54dda3114a.mp3"
 ]
 },
 "هي من المغرب": {
 "f": [
-"audio/sarah-ac5214e34e.mp3"
+"audio/ghizlane-ac5214e34e.mp3"
+],
+"m": [
+"audio/hamid-ac5214e34e.mp3"
 ]
 },
 "حنا ساكنين فالمدينة": {
 "f": [
-"audio/sarah-6c75a283f9.mp3"
+"audio/ghizlane-6c75a283f9.mp3"
+],
+"m": [
+"audio/hamid-6c75a283f9.mp3"
 ]
 },
 "واش نتا من هنا": {
 "f": [
-"audio/sarah-5c4ec66c3d.mp3"
+"audio/ghizlane-5c4ec66c3d.mp3"
+],
+"m": [
+"audio/hamid-5c4ec66c3d.mp3"
 ]
 },
 "سلام منين نتا": {
 "m": [
-"audio/george-61c6a93e25.mp3"
+"audio/hamid-61c6a93e25.mp3"
 ]
 },
 "أنا من البرتغال و نتا": {
 "f": [
-"audio/sarah-e00840e287.mp3"
+"audio/ghizlane-e00840e287.mp3"
 ]
 },
 "أنا من فاس ولكن ساكن فكازا": {
 "m": [
-"audio/george-c8026f1603.mp3"
+"audio/hamid-c8026f1603.mp3"
 ]
 },
 "سميتي كريم و شنو كتدير": {
 "m": [
-"audio/george-d36c8a779d.mp3"
+"audio/hamid-d36c8a779d.mp3"
 ]
 },
 "كنقرا و كنتعلّم الدارجة": {
 "f": [
-"audio/sarah-a0f258338c.mp3"
+"audio/ghizlane-a0f258338c.mp3"
 ]
 },
 "مزيان بزاف متشرفين": {
 "m": [
-"audio/george-4d6ec98876.mp3"
+"audio/hamid-4d6ec98876.mp3"
 ]
 },
 "متشرفين أ صاحبي": {
 "f": [
-"audio/sarah-28982fd521.mp3"
+"audio/ghizlane-28982fd521.mp3"
 ]
 },
 "بغيت": {
-"f": [
-"audio/sarah-d312887a74.mp3"
+"m": [
+"audio/hamid-d312887a74.mp3",
+"audio/jawad-d312887a74.mp3"
 ]
 },
 "شنو بغيتي": {
 "f": [
-"audio/sarah-25a27afb46.mp3"
+"audio/ghizlane-25a27afb46.mp3"
+],
+"m": [
+"audio/hamid-25a27afb46.mp3",
+"audio/jawad-25a27afb46.mp3"
 ]
 },
 "كاين": {
 "f": [
-"audio/sarah-586ce8cd3e.mp3"
+"audio/ghizlane-586ce8cd3e.mp3"
+],
+"m": [
+"audio/hamid-586ce8cd3e.mp3",
+"audio/jawad-586ce8cd3e.mp3"
 ]
 },
 "واش كاين الويفي": {
 "f": [
-"audio/sarah-b7d558025d.mp3"
+"audio/ghizlane-b7d558025d.mp3"
+],
+"m": [
+"audio/hamid-b7d558025d.mp3",
+"audio/jawad-b7d558025d.mp3"
 ]
 },
 "عندي": {
 "f": [
-"audio/sarah-7d7ae6ac11.mp3"
+"audio/ghizlane-7d7ae6ac11.mp3"
+],
+"m": [
+"audio/hamid-7d7ae6ac11.mp3",
+"audio/jawad-7d7ae6ac11.mp3"
 ]
 },
 "ما عنديش": {
 "f": [
-"audio/sarah-160004cd71.mp3"
+"audio/ghizlane-160004cd71.mp3"
+],
+"m": [
+"audio/hamid-160004cd71.mp3",
+"audio/jawad-160004cd71.mp3"
 ]
 },
 "واش عندك": {
 "f": [
-"audio/sarah-efbe03499c.mp3"
+"audio/ghizlane-efbe03499c.mp3"
+],
+"m": [
+"audio/hamid-efbe03499c.mp3",
+"audio/jawad-efbe03499c.mp3"
 ]
 },
 "عطيني": {
 "f": [
-"audio/sarah-0e94cd6baf.mp3"
+"audio/ghizlane-0e94cd6baf.mp3"
+],
+"m": [
+"audio/hamid-0e94cd6baf.mp3",
+"audio/jawad-0e94cd6baf.mp3"
 ]
 },
 "أتاي": {
 "f": [
-"audio/sarah-96216044fc.mp3"
+"audio/ghizlane-96216044fc.mp3"
+],
+"m": [
+"audio/hamid-96216044fc.mp3",
+"audio/jawad-96216044fc.mp3"
 ]
 },
 "قهوة": {
 "f": [
-"audio/sarah-974c2ea911.mp3"
+"audio/ghizlane-974c2ea911.mp3"
+],
+"m": [
+"audio/hamid-974c2ea911.mp3",
+"audio/jawad-974c2ea911.mp3"
 ]
 },
 "قهوة نص نص": {
 "f": [
-"audio/sarah-48e97e4315.mp3"
+"audio/ghizlane-48e97e4315.mp3"
+],
+"m": [
+"audio/hamid-48e97e4315.mp3",
+"audio/jawad-48e97e4315.mp3"
 ]
 },
 "الما": {
 "f": [
-"audio/sarah-1393501358.mp3"
+"audio/ghizlane-1393501358.mp3"
+],
+"m": [
+"audio/hamid-1393501358.mp3",
+"audio/jawad-1393501358.mp3"
 ]
 },
 "قرعة د الما": {
 "f": [
-"audio/sarah-27f0b5d652.mp3"
+"audio/ghizlane-27f0b5d652.mp3"
+],
+"m": [
+"audio/hamid-27f0b5d652.mp3",
+"audio/jawad-27f0b5d652.mp3"
 ]
 },
 "الحليب": {
 "f": [
-"audio/sarah-b313d4a8d6.mp3"
+"audio/ghizlane-b313d4a8d6.mp3"
+],
+"m": [
+"audio/hamid-b313d4a8d6.mp3",
+"audio/jawad-b313d4a8d6.mp3"
 ]
 },
 "سكر": {
 "f": [
-"audio/sarah-6190d55818.mp3"
+"audio/ghizlane-6190d55818.mp3"
+],
+"m": [
+"audio/hamid-6190d55818.mp3",
+"audio/jawad-6190d55818.mp3"
 ]
 },
 "بلا سكر": {
 "f": [
-"audio/sarah-e81642e8bf.mp3"
+"audio/ghizlane-e81642e8bf.mp3"
+],
+"m": [
+"audio/hamid-e81642e8bf.mp3",
+"audio/jawad-e81642e8bf.mp3"
 ]
 },
 "شي حاجة": {
 "f": [
-"audio/sarah-bbe1e523a5.mp3"
+"audio/ghizlane-bbe1e523a5.mp3"
+],
+"m": [
+"audio/hamid-bbe1e523a5.mp3",
+"audio/jawad-bbe1e523a5.mp3"
 ]
 },
 "والو": {
 "f": [
-"audio/sarah-1bbef2663f.mp3"
+"audio/ghizlane-1bbef2663f.mp3"
+],
+"m": [
+"audio/hamid-1bbef2663f.mp3",
+"audio/jawad-1bbef2663f.mp3"
 ]
 },
 "زيد شوية": {
 "f": [
-"audio/sarah-dda9b684bb.mp3"
+"audio/ghizlane-dda9b684bb.mp3"
+],
+"m": [
+"audio/hamid-dda9b684bb.mp3",
+"audio/jawad-dda9b684bb.mp3"
 ]
 },
 "صافي": {
 "f": [
-"audio/sarah-dae1bc79b6.mp3"
+"audio/ghizlane-dae1bc79b6.mp3"
+],
+"m": [
+"audio/hamid-dae1bc79b6.mp3",
+"audio/jawad-dae1bc79b6.mp3"
 ]
 },
 "فين": {
 "f": [
-"audio/sarah-bd7faf996f.mp3"
+"audio/ghizlane-bd7faf996f.mp3"
+],
+"m": [
+"audio/hamid-bd7faf996f.mp3",
+"audio/jawad-bd7faf996f.mp3"
 ]
 },
 "فين الطواليط عافاك": {
 "f": [
-"audio/sarah-4112907394.mp3"
+"audio/ghizlane-4112907394.mp3"
+],
+"m": [
+"audio/hamid-4112907394.mp3",
+"audio/jawad-4112907394.mp3"
 ]
 },
 "شنو": {
 "f": [
-"audio/sarah-d29c859659.mp3"
+"audio/ghizlane-d29c859659.mp3"
+],
+"m": [
+"audio/hamid-d29c859659.mp3",
+"audio/jawad-d29c859659.mp3"
 ]
 },
 "الحساب عافاك": {
 "f": [
-"audio/sarah-ca20b0ee44.mp3"
+"audio/ghizlane-ca20b0ee44.mp3"
+],
+"m": [
+"audio/hamid-ca20b0ee44.mp3",
+"audio/jawad-ca20b0ee44.mp3"
 ]
 },
 "بالصحة": {
 "f": [
-"audio/sarah-5276e286bf.mp3"
+"audio/ghizlane-5276e286bf.mp3"
+],
+"m": [
+"audio/hamid-5276e286bf.mp3",
+"audio/jawad-5276e286bf.mp3"
 ]
 },
 "بغينا جوج أتاي": {
 "f": [
-"audio/sarah-157e6560ee.mp3"
+"audio/ghizlane-157e6560ee.mp3"
+],
+"m": [
+"audio/hamid-157e6560ee.mp3"
 ]
 },
 "واش بغيتي قهوة": {
 "f": [
-"audio/sarah-be0d04e9e2.mp3"
+"audio/ghizlane-be0d04e9e2.mp3"
+],
+"m": [
+"audio/hamid-be0d04e9e2.mp3"
 ]
 },
 "بغات الما": {
 "f": [
-"audio/sarah-e70037b78f.mp3"
+"audio/ghizlane-e70037b78f.mp3"
+],
+"m": [
+"audio/hamid-e70037b78f.mp3"
 ]
 },
 "بغا أتاي بلا سكر": {
 "f": [
-"audio/sarah-7587567451.mp3"
+"audio/ghizlane-7587567451.mp3"
+],
+"m": [
+"audio/hamid-7587567451.mp3"
 ]
 },
 "شنو بغاو": {
 "f": [
-"audio/sarah-3c4e35c61e.mp3"
+"audio/ghizlane-3c4e35c61e.mp3"
+],
+"m": [
+"audio/hamid-3c4e35c61e.mp3"
 ]
 },
 "ما بغيتش سكر": {
 "f": [
-"audio/sarah-c08a487027.mp3"
+"audio/ghizlane-c08a487027.mp3"
+],
+"m": [
+"audio/hamid-c08a487027.mp3"
 ]
 },
 "ما بغينا والو": {
 "f": [
-"audio/sarah-b78df4a2b1.mp3"
+"audio/ghizlane-b78df4a2b1.mp3"
+],
+"m": [
+"audio/hamid-b78df4a2b1.mp3"
 ]
 },
 "مرحبا شنو بغيتي": {
 "m": [
-"audio/george-90378b8a39.mp3"
+"audio/hamid-90378b8a39.mp3"
 ]
 },
 "بغيت أتاي عافاك": {
 "f": [
-"audio/sarah-12f984e38c.mp3"
+"audio/ghizlane-12f984e38c.mp3"
 ]
 },
 "بسكر ولا بلا سكر": {
 "m": [
-"audio/george-52cd2eb319.mp3"
+"audio/hamid-52cd2eb319.mp3"
 ]
 },
 "بشوية د السكر واش كاين الويفي": {
 "f": [
-"audio/sarah-045d69a424.mp3"
+"audio/ghizlane-045d69a424.mp3"
 ]
 },
 "إيه كاين بغيتي شي حاجة خرا": {
 "m": [
-"audio/george-e27dd00a45.mp3"
+"audio/hamid-e27dd00a45.mp3"
 ]
 },
 "لا صافي شكرا الحساب عافاك": {
 "f": [
-"audio/sarah-8110812722.mp3"
+"audio/ghizlane-8110812722.mp3"
 ]
 },
 "عشرين درهم بالصحة": {
 "m": [
-"audio/george-bb3f6988d6.mp3"
+"audio/hamid-bb3f6988d6.mp3"
 ]
 },
 "شحال": {
 "f": [
-"audio/sarah-d8e32d9a94.mp3"
+"audio/ghizlane-d8e32d9a94.mp3"
+],
+"m": [
+"audio/hamid-d8e32d9a94.mp3",
+"audio/jawad-d8e32d9a94.mp3"
 ]
 },
 "واحد": {
 "f": [
-"audio/sarah-91bd5660dc.mp3"
+"audio/ghizlane-91bd5660dc.mp3"
+],
+"m": [
+"audio/hamid-91bd5660dc.mp3",
+"audio/jawad-91bd5660dc.mp3"
 ]
 },
 "جوج": {
 "f": [
-"audio/sarah-87758faefc.mp3"
+"audio/ghizlane-87758faefc.mp3"
+],
+"m": [
+"audio/hamid-87758faefc.mp3",
+"audio/jawad-87758faefc.mp3"
 ]
 },
 "تلاتة": {
 "f": [
-"audio/sarah-2d1560d33c.mp3"
+"audio/ghizlane-2d1560d33c.mp3"
+],
+"m": [
+"audio/hamid-2d1560d33c.mp3",
+"audio/jawad-2d1560d33c.mp3"
 ]
 },
 "ربعة": {
 "f": [
-"audio/sarah-170a123496.mp3"
+"audio/ghizlane-170a123496.mp3"
+],
+"m": [
+"audio/hamid-170a123496.mp3",
+"audio/jawad-170a123496.mp3"
 ]
 },
 "خمسة": {
 "f": [
-"audio/sarah-9e2e223b9d.mp3"
+"audio/ghizlane-9e2e223b9d.mp3"
+],
+"m": [
+"audio/hamid-9e2e223b9d.mp3",
+"audio/jawad-9e2e223b9d.mp3"
 ]
 },
 "ستة": {
 "f": [
-"audio/sarah-8e900d23cc.mp3"
+"audio/ghizlane-8e900d23cc.mp3"
+],
+"m": [
+"audio/hamid-8e900d23cc.mp3",
+"audio/jawad-8e900d23cc.mp3"
 ]
 },
 "سبعة": {
 "f": [
-"audio/sarah-2aa605ccfe.mp3"
+"audio/ghizlane-2aa605ccfe.mp3"
+],
+"m": [
+"audio/hamid-2aa605ccfe.mp3",
+"audio/jawad-2aa605ccfe.mp3"
 ]
 },
 "تمنية": {
 "f": [
-"audio/sarah-a947eef1d3.mp3"
+"audio/ghizlane-a947eef1d3.mp3"
+],
+"m": [
+"audio/hamid-a947eef1d3.mp3",
+"audio/jawad-a947eef1d3.mp3"
 ]
 },
 "تسعود": {
 "f": [
-"audio/sarah-29765cb186.mp3"
+"audio/ghizlane-29765cb186.mp3"
+],
+"m": [
+"audio/hamid-29765cb186.mp3",
+"audio/jawad-29765cb186.mp3"
 ]
 },
 "عشرة": {
 "f": [
-"audio/sarah-00aaa8ea55.mp3"
+"audio/ghizlane-00aaa8ea55.mp3"
+],
+"m": [
+"audio/hamid-00aaa8ea55.mp3",
+"audio/jawad-00aaa8ea55.mp3"
 ]
 },
 "درهم": {
 "f": [
-"audio/sarah-983cb0a018.mp3"
+"audio/ghizlane-983cb0a018.mp3"
+],
+"m": [
+"audio/hamid-983cb0a018.mp3",
+"audio/jawad-983cb0a018.mp3"
 ]
 },
 "حداش": {
 "f": [
-"audio/sarah-22827369f7.mp3"
+"audio/ghizlane-22827369f7.mp3"
+],
+"m": [
+"audio/hamid-22827369f7.mp3",
+"audio/jawad-22827369f7.mp3"
 ]
 },
 "طناش": {
 "f": [
-"audio/sarah-d141d8df80.mp3"
+"audio/ghizlane-d141d8df80.mp3"
+],
+"m": [
+"audio/hamid-d141d8df80.mp3",
+"audio/jawad-d141d8df80.mp3"
 ]
 },
 "خمسطاش": {
 "f": [
-"audio/sarah-10a42d023c.mp3"
+"audio/ghizlane-10a42d023c.mp3"
+],
+"m": [
+"audio/hamid-10a42d023c.mp3",
+"audio/jawad-10a42d023c.mp3"
 ]
 },
 "عشرين": {
 "f": [
-"audio/sarah-a1da845834.mp3"
+"audio/ghizlane-a1da845834.mp3"
+],
+"m": [
+"audio/hamid-a1da845834.mp3",
+"audio/jawad-a1da845834.mp3"
 ]
 },
 "خمسة و عشرين": {
 "f": [
-"audio/sarah-216f0f6348.mp3"
+"audio/ghizlane-216f0f6348.mp3"
+],
+"m": [
+"audio/hamid-216f0f6348.mp3",
+"audio/jawad-216f0f6348.mp3"
 ]
 },
 "تلاتين": {
 "f": [
-"audio/sarah-4f6194acf8.mp3"
+"audio/ghizlane-4f6194acf8.mp3"
+],
+"m": [
+"audio/hamid-4f6194acf8.mp3",
+"audio/jawad-4f6194acf8.mp3"
 ]
 },
 "ربعين": {
 "f": [
-"audio/sarah-7b308d35c8.mp3"
+"audio/ghizlane-7b308d35c8.mp3"
+],
+"m": [
+"audio/hamid-7b308d35c8.mp3",
+"audio/jawad-7b308d35c8.mp3"
 ]
 },
 "خمسين": {
 "f": [
-"audio/sarah-0cea7e90a5.mp3"
+"audio/ghizlane-0cea7e90a5.mp3"
+],
+"m": [
+"audio/hamid-0cea7e90a5.mp3",
+"audio/jawad-0cea7e90a5.mp3"
 ]
 },
 "مية": {
 "f": [
-"audio/sarah-5d76f6510a.mp3"
+"audio/ghizlane-5d76f6510a.mp3"
+],
+"m": [
+"audio/hamid-5d76f6510a.mp3",
+"audio/jawad-5d76f6510a.mp3"
 ]
 },
 "ميتين": {
 "f": [
-"audio/sarah-b7a3e52814.mp3"
+"audio/ghizlane-b7a3e52814.mp3"
+],
+"m": [
+"audio/hamid-b7a3e52814.mp3",
+"audio/jawad-b7a3e52814.mp3"
 ]
 },
 "ألف": {
 "f": [
-"audio/sarah-7299c27f25.mp3"
+"audio/ghizlane-7299c27f25.mp3"
+],
+"m": [
+"audio/hamid-7299c27f25.mp3",
+"audio/jawad-7299c27f25.mp3"
 ]
 },
 "نص": {
 "f": [
-"audio/sarah-4ddc213545.mp3"
+"audio/ghizlane-4ddc213545.mp3"
+],
+"m": [
+"audio/hamid-4ddc213545.mp3",
+"audio/jawad-4ddc213545.mp3"
 ]
 },
 "ريال": {
 "f": [
-"audio/sarah-a2623ac837.mp3"
+"audio/ghizlane-a2623ac837.mp3"
+],
+"m": [
+"audio/hamid-a2623ac837.mp3",
+"audio/jawad-a2623ac837.mp3"
 ]
 },
 "شحال فالساعة": {
 "f": [
-"audio/sarah-f2eba51ddb.mp3"
+"audio/ghizlane-f2eba51ddb.mp3"
+],
+"m": [
+"audio/hamid-f2eba51ddb.mp3",
+"audio/jawad-f2eba51ddb.mp3"
 ]
 },
 "الجوج و نص": {
 "f": [
-"audio/sarah-5566f3d944.mp3"
+"audio/ghizlane-5566f3d944.mp3"
+],
+"m": [
+"audio/hamid-5566f3d944.mp3",
+"audio/jawad-5566f3d944.mp3"
 ]
 },
 "خمسة و تلاتين درهم": {
 "f": [
-"audio/sarah-fe3dbd6b67.mp3"
+"audio/ghizlane-fe3dbd6b67.mp3"
+],
+"m": [
+"audio/hamid-fe3dbd6b67.mp3"
 ]
 },
 "ستة و ربعين": {
 "f": [
-"audio/sarah-9dcd5db89a.mp3"
+"audio/ghizlane-9dcd5db89a.mp3"
+],
+"m": [
+"audio/hamid-9dcd5db89a.mp3"
 ]
 },
 "مية و خمسين درهم": {
 "f": [
-"audio/sarah-ccb3c6fd20.mp3"
+"audio/ghizlane-ccb3c6fd20.mp3"
+],
+"m": [
+"audio/hamid-ccb3c6fd20.mp3"
 ]
 },
 "مية و عشرين": {
 "f": [
-"audio/sarah-41f0b6a18e.mp3"
+"audio/ghizlane-41f0b6a18e.mp3"
+],
+"m": [
+"audio/hamid-41f0b6a18e.mp3"
 ]
 },
 "جوج قهوات ربعة و عشرين درهم": {
 "f": [
-"audio/sarah-8bbea0211b.mp3"
+"audio/ghizlane-8bbea0211b.mp3"
+],
+"m": [
+"audio/hamid-8bbea0211b.mp3"
 ]
 },
 "هادي الخمسة": {
 "f": [
-"audio/sarah-eb41208e27.mp3"
+"audio/ghizlane-eb41208e27.mp3"
+],
+"m": [
+"audio/hamid-eb41208e27.mp3"
 ]
 },
 "سلام واش عندك خبز": {
 "f": [
-"audio/sarah-9a5ab13fdf.mp3"
+"audio/ghizlane-9a5ab13fdf.mp3"
 ]
 },
 "إيه شحال بغيتي": {
 "m": [
-"audio/george-4644ca5e57.mp3"
+"audio/hamid-4644ca5e57.mp3"
 ]
 },
 "عطيني جوج و قرعة د الما": {
 "f": [
-"audio/sarah-4d23316d4f.mp3"
+"audio/ghizlane-4d23316d4f.mp3"
 ]
 },
 "ها هوما شي حاجة خرا": {
 "m": [
-"audio/george-e0451b8691.mp3"
+"audio/hamid-e0451b8691.mp3"
 ]
 },
 "لا صافي شحال": {
 "f": [
-"audio/sarah-c3fa2ec50d.mp3"
+"audio/ghizlane-c3fa2ec50d.mp3"
 ]
 },
 "تمنية د الدراهم": {
 "m": [
-"audio/george-e240d52580.mp3"
+"audio/hamid-e240d52580.mp3"
 ]
 },
 "ها عشرة": {
 "f": [
-"audio/sarah-5e2723092f.mp3"
+"audio/ghizlane-5e2723092f.mp3"
 ]
 },
 "و ها جوج د الدراهم شكرا": {
 "m": [
-"audio/george-d40603d757.mp3"
+"audio/hamid-d40603d757.mp3"
 ]
 },
 "شحال هادا": {
 "f": [
-"audio/sarah-9a30960cc4.mp3"
+"audio/ghizlane-9a30960cc4.mp3"
+],
+"m": [
+"audio/hamid-9a30960cc4.mp3",
+"audio/jawad-9a30960cc4.mp3"
 ]
 },
 "هادا": {
 "f": [
-"audio/sarah-63a8c0d84c.mp3"
+"audio/ghizlane-63a8c0d84c.mp3"
+],
+"m": [
+"audio/hamid-63a8c0d84c.mp3",
+"audio/jawad-63a8c0d84c.mp3"
 ]
 },
 "هادي": {
 "f": [
-"audio/sarah-0907126c6b.mp3"
+"audio/ghizlane-0907126c6b.mp3"
+],
+"m": [
+"audio/hamid-0907126c6b.mp3"
 ]
 },
 "غالي": {
 "f": [
-"audio/sarah-35142f13b1.mp3",
-"audio/laura-35142f13b1.mp3"
+"audio/ghizlane-35142f13b1.mp3"
 ],
 "m": [
-"audio/george-35142f13b1.mp3"
+"audio/hamid-35142f13b1.mp3",
+"audio/jawad-35142f13b1.mp3"
 ]
 },
 "بزاف": {
 "f": [
-"audio/sarah-05ab2d38fa.mp3"
+"audio/ghizlane-05ab2d38fa.mp3"
+],
+"m": [
+"audio/hamid-05ab2d38fa.mp3",
+"audio/jawad-05ab2d38fa.mp3"
 ]
 },
 "غالي بزاف": {
 "f": [
-"audio/sarah-29e36fbd68.mp3"
+"audio/ghizlane-29e36fbd68.mp3"
+],
+"m": [
+"audio/hamid-29e36fbd68.mp3",
+"audio/jawad-29e36fbd68.mp3"
 ]
 },
 "رخيص": {
 "f": [
-"audio/sarah-bb4c2d78af.mp3"
+"audio/ghizlane-bb4c2d78af.mp3"
+],
+"m": [
+"audio/hamid-bb4c2d78af.mp3",
+"audio/jawad-bb4c2d78af.mp3"
 ]
 },
 "شوية": {
 "f": [
-"audio/sarah-93a5af23b2.mp3"
+"audio/ghizlane-93a5af23b2.mp3"
+],
+"m": [
+"audio/hamid-93a5af23b2.mp3",
+"audio/jawad-93a5af23b2.mp3"
 ]
 },
 "نقص شوية": {
 "f": [
-"audio/sarah-435eec3096.mp3"
+"audio/ghizlane-435eec3096.mp3"
+],
+"m": [
+"audio/hamid-435eec3096.mp3",
+"audio/jawad-435eec3096.mp3"
 ]
 },
 "آخر تمن": {
 "f": [
-"audio/sarah-b77190baf4.mp3"
+"audio/ghizlane-b77190baf4.mp3"
+],
+"m": [
+"audio/hamid-b77190baf4.mp3",
+"audio/jawad-b77190baf4.mp3"
 ]
 },
 "غادي نعطيك خمسين": {
 "f": [
-"audio/sarah-26a061be57.mp3"
+"audio/ghizlane-26a061be57.mp3"
+],
+"m": [
+"audio/hamid-26a061be57.mp3",
+"audio/jawad-26a061be57.mp3"
 ]
 },
 "غير كنشوف": {
 "f": [
-"audio/sarah-0199afe8ff.mp3"
+"audio/ghizlane-0199afe8ff.mp3"
+],
+"m": [
+"audio/hamid-0199afe8ff.mp3",
+"audio/jawad-0199afe8ff.mp3"
 ]
 },
 "عجبني": {
 "f": [
-"audio/sarah-e6c1dd87b7.mp3"
+"audio/ghizlane-e6c1dd87b7.mp3"
+],
+"m": [
+"audio/hamid-e6c1dd87b7.mp3",
+"audio/jawad-e6c1dd87b7.mp3"
 ]
 },
 "ما عجبنيش": {
 "f": [
-"audio/sarah-aaeba11c36.mp3"
+"audio/ghizlane-aaeba11c36.mp3"
+],
+"m": [
+"audio/hamid-aaeba11c36.mp3",
+"audio/jawad-aaeba11c36.mp3"
 ]
 },
 "بغيت هادا": {
 "f": [
-"audio/sarah-89a24a72d2.mp3"
+"audio/ghizlane-89a24a72d2.mp3"
+],
+"m": [
+"audio/hamid-89a24a72d2.mp3",
+"audio/jawad-89a24a72d2.mp3"
 ]
 },
 "غادي ناخد هادا": {
 "f": [
-"audio/sarah-f971af9c3a.mp3"
+"audio/ghizlane-f971af9c3a.mp3"
+],
+"m": [
+"audio/hamid-f971af9c3a.mp3",
+"audio/jawad-f971af9c3a.mp3"
 ]
 },
 "واحد آخر": {
 "f": [
-"audio/sarah-b7647439ff.mp3"
+"audio/ghizlane-b7647439ff.mp3"
+],
+"m": [
+"audio/hamid-b7647439ff.mp3",
+"audio/jawad-b7647439ff.mp3"
 ]
 },
 "كبير": {
 "f": [
-"audio/sarah-11da4f18dd.mp3"
+"audio/ghizlane-11da4f18dd.mp3"
+],
+"m": [
+"audio/hamid-11da4f18dd.mp3",
+"audio/jawad-11da4f18dd.mp3"
 ]
 },
 "صغير": {
 "f": [
-"audio/sarah-e476741781.mp3"
+"audio/ghizlane-e476741781.mp3"
+],
+"m": [
+"audio/hamid-e476741781.mp3",
+"audio/jawad-e476741781.mp3"
 ]
 },
 "زوين": {
 "f": [
-"audio/sarah-4802b184d6.mp3"
+"audio/ghizlane-4802b184d6.mp3"
+],
+"m": [
+"audio/hamid-4802b184d6.mp3",
+"audio/jawad-4802b184d6.mp3"
 ]
 },
 "الفلوس": {
 "f": [
-"audio/sarah-7fa174cfc2.mp3"
+"audio/ghizlane-7fa174cfc2.mp3"
+],
+"m": [
+"audio/hamid-7fa174cfc2.mp3",
+"audio/jawad-7fa174cfc2.mp3"
 ]
 },
 "الحانوت": {
 "f": [
-"audio/sarah-5e50b2ca7a.mp3"
+"audio/ghizlane-5e50b2ca7a.mp3"
+],
+"m": [
+"audio/hamid-5e50b2ca7a.mp3",
+"audio/jawad-5e50b2ca7a.mp3"
 ]
 },
 "ما عنديش الصرف": {
 "f": [
-"audio/sarah-a51605fc0d.mp3"
+"audio/ghizlane-a51605fc0d.mp3"
+],
+"m": [
+"audio/hamid-a51605fc0d.mp3",
+"audio/jawad-a51605fc0d.mp3"
 ]
 },
 "الباقي": {
 "f": [
-"audio/sarah-5dade05937.mp3"
+"audio/ghizlane-5dade05937.mp3"
+],
+"m": [
+"audio/hamid-5dade05937.mp3",
+"audio/jawad-5dade05937.mp3"
 ]
 },
 "كحل": {
 "f": [
-"audio/sarah-c66412d9ea.mp3"
+"audio/ghizlane-c66412d9ea.mp3"
+],
+"m": [
+"audio/hamid-c66412d9ea.mp3",
+"audio/jawad-c66412d9ea.mp3"
 ]
 },
 "بيض": {
 "f": [
-"audio/sarah-ed20111241.mp3"
+"audio/ghizlane-ed20111241.mp3"
+],
+"m": [
+"audio/hamid-ed20111241.mp3",
+"audio/jawad-ed20111241.mp3"
 ]
 },
 "حمر": {
 "f": [
-"audio/sarah-5b0935ae7d.mp3"
+"audio/ghizlane-5b0935ae7d.mp3"
+],
+"m": [
+"audio/hamid-5b0935ae7d.mp3",
+"audio/jawad-5b0935ae7d.mp3"
 ]
 },
 "زرق": {
 "f": [
-"audio/sarah-7aff0756c3.mp3"
+"audio/ghizlane-7aff0756c3.mp3"
+],
+"m": [
+"audio/hamid-7aff0756c3.mp3",
+"audio/jawad-7aff0756c3.mp3"
 ]
 },
 "خضر": {
 "f": [
-"audio/sarah-1a82f06d5d.mp3"
+"audio/ghizlane-1a82f06d5d.mp3"
+],
+"m": [
+"audio/hamid-1a82f06d5d.mp3",
+"audio/jawad-1a82f06d5d.mp3"
 ]
 },
 "هادا غالي": {
 "f": [
-"audio/sarah-53fc4ec78a.mp3"
+"audio/ghizlane-53fc4ec78a.mp3"
+],
+"m": [
+"audio/hamid-53fc4ec78a.mp3"
 ]
 },
 "هادي غالية بزاف": {
 "f": [
-"audio/sarah-c73233856a.mp3"
+"audio/ghizlane-c73233856a.mp3"
+],
+"m": [
+"audio/hamid-c73233856a.mp3"
 ]
 },
 "دار كبيرة": {
 "f": [
-"audio/sarah-c3fd63a547.mp3"
+"audio/ghizlane-c3fd63a547.mp3"
+],
+"m": [
+"audio/hamid-c3fd63a547.mp3"
 ]
 },
 "الحانوت الصغير": {
 "f": [
-"audio/sarah-d5a4c6c75f.mp3"
+"audio/ghizlane-d5a4c6c75f.mp3"
+],
+"m": [
+"audio/hamid-d5a4c6c75f.mp3"
 ]
 },
 "واش عندك شي واحد رخيص": {
 "f": [
-"audio/sarah-4ea6fe1060.mp3"
+"audio/ghizlane-4ea6fe1060.mp3"
+],
+"m": [
+"audio/hamid-4ea6fe1060.mp3"
 ]
 },
 "بغيت الحمر": {
 "f": [
-"audio/sarah-ea1a9da4f4.mp3"
+"audio/ghizlane-ea1a9da4f4.mp3"
+],
+"m": [
+"audio/hamid-ea1a9da4f4.mp3"
 ]
 },
 "مرحبا شوف كلشي زوين": {
 "m": [
-"audio/george-e72e315f25.mp3"
+"audio/hamid-e72e315f25.mp3"
 ]
 },
 "ميتين درهم": {
 "m": [
-"audio/george-f27bff7dbe.mp3"
+"audio/hamid-f27bff7dbe.mp3"
 ]
 },
 "لا غالي بزاف نقص شوية": {
 "f": [
-"audio/sarah-66ed410f90.mp3"
+"audio/ghizlane-66ed410f90.mp3"
 ]
 },
 "واخا مية و خمسين": {
 "m": [
-"audio/george-aa310a7b72.mp3"
+"audio/hamid-aa310a7b72.mp3"
 ]
 },
 "غادي نعطيك مية": {
 "f": [
-"audio/sarah-f481462677.mp3"
+"audio/ghizlane-f481462677.mp3"
 ]
 },
 "مية و عشرين آخر تمن": {
 "m": [
-"audio/george-4abb547fab.mp3"
+"audio/hamid-4abb547fab.mp3"
 ]
 },
 "واخا غادي ناخدو ها الفلوس": {
 "f": [
-"audio/sarah-b62bb91c06.mp3"
+"audio/ghizlane-b62bb91c06.mp3"
 ]
 },
 "بغيت نمشي ل": {
 "f": [
-"audio/sarah-2f9eff33f5.mp3"
+"audio/ghizlane-2f9eff33f5.mp3"
+],
+"m": [
+"audio/hamid-2f9eff33f5.mp3",
+"audio/jawad-2f9eff33f5.mp3"
 ]
 },
 "وصّلني ل": {
 "f": [
-"audio/sarah-88390ce402.mp3"
+"audio/ghizlane-88390ce402.mp3"
+],
+"m": [
+"audio/hamid-88390ce402.mp3",
+"audio/jawad-88390ce402.mp3"
 ]
 },
 "طاكسي صغير": {
 "f": [
-"audio/sarah-9de40370c5.mp3"
+"audio/ghizlane-9de40370c5.mp3"
+],
+"m": [
+"audio/hamid-9de40370c5.mp3",
+"audio/jawad-9de40370c5.mp3"
 ]
 },
 "طاكسي كبير": {
 "f": [
-"audio/sarah-76adf94245.mp3"
+"audio/ghizlane-76adf94245.mp3"
+],
+"m": [
+"audio/hamid-76adf94245.mp3",
+"audio/jawad-76adf94245.mp3"
 ]
 },
 "الكونتور عافاك": {
 "f": [
-"audio/sarah-9ee4f232e4.mp3"
+"audio/ghizlane-9ee4f232e4.mp3"
+],
+"m": [
+"audio/hamid-9ee4f232e4.mp3",
+"audio/jawad-9ee4f232e4.mp3"
 ]
 },
 "شحال ل": {
 "f": [
-"audio/sarah-9c100e2c05.mp3"
+"audio/ghizlane-9c100e2c05.mp3"
+],
+"m": [
+"audio/hamid-9c100e2c05.mp3",
+"audio/jawad-9c100e2c05.mp3"
 ]
 },
 "سير نيشان": {
 "f": [
-"audio/sarah-5c000dbf8e.mp3"
+"audio/ghizlane-5c000dbf8e.mp3"
+],
+"m": [
+"audio/hamid-5c000dbf8e.mp3",
+"audio/jawad-5c000dbf8e.mp3"
 ]
 },
 "على ليمن": {
 "f": [
-"audio/sarah-a7b32633eb.mp3"
+"audio/ghizlane-a7b32633eb.mp3"
+],
+"m": [
+"audio/hamid-a7b32633eb.mp3",
+"audio/jawad-a7b32633eb.mp3"
 ]
 },
 "على ليسر": {
 "f": [
-"audio/sarah-1db5ba08b6.mp3"
+"audio/ghizlane-1db5ba08b6.mp3"
+],
+"m": [
+"audio/hamid-1db5ba08b6.mp3",
+"audio/jawad-1db5ba08b6.mp3"
 ]
 },
 "دور": {
 "f": [
-"audio/sarah-0148b25f88.mp3"
+"audio/ghizlane-0148b25f88.mp3"
+],
+"m": [
+"audio/hamid-0148b25f88.mp3",
+"audio/jawad-0148b25f88.mp3"
 ]
 },
 "حبس هنا": {
 "f": [
-"audio/sarah-573fb4adf2.mp3"
+"audio/ghizlane-573fb4adf2.mp3"
+],
+"m": [
+"audio/hamid-573fb4adf2.mp3",
+"audio/jawad-573fb4adf2.mp3"
 ]
 },
 "هنا": {
 "f": [
-"audio/sarah-8f493b6134.mp3",
-"audio/laura-8f493b6134.mp3"
+"audio/ghizlane-8f493b6134.mp3"
 ],
 "m": [
-"audio/george-8f493b6134.mp3"
+"audio/hamid-8f493b6134.mp3",
+"audio/jawad-8f493b6134.mp3"
 ]
 },
 "تما": {
 "f": [
-"audio/sarah-4e85ec8e60.mp3"
+"audio/ghizlane-4e85ec8e60.mp3"
+],
+"m": [
+"audio/hamid-4e85ec8e60.mp3",
+"audio/jawad-4e85ec8e60.mp3"
 ]
 },
 "قريب": {
 "f": [
-"audio/sarah-5d0c689a8e.mp3"
+"audio/ghizlane-5d0c689a8e.mp3"
+],
+"m": [
+"audio/hamid-5d0c689a8e.mp3",
+"audio/jawad-5d0c689a8e.mp3"
 ]
 },
 "بعيد": {
 "f": [
-"audio/sarah-9dcbfde29e.mp3"
+"audio/ghizlane-9dcbfde29e.mp3"
+],
+"m": [
+"audio/hamid-9dcbfde29e.mp3",
+"audio/jawad-9dcbfde29e.mp3"
 ]
 },
 "واش بعيد من هنا": {
 "f": [
-"audio/sarah-6412b2e61d.mp3"
+"audio/ghizlane-6412b2e61d.mp3"
+],
+"m": [
+"audio/hamid-6412b2e61d.mp3",
+"audio/jawad-6412b2e61d.mp3"
 ]
 },
 "قدام": {
-"f": [
-"audio/sarah-b5b8e75890.mp3"
+"m": [
+"audio/hamid-b5b8e75890.mp3",
+"audio/jawad-b5b8e75890.mp3"
 ]
 },
 "حدا": {
 "f": [
-"audio/sarah-bf91a5827d.mp3"
+"audio/ghizlane-bf91a5827d.mp3"
+],
+"m": [
+"audio/hamid-bf91a5827d.mp3",
+"audio/jawad-bf91a5827d.mp3"
 ]
 },
 "مورا": {
 "f": [
-"audio/sarah-7c7f44cae4.mp3"
+"audio/ghizlane-7c7f44cae4.mp3"
+],
+"m": [
+"audio/hamid-7c7f44cae4.mp3",
+"audio/jawad-7c7f44cae4.mp3"
 ]
 },
 "المحطة": {
 "f": [
-"audio/sarah-1962247355.mp3"
+"audio/ghizlane-1962247355.mp3"
+],
+"m": [
+"audio/hamid-1962247355.mp3",
+"audio/jawad-1962247355.mp3"
 ]
 },
 "المطار": {
 "f": [
-"audio/sarah-982c91325d.mp3"
+"audio/ghizlane-982c91325d.mp3"
+],
+"m": [
+"audio/hamid-982c91325d.mp3",
+"audio/jawad-982c91325d.mp3"
 ]
 },
 "التران": {
 "f": [
-"audio/sarah-f93a7629e8.mp3"
+"audio/ghizlane-f93a7629e8.mp3"
+],
+"m": [
+"audio/hamid-f93a7629e8.mp3",
+"audio/jawad-f93a7629e8.mp3"
 ]
 },
 "الكار": {
 "f": [
-"audio/sarah-552821dba5.mp3"
+"audio/ghizlane-552821dba5.mp3"
+],
+"m": [
+"audio/hamid-552821dba5.mp3",
+"audio/jawad-552821dba5.mp3"
 ]
 },
 "الزنقة": {
 "f": [
-"audio/sarah-9525066367.mp3"
+"audio/ghizlane-9525066367.mp3"
+],
+"m": [
+"audio/hamid-9525066367.mp3",
+"audio/jawad-9525066367.mp3"
 ]
 },
 "الطريق": {
 "f": [
-"audio/sarah-0aa1b79f6a.mp3"
+"audio/ghizlane-0aa1b79f6a.mp3"
+],
+"m": [
+"audio/hamid-0aa1b79f6a.mp3",
+"audio/jawad-0aa1b79f6a.mp3"
 ]
 },
 "إمتى كيخرج التران": {
 "f": [
-"audio/sarah-647d4dec1d.mp3"
+"audio/ghizlane-647d4dec1d.mp3"
+],
+"m": [
+"audio/hamid-647d4dec1d.mp3",
+"audio/jawad-647d4dec1d.mp3"
 ]
 },
 "بشوية": {
 "f": [
-"audio/sarah-81eac2161f.mp3"
+"audio/ghizlane-81eac2161f.mp3"
+],
+"m": [
+"audio/hamid-81eac2161f.mp3",
+"audio/jawad-81eac2161f.mp3"
 ]
 },
 "دغيا": {
 "f": [
-"audio/sarah-24da305a6f.mp3"
+"audio/ghizlane-24da305a6f.mp3"
+],
+"m": [
+"audio/hamid-24da305a6f.mp3",
+"audio/jawad-24da305a6f.mp3"
 ]
 },
 "تلفت": {
 "f": [
-"audio/sarah-f9139b3129.mp3"
+"audio/ghizlane-f9139b3129.mp3"
+],
+"m": [
+"audio/hamid-f9139b3129.mp3",
+"audio/jawad-f9139b3129.mp3"
 ]
 },
 "سير نيشان و دور على ليمن": {
 "f": [
-"audio/sarah-1ce291394b.mp3"
+"audio/ghizlane-1ce291394b.mp3"
+],
+"m": [
+"audio/hamid-1ce291394b.mp3"
 ]
 },
 "حبس حدا المحطة": {
 "f": [
-"audio/sarah-3beceacadb.mp3"
+"audio/ghizlane-3beceacadb.mp3"
+],
+"m": [
+"audio/hamid-3beceacadb.mp3"
 ]
 },
 "سيري على ليسر": {
 "f": [
-"audio/sarah-f45cf84bda.mp3"
+"audio/ghizlane-f45cf84bda.mp3"
+],
+"m": [
+"audio/hamid-f45cf84bda.mp3"
 ]
 },
 "أجي هنا": {
 "f": [
-"audio/sarah-0c30c8a256.mp3"
+"audio/ghizlane-0c30c8a256.mp3"
+],
+"m": [
+"audio/hamid-0c30c8a256.mp3"
 ]
 },
 "شوف راه قريب": {
 "f": [
-"audio/sarah-2e1695d2e6.mp3"
+"audio/ghizlane-2e1695d2e6.mp3"
+],
+"m": [
+"audio/hamid-2e1695d2e6.mp3"
 ]
 },
 "وصّلني للمطار عافاك": {
 "f": [
-"audio/sarah-3f1a3a4815.mp3"
+"audio/ghizlane-3f1a3a4815.mp3"
+],
+"m": [
+"audio/hamid-3f1a3a4815.mp3"
 ]
 },
 "سلام بغيت نمشي للمحطة": {
 "f": [
-"audio/sarah-055722f6d4.mp3"
+"audio/ghizlane-055722f6d4.mp3"
 ]
 },
 "واخا طلع": {
 "m": [
-"audio/george-dabe0f15e8.mp3"
+"audio/hamid-dabe0f15e8.mp3"
 ]
 },
 "الكونتور عافاك واش بعيد": {
 "f": [
-"audio/sarah-52242ada40.mp3"
+"audio/ghizlane-52242ada40.mp3"
 ]
 },
 "لا قريب عشرة د الدقايق": {
 "m": [
-"audio/george-92c1a71f56.mp3"
+"audio/hamid-92c1a71f56.mp3"
 ]
 },
 "ما عرفتش واقيلا فالخمسة": {
 "m": [
-"audio/george-b14ee56576.mp3"
+"audio/hamid-b14ee56576.mp3"
 ]
 },
 "حبس هنا عافاك شحال": {
 "f": [
-"audio/sarah-ef6c30f58a.mp3"
+"audio/ghizlane-ef6c30f58a.mp3"
 ]
 },
 "خمسطاش درهم": {
 "m": [
-"audio/george-87535750b5.mp3"
+"audio/hamid-87535750b5.mp3"
 ]
 },
 "الماكلة": {
 "f": [
-"audio/sarah-a7e9fb69e2.mp3"
+"audio/ghizlane-a7e9fb69e2.mp3"
+],
+"m": [
+"audio/hamid-a7e9fb69e2.mp3",
+"audio/jawad-a7e9fb69e2.mp3"
 ]
 },
 "خبز": {
 "f": [
-"audio/sarah-0ff3c361e2.mp3"
+"audio/ghizlane-0ff3c361e2.mp3"
+],
+"m": [
+"audio/hamid-0ff3c361e2.mp3",
+"audio/jawad-0ff3c361e2.mp3"
 ]
 },
 "اللحم": {
 "f": [
-"audio/sarah-b253d41984.mp3"
+"audio/ghizlane-b253d41984.mp3"
+],
+"m": [
+"audio/hamid-b253d41984.mp3",
+"audio/jawad-b253d41984.mp3"
 ]
 },
 "دجاج": {
 "f": [
-"audio/sarah-e2303d235b.mp3"
+"audio/ghizlane-e2303d235b.mp3"
+],
+"m": [
+"audio/hamid-e2303d235b.mp3",
+"audio/jawad-e2303d235b.mp3"
 ]
 },
 "الحوت": {
 "f": [
-"audio/sarah-6c6cab9afe.mp3"
+"audio/ghizlane-6c6cab9afe.mp3"
+],
+"m": [
+"audio/hamid-6c6cab9afe.mp3",
+"audio/jawad-6c6cab9afe.mp3"
 ]
 },
 "الخضرة": {
 "f": [
-"audio/sarah-d8ce9af45d.mp3"
+"audio/ghizlane-d8ce9af45d.mp3"
+],
+"m": [
+"audio/hamid-d8ce9af45d.mp3",
+"audio/jawad-d8ce9af45d.mp3"
 ]
 },
 "الفاكية": {
 "f": [
-"audio/sarah-503227079b.mp3"
+"audio/ghizlane-503227079b.mp3"
+],
+"m": [
+"audio/hamid-503227079b.mp3",
+"audio/jawad-503227079b.mp3"
 ]
 },
 "البيض": {
 "f": [
-"audio/sarah-1da00f7607.mp3"
+"audio/ghizlane-1da00f7607.mp3"
+],
+"m": [
+"audio/hamid-1da00f7607.mp3",
+"audio/jawad-1da00f7607.mp3"
 ]
 },
 "طاجين": {
 "f": [
-"audio/sarah-339bb14c0e.mp3"
+"audio/ghizlane-339bb14c0e.mp3"
+],
+"m": [
+"audio/hamid-339bb14c0e.mp3",
+"audio/jawad-339bb14c0e.mp3"
 ]
 },
 "سكسو": {
 "f": [
-"audio/sarah-7a955f3a3b.mp3"
+"audio/ghizlane-7a955f3a3b.mp3"
+],
+"m": [
+"audio/hamid-7a955f3a3b.mp3",
+"audio/jawad-7a955f3a3b.mp3"
 ]
 },
 "الحريرة": {
 "f": [
-"audio/sarah-fd7f5d2eb6.mp3"
+"audio/ghizlane-fd7f5d2eb6.mp3"
+],
+"m": [
+"audio/hamid-fd7f5d2eb6.mp3",
+"audio/jawad-fd7f5d2eb6.mp3"
 ]
 },
 "الكفتة": {
 "f": [
-"audio/sarah-cc3e42117f.mp3"
+"audio/ghizlane-cc3e42117f.mp3"
+],
+"m": [
+"audio/hamid-cc3e42117f.mp3",
+"audio/jawad-cc3e42117f.mp3"
 ]
 },
 "الفرماج": {
 "f": [
-"audio/sarah-21bbef20d4.mp3"
+"audio/ghizlane-21bbef20d4.mp3"
+],
+"m": [
+"audio/hamid-21bbef20d4.mp3",
+"audio/jawad-21bbef20d4.mp3"
 ]
 },
 "ماطيشة": {
 "f": [
-"audio/sarah-4adc4249b7.mp3"
+"audio/ghizlane-4adc4249b7.mp3"
+],
+"m": [
+"audio/hamid-4adc4249b7.mp3",
+"audio/jawad-4adc4249b7.mp3"
 ]
 },
 "بطاطا": {
 "f": [
-"audio/sarah-fa9340fafe.mp3"
+"audio/ghizlane-fa9340fafe.mp3"
+],
+"m": [
+"audio/hamid-fa9340fafe.mp3",
+"audio/jawad-fa9340fafe.mp3"
 ]
 },
 "البصلة": {
 "f": [
-"audio/sarah-f4b9e9ba2d.mp3"
+"audio/ghizlane-f4b9e9ba2d.mp3"
+],
+"m": [
+"audio/hamid-f4b9e9ba2d.mp3",
+"audio/jawad-f4b9e9ba2d.mp3"
 ]
 },
 "الزيتون": {
 "f": [
-"audio/sarah-d6f65b6198.mp3"
+"audio/ghizlane-d6f65b6198.mp3"
+],
+"m": [
+"audio/hamid-d6f65b6198.mp3",
+"audio/jawad-d6f65b6198.mp3"
 ]
 },
 "زيت": {
 "f": [
-"audio/sarah-231fcd69c4.mp3"
+"audio/ghizlane-231fcd69c4.mp3"
+],
+"m": [
+"audio/hamid-231fcd69c4.mp3",
+"audio/jawad-231fcd69c4.mp3"
 ]
 },
 "الملحة": {
 "f": [
-"audio/sarah-3ce09f6244.mp3"
+"audio/ghizlane-3ce09f6244.mp3"
+],
+"m": [
+"audio/hamid-3ce09f6244.mp3",
+"audio/jawad-3ce09f6244.mp3"
 ]
 },
 "ليمون": {
 "f": [
-"audio/sarah-4dd419c84e.mp3"
+"audio/ghizlane-4dd419c84e.mp3"
+],
+"m": [
+"audio/hamid-4dd419c84e.mp3",
+"audio/jawad-4dd419c84e.mp3"
 ]
 },
 "أنا جيعان": {
 "f": [
-"audio/sarah-7d775a1590.mp3"
+"audio/ghizlane-7d775a1590.mp3"
+],
+"m": [
+"audio/hamid-7d775a1590.mp3",
+"audio/jawad-7d775a1590.mp3"
 ]
 },
 "أنا عطشان": {
 "f": [
-"audio/sarah-a57d008e78.mp3"
+"audio/ghizlane-a57d008e78.mp3"
+],
+"m": [
+"audio/hamid-a57d008e78.mp3",
+"audio/jawad-a57d008e78.mp3"
 ]
 },
 "بنين": {
 "f": [
-"audio/sarah-9e45ffc4a9.mp3"
+"audio/ghizlane-9e45ffc4a9.mp3"
+],
+"m": [
+"audio/hamid-9e45ffc4a9.mp3",
+"audio/jawad-9e45ffc4a9.mp3"
 ]
 },
 "شبعت": {
 "f": [
-"audio/sarah-462ba2c4ab.mp3"
+"audio/ghizlane-462ba2c4ab.mp3"
+],
+"m": [
+"audio/hamid-462ba2c4ab.mp3",
+"audio/jawad-462ba2c4ab.mp3"
 ]
 },
 "بسم الله": {
 "f": [
-"audio/sarah-2890275408.mp3"
+"audio/ghizlane-2890275408.mp3"
+],
+"m": [
+"audio/hamid-2890275408.mp3",
+"audio/jawad-2890275408.mp3"
 ]
 },
 "ما كناكلش اللحم": {
 "f": [
-"audio/sarah-100ee61c92.mp3"
+"audio/ghizlane-100ee61c92.mp3"
+],
+"m": [
+"audio/hamid-100ee61c92.mp3",
+"audio/jawad-100ee61c92.mp3"
 ]
 },
 "عندي الحساسية": {
 "f": [
-"audio/sarah-95081e6cce.mp3"
+"audio/ghizlane-95081e6cce.mp3"
+],
+"m": [
+"audio/hamid-95081e6cce.mp3",
+"audio/jawad-95081e6cce.mp3"
 ]
 },
 "جيب ليا": {
 "f": [
-"audio/sarah-d65ed14aef.mp3"
+"audio/ghizlane-d65ed14aef.mp3"
+],
+"m": [
+"audio/hamid-d65ed14aef.mp3",
+"audio/jawad-d65ed14aef.mp3"
 ]
 },
 "سخون": {
 "f": [
-"audio/sarah-17026d634b.mp3"
+"audio/ghizlane-17026d634b.mp3"
+],
+"m": [
+"audio/hamid-17026d634b.mp3",
+"audio/jawad-17026d634b.mp3"
 ]
 },
 "بارد": {
 "f": [
-"audio/sarah-12c05a6226.mp3"
+"audio/ghizlane-12c05a6226.mp3"
+],
+"m": [
+"audio/hamid-12c05a6226.mp3",
+"audio/jawad-12c05a6226.mp3"
 ]
 },
 "حار": {
 "f": [
-"audio/sarah-82be22cf71.mp3"
+"audio/ghizlane-82be22cf71.mp3"
+],
+"m": [
+"audio/hamid-82be22cf71.mp3",
+"audio/jawad-82be22cf71.mp3"
 ]
 },
 "الفطور": {
 "f": [
-"audio/sarah-2bf27a428c.mp3"
+"audio/ghizlane-2bf27a428c.mp3"
+],
+"m": [
+"audio/hamid-2bf27a428c.mp3",
+"audio/jawad-2bf27a428c.mp3"
 ]
 },
 "الغدا": {
 "f": [
-"audio/sarah-60cdb460bc.mp3"
+"audio/ghizlane-60cdb460bc.mp3"
+],
+"m": [
+"audio/hamid-60cdb460bc.mp3",
+"audio/jawad-60cdb460bc.mp3"
 ]
 },
 "العشا": {
 "f": [
-"audio/sarah-aee4266e88.mp3"
+"audio/ghizlane-aee4266e88.mp3"
+],
+"m": [
+"audio/hamid-aee4266e88.mp3",
+"audio/jawad-aee4266e88.mp3"
 ]
 },
 "بغيت ناكل": {
 "f": [
-"audio/sarah-46a23957ac.mp3"
+"audio/ghizlane-46a23957ac.mp3"
+],
+"m": [
+"audio/hamid-46a23957ac.mp3"
 ]
 },
 "بغيت نشرب شي حاجة": {
 "f": [
-"audio/sarah-12120881d3.mp3"
+"audio/ghizlane-12120881d3.mp3"
+],
+"m": [
+"audio/hamid-12120881d3.mp3"
 ]
 },
 "خاصني نشرب الما": {
 "f": [
-"audio/sarah-81e824e4d4.mp3"
+"audio/ghizlane-81e824e4d4.mp3"
+],
+"m": [
+"audio/hamid-81e824e4d4.mp3"
 ]
 },
 "واش نقدر نشوف": {
 "f": [
-"audio/sarah-c1aae9bf43.mp3"
+"audio/ghizlane-c1aae9bf43.mp3"
+],
+"m": [
+"audio/hamid-c1aae9bf43.mp3"
 ]
 },
 "ما نقدرش ناكل اللحم": {
 "f": [
-"audio/sarah-10f7e8f680.mp3"
+"audio/ghizlane-10f7e8f680.mp3"
+],
+"m": [
+"audio/hamid-10f7e8f680.mp3"
 ]
 },
 "ما بغيتش ناكل دابا": {
 "f": [
-"audio/sarah-ef0a087016.mp3"
+"audio/ghizlane-ef0a087016.mp3"
+],
+"m": [
+"audio/hamid-ef0a087016.mp3"
 ]
 },
 "بغيت نخلّص": {
 "f": [
-"audio/sarah-337c7e21ec.mp3"
+"audio/ghizlane-337c7e21ec.mp3"
+],
+"m": [
+"audio/hamid-337c7e21ec.mp3"
 ]
 },
 "مرحبا بيك گلس تفضل": {
 "m": [
-"audio/george-59064fb978.mp3"
+"audio/hamid-59064fb978.mp3"
 ]
 },
 "شكرا أنا جيعان بزاف شنو كاين": {
 "f": [
-"audio/sarah-43159ab910.mp3"
+"audio/ghizlane-43159ab910.mp3"
 ]
 },
 "كاين طاجين باللحم و كاين الحوت": {
 "m": [
-"audio/george-00c1816524.mp3"
+"audio/hamid-00c1816524.mp3"
 ]
 },
 "ما كناكلش اللحم الحوت مزيان": {
 "f": [
-"audio/sarah-182adc4459.mp3"
+"audio/ghizlane-182adc4459.mp3"
 ]
 },
 "بنين بزاف اليوم جبناه": {
 "m": [
-"audio/george-8aadaa067f.mp3"
+"audio/hamid-8aadaa067f.mp3"
 ]
 },
 "واخا جيب ليا الحوت و خبز": {
 "f": [
-"audio/sarah-2007fbab68.mp3"
+"audio/ghizlane-2007fbab68.mp3"
 ]
 },
 "و تشرب شي حاجة": {
 "m": [
-"audio/george-29ba7bedf7.mp3"
+"audio/hamid-29ba7bedf7.mp3"
 ]
 },
 "الما بارد عافاك": {
 "f": [
-"audio/sarah-e0ab83e6c9.mp3"
+"audio/ghizlane-e0ab83e6c9.mp3"
 ]
 },
 "دابا": {
 "f": [
-"audio/sarah-0df2738629.mp3"
+"audio/ghizlane-0df2738629.mp3"
+],
+"m": [
+"audio/hamid-0df2738629.mp3",
+"audio/jawad-0df2738629.mp3"
 ]
 },
 "كنمشي": {
 "f": [
-"audio/sarah-cf3919b840.mp3"
+"audio/ghizlane-cf3919b840.mp3"
+],
+"m": [
+"audio/hamid-cf3919b840.mp3",
+"audio/jawad-cf3919b840.mp3"
 ]
 },
 "كنجي": {
 "f": [
-"audio/sarah-0b8fe70876.mp3"
+"audio/ghizlane-0b8fe70876.mp3"
+],
+"m": [
+"audio/hamid-0b8fe70876.mp3",
+"audio/jawad-0b8fe70876.mp3"
 ]
 },
 "كندير": {
 "f": [
-"audio/sarah-7460a931a2.mp3"
+"audio/ghizlane-7460a931a2.mp3"
+],
+"m": [
+"audio/hamid-7460a931a2.mp3",
+"audio/jawad-7460a931a2.mp3"
 ]
 },
 "كناكل": {
 "f": [
-"audio/sarah-643aafdb84.mp3"
+"audio/ghizlane-643aafdb84.mp3"
+],
+"m": [
+"audio/hamid-643aafdb84.mp3",
+"audio/jawad-643aafdb84.mp3"
 ]
 },
 "كنشرب": {
 "f": [
-"audio/sarah-0bba12cc3e.mp3"
+"audio/ghizlane-0bba12cc3e.mp3"
+],
+"m": [
+"audio/hamid-0bba12cc3e.mp3",
+"audio/jawad-0bba12cc3e.mp3"
 ]
 },
 "كنشوف": {
 "f": [
-"audio/sarah-284eb6b81f.mp3"
+"audio/ghizlane-284eb6b81f.mp3"
+],
+"m": [
+"audio/hamid-284eb6b81f.mp3",
+"audio/jawad-284eb6b81f.mp3"
 ]
 },
 "كنعرف": {
 "f": [
-"audio/sarah-7a694f1e3f.mp3"
+"audio/ghizlane-7a694f1e3f.mp3"
+],
+"m": [
+"audio/hamid-7a694f1e3f.mp3",
+"audio/jawad-7a694f1e3f.mp3"
 ]
 },
 "كنفهم": {
 "f": [
-"audio/sarah-a2f398cf68.mp3"
+"audio/ghizlane-a2f398cf68.mp3"
+],
+"m": [
+"audio/hamid-a2f398cf68.mp3",
+"audio/jawad-a2f398cf68.mp3"
 ]
 },
 "كنبغي": {
 "f": [
-"audio/sarah-25314d06fc.mp3"
+"audio/ghizlane-25314d06fc.mp3"
+],
+"m": [
+"audio/hamid-25314d06fc.mp3",
+"audio/jawad-25314d06fc.mp3"
 ]
 },
 "كنهضر": {
 "f": [
-"audio/sarah-32a953f300.mp3"
+"audio/ghizlane-32a953f300.mp3"
+],
+"m": [
+"audio/hamid-32a953f300.mp3",
+"audio/jawad-32a953f300.mp3"
 ]
 },
 "كنسمع": {
 "f": [
-"audio/sarah-3b8a797ea9.mp3"
+"audio/ghizlane-3b8a797ea9.mp3"
+],
+"m": [
+"audio/hamid-3b8a797ea9.mp3",
+"audio/jawad-3b8a797ea9.mp3"
 ]
 },
 "كنكتب": {
 "f": [
-"audio/sarah-c6e651b60c.mp3"
+"audio/ghizlane-c6e651b60c.mp3"
+],
+"m": [
+"audio/hamid-c6e651b60c.mp3",
+"audio/jawad-c6e651b60c.mp3"
 ]
 },
 "كنتسنى": {
 "f": [
-"audio/sarah-266cb85065.mp3"
+"audio/ghizlane-266cb85065.mp3"
+],
+"m": [
+"audio/hamid-266cb85065.mp3",
+"audio/jawad-266cb85065.mp3"
 ]
 },
 "كنقلب على": {
 "f": [
-"audio/sarah-d5482e4d9b.mp3"
+"audio/ghizlane-d5482e4d9b.mp3"
+],
+"m": [
+"audio/hamid-d5482e4d9b.mp3",
+"audio/jawad-d5482e4d9b.mp3"
 ]
 },
 "كنفيق": {
 "f": [
-"audio/sarah-7ea3f17af6.mp3"
+"audio/ghizlane-7ea3f17af6.mp3"
+],
+"m": [
+"audio/hamid-7ea3f17af6.mp3",
+"audio/jawad-7ea3f17af6.mp3"
 ]
 },
 "كننعس": {
 "f": [
-"audio/sarah-dff4bc81ff.mp3"
+"audio/ghizlane-dff4bc81ff.mp3"
+],
+"m": [
+"audio/hamid-dff4bc81ff.mp3",
+"audio/jawad-dff4bc81ff.mp3"
 ]
 },
 "كنرتاح": {
 "f": [
-"audio/sarah-f8d13e5c79.mp3"
+"audio/ghizlane-f8d13e5c79.mp3"
+],
+"m": [
+"audio/hamid-f8d13e5c79.mp3",
+"audio/jawad-f8d13e5c79.mp3"
 ]
 },
 "كل نهار": {
 "f": [
-"audio/sarah-89ff359b3a.mp3"
+"audio/ghizlane-89ff359b3a.mp3"
+],
+"m": [
+"audio/hamid-89ff359b3a.mp3",
+"audio/jawad-89ff359b3a.mp3"
 ]
 },
 "ديما": {
 "f": [
-"audio/sarah-b7a12f4376.mp3"
+"audio/ghizlane-b7a12f4376.mp3"
+],
+"m": [
+"audio/hamid-b7a12f4376.mp3",
+"audio/jawad-b7a12f4376.mp3"
 ]
 },
 "مرة مرة": {
 "f": [
-"audio/sarah-9ec3059c83.mp3"
+"audio/ghizlane-9ec3059c83.mp3"
+],
+"m": [
+"audio/hamid-9ec3059c83.mp3",
+"audio/jawad-9ec3059c83.mp3"
 ]
 },
 "فالصباح": {
 "f": [
-"audio/sarah-64ab7f8864.mp3"
+"audio/ghizlane-64ab7f8864.mp3"
+],
+"m": [
+"audio/hamid-64ab7f8864.mp3",
+"audio/jawad-64ab7f8864.mp3"
 ]
 },
 "فالعشية": {
 "f": [
-"audio/sarah-4df14d80a4.mp3"
+"audio/ghizlane-4df14d80a4.mp3"
+],
+"m": [
+"audio/hamid-4df14d80a4.mp3",
+"audio/jawad-4df14d80a4.mp3"
 ]
 },
 "بالليل": {
 "f": [
-"audio/sarah-02a9c58d88.mp3"
+"audio/ghizlane-02a9c58d88.mp3"
+],
+"m": [
+"audio/hamid-02a9c58d88.mp3",
+"audio/jawad-02a9c58d88.mp3"
 ]
 },
 "نقدر": {
 "f": [
-"audio/sarah-2cd2c01c1b.mp3"
+"audio/ghizlane-2cd2c01c1b.mp3"
+],
+"m": [
+"audio/hamid-2cd2c01c1b.mp3",
+"audio/jawad-2cd2c01c1b.mp3"
 ]
 },
 "ما نقدرش": {
 "f": [
-"audio/sarah-9676391104.mp3"
+"audio/ghizlane-9676391104.mp3"
+],
+"m": [
+"audio/hamid-9676391104.mp3",
+"audio/jawad-9676391104.mp3"
 ]
 },
 "خاصني": {
 "f": [
-"audio/sarah-fceb5d7085.mp3"
+"audio/ghizlane-fceb5d7085.mp3"
+],
+"m": [
+"audio/hamid-fceb5d7085.mp3",
+"audio/jawad-fceb5d7085.mp3"
 ]
 },
 "واش تقدر تعاونّي": {
 "f": [
-"audio/sarah-783df54e88.mp3"
+"audio/ghizlane-783df54e88.mp3"
+],
+"m": [
+"audio/hamid-783df54e88.mp3",
+"audio/jawad-783df54e88.mp3"
 ]
 },
 "كيفاش": {
 "f": [
-"audio/sarah-afe1f64f4b.mp3"
+"audio/ghizlane-afe1f64f4b.mp3"
+],
+"m": [
+"audio/hamid-afe1f64f4b.mp3",
+"audio/jawad-afe1f64f4b.mp3"
 ]
 },
 "كيخدم كل نهار": {
 "f": [
-"audio/sarah-30a63aae3f.mp3"
+"audio/ghizlane-30a63aae3f.mp3"
+],
+"m": [
+"audio/hamid-30a63aae3f.mp3"
 ]
 },
 "كتشرب قهوة فالصباح": {
 "f": [
-"audio/sarah-6f581d0ca3.mp3"
+"audio/ghizlane-6f581d0ca3.mp3"
+],
+"m": [
+"audio/hamid-6f581d0ca3.mp3"
 ]
 },
 "كنهضرو الدارجة": {
 "f": [
-"audio/sarah-ccdfb508e5.mp3"
+"audio/ghizlane-ccdfb508e5.mp3"
+],
+"m": [
+"audio/hamid-ccdfb508e5.mp3"
 ]
 },
 "ديما كياكلو هنا": {
 "f": [
-"audio/sarah-234e252d5c.mp3"
+"audio/ghizlane-234e252d5c.mp3"
+],
+"m": [
+"audio/hamid-234e252d5c.mp3"
 ]
 },
 "شنو كتدير دابا": {
 "f": [
-"audio/sarah-1240fae538.mp3"
+"audio/ghizlane-1240fae538.mp3"
+],
+"m": [
+"audio/hamid-1240fae538.mp3"
 ]
 },
 "ما كننعسش بالليل": {
 "f": [
-"audio/sarah-5be79bbf3a.mp3"
+"audio/ghizlane-5be79bbf3a.mp3"
+],
+"m": [
+"audio/hamid-5be79bbf3a.mp3"
 ]
 },
 "واش كيعرف": {
 "f": [
-"audio/sarah-36e4cfd886.mp3"
+"audio/ghizlane-36e4cfd886.mp3"
+],
+"m": [
+"audio/hamid-36e4cfd886.mp3"
 ]
 },
 "إمتى كتفيق فالصباح": {
 "m": [
-"audio/george-b446e50db5.mp3"
+"audio/hamid-b446e50db5.mp3"
 ]
 },
 "كنفيق فالسبعة كنشرب قهوة و كنمشي للخدمة": {
 "f": [
-"audio/sarah-89f7500217.mp3"
+"audio/ghizlane-89f7500217.mp3"
 ]
 },
 "و فالعشية شنو كتدير": {
 "m": [
-"audio/george-0af4f2fdb6.mp3"
+"audio/hamid-0af4f2fdb6.mp3"
 ]
 },
 "مرة مرة كنشوف صحابي و كل نهار كنقرا الدارجة": {
 "f": [
-"audio/sarah-782a6ff3a5.mp3"
+"audio/ghizlane-782a6ff3a5.mp3"
 ]
 },
 "واش صعيبة": {
 "m": [
-"audio/george-784aa035c2.mp3"
+"audio/hamid-784aa035c2.mp3"
 ]
 },
 "شوية ولكن كنبغيها": {
 "f": [
-"audio/sarah-9c61305b08.mp3"
+"audio/ghizlane-9c61305b08.mp3"
 ]
 },
 "برافو عليك خاصك غير تهضر مع الناس": {
 "m": [
-"audio/george-a1ca8b5d49.mp3"
+"audio/hamid-a1ca8b5d49.mp3"
 ]
 },
 "العائلة": {
 "f": [
-"audio/sarah-f5748fab72.mp3"
+"audio/ghizlane-f5748fab72.mp3"
+],
+"m": [
+"audio/hamid-f5748fab72.mp3",
+"audio/jawad-f5748fab72.mp3"
 ]
 },
 "بّا": {
 "f": [
-"audio/sarah-b35cc6a367.mp3"
+"audio/ghizlane-b35cc6a367.mp3"
+],
+"m": [
+"audio/hamid-b35cc6a367.mp3",
+"audio/jawad-b35cc6a367.mp3"
 ]
 },
 "مّي": {
 "f": [
-"audio/sarah-94f9f6f7a0.mp3"
+"audio/ghizlane-94f9f6f7a0.mp3"
+],
+"m": [
+"audio/hamid-94f9f6f7a0.mp3",
+"audio/jawad-94f9f6f7a0.mp3"
 ]
 },
 "خويا": {
 "f": [
-"audio/sarah-28b2afce07.mp3"
+"audio/ghizlane-28b2afce07.mp3"
+],
+"m": [
+"audio/hamid-28b2afce07.mp3",
+"audio/jawad-28b2afce07.mp3"
 ]
 },
 "ختي": {
 "f": [
-"audio/sarah-aaee572ce4.mp3"
+"audio/ghizlane-aaee572ce4.mp3"
+],
+"m": [
+"audio/hamid-aaee572ce4.mp3",
+"audio/jawad-aaee572ce4.mp3"
 ]
 },
 "الواليد": {
 "f": [
-"audio/sarah-5cf65ccc0f.mp3"
+"audio/ghizlane-5cf65ccc0f.mp3"
+],
+"m": [
+"audio/hamid-5cf65ccc0f.mp3",
+"audio/jawad-5cf65ccc0f.mp3"
 ]
 },
 "الواليدة": {
 "f": [
-"audio/sarah-182db1e7ad.mp3"
+"audio/ghizlane-182db1e7ad.mp3"
+],
+"m": [
+"audio/hamid-182db1e7ad.mp3",
+"audio/jawad-182db1e7ad.mp3"
 ]
 },
 "راجل": {
 "f": [
-"audio/sarah-a27b469f65.mp3"
+"audio/ghizlane-a27b469f65.mp3"
+],
+"m": [
+"audio/hamid-a27b469f65.mp3",
+"audio/jawad-a27b469f65.mp3"
 ]
 },
 "مرا": {
 "f": [
-"audio/sarah-9044cd8122.mp3"
+"audio/ghizlane-9044cd8122.mp3"
+],
+"m": [
+"audio/hamid-9044cd8122.mp3",
+"audio/jawad-9044cd8122.mp3"
 ]
 },
 "مراتي": {
 "f": [
-"audio/sarah-a71c30441c.mp3"
+"audio/ghizlane-a71c30441c.mp3"
+],
+"m": [
+"audio/hamid-a71c30441c.mp3",
+"audio/jawad-a71c30441c.mp3"
 ]
 },
 "راجلي": {
 "f": [
-"audio/sarah-5fd2d293cc.mp3"
+"audio/ghizlane-5fd2d293cc.mp3"
+],
+"m": [
+"audio/hamid-5fd2d293cc.mp3",
+"audio/jawad-5fd2d293cc.mp3"
 ]
 },
 "ولد": {
 "f": [
-"audio/sarah-44415f3835.mp3"
+"audio/ghizlane-44415f3835.mp3"
+],
+"m": [
+"audio/hamid-44415f3835.mp3",
+"audio/jawad-44415f3835.mp3"
 ]
 },
 "بنت": {
 "f": [
-"audio/sarah-2bff8fd69d.mp3"
+"audio/ghizlane-2bff8fd69d.mp3"
+],
+"m": [
+"audio/hamid-2bff8fd69d.mp3",
+"audio/jawad-2bff8fd69d.mp3"
 ]
 },
 "دراري": {
 "f": [
-"audio/sarah-2fd83ffa02.mp3"
+"audio/ghizlane-2fd83ffa02.mp3"
+],
+"m": [
+"audio/hamid-2fd83ffa02.mp3",
+"audio/jawad-2fd83ffa02.mp3"
 ]
 },
 "جد": {
 "f": [
-"audio/sarah-9fb88aa840.mp3"
+"audio/ghizlane-9fb88aa840.mp3"
+],
+"m": [
+"audio/hamid-9fb88aa840.mp3",
+"audio/jawad-9fb88aa840.mp3"
 ]
 },
 "جدة": {
 "f": [
-"audio/sarah-de8dd0bdf7.mp3"
+"audio/ghizlane-de8dd0bdf7.mp3"
+],
+"m": [
+"audio/hamid-de8dd0bdf7.mp3",
+"audio/jawad-de8dd0bdf7.mp3"
 ]
 },
 "الناس": {
 "f": [
-"audio/sarah-4ee921d7c2.mp3"
+"audio/ghizlane-4ee921d7c2.mp3"
+],
+"m": [
+"audio/hamid-4ee921d7c2.mp3",
+"audio/jawad-4ee921d7c2.mp3"
 ]
 },
 "مزوج": {
 "f": [
-"audio/sarah-9952e52666.mp3"
+"audio/ghizlane-9952e52666.mp3"
+],
+"m": [
+"audio/hamid-9952e52666.mp3",
+"audio/jawad-9952e52666.mp3"
 ]
 },
 "عندك الدراري": {
 "f": [
-"audio/sarah-b0b366eafd.mp3"
+"audio/ghizlane-b0b366eafd.mp3"
+],
+"m": [
+"audio/hamid-b0b366eafd.mp3",
+"audio/jawad-b0b366eafd.mp3"
 ]
 },
 "عندي جوج خوت": {
 "f": [
-"audio/sarah-71b6072182.mp3"
+"audio/ghizlane-71b6072182.mp3"
+],
+"m": [
+"audio/hamid-71b6072182.mp3",
+"audio/jawad-71b6072182.mp3"
 ]
 },
 "ديالي": {
 "f": [
-"audio/sarah-55386e4f6c.mp3"
+"audio/ghizlane-55386e4f6c.mp3"
+],
+"m": [
+"audio/hamid-55386e4f6c.mp3",
+"audio/jawad-55386e4f6c.mp3"
 ]
 },
 "ديالك": {
 "f": [
-"audio/sarah-bf833254a2.mp3"
+"audio/ghizlane-bf833254a2.mp3"
+],
+"m": [
+"audio/hamid-bf833254a2.mp3",
+"audio/jawad-bf833254a2.mp3"
 ]
 },
 "هادا خويا الكبير": {
 "f": [
-"audio/sarah-c2287d6042.mp3"
+"audio/ghizlane-c2287d6042.mp3"
+],
+"m": [
+"audio/hamid-c2287d6042.mp3",
+"audio/jawad-c2287d6042.mp3"
 ]
 },
 "حبيبي": {
 "f": [
-"audio/sarah-f804ba4fa0.mp3"
+"audio/ghizlane-f804ba4fa0.mp3"
+],
+"m": [
+"audio/hamid-f804ba4fa0.mp3",
+"audio/jawad-f804ba4fa0.mp3"
 ]
 },
 "الدار": {
 "f": [
-"audio/sarah-1ed34fe77e.mp3"
+"audio/ghizlane-1ed34fe77e.mp3"
+],
+"m": [
+"audio/hamid-1ed34fe77e.mp3",
+"audio/jawad-1ed34fe77e.mp3"
 ]
 },
 "تفضل": {
 "f": [
-"audio/sarah-b3e377d140.mp3"
+"audio/ghizlane-b3e377d140.mp3"
+],
+"m": [
+"audio/hamid-b3e377d140.mp3",
+"audio/jawad-b3e377d140.mp3"
 ]
 },
 "گلس": {
 "f": [
-"audio/sarah-a7adea778a.mp3"
+"audio/ghizlane-a7adea778a.mp3"
+],
+"m": [
+"audio/hamid-a7adea778a.mp3",
+"audio/jawad-a7adea778a.mp3"
 ]
 },
 "الله يعاونك": {
 "f": [
-"audio/sarah-1865ec88e4.mp3"
+"audio/ghizlane-1865ec88e4.mp3"
+],
+"m": [
+"audio/hamid-1865ec88e4.mp3",
+"audio/jawad-1865ec88e4.mp3"
 ]
 },
 "الدار ديالي": {
 "f": [
-"audio/sarah-6899ae0aa7.mp3"
+"audio/ghizlane-6899ae0aa7.mp3"
+],
+"m": [
+"audio/hamid-6899ae0aa7.mp3"
 ]
 },
 "واش هادا ديالك": {
 "f": [
-"audio/sarah-64a51430d7.mp3"
+"audio/ghizlane-64a51430d7.mp3"
+],
+"m": [
+"audio/hamid-64a51430d7.mp3"
 ]
 },
 "التيليفون ديالو": {
 "f": [
-"audio/sarah-a8848ac374.mp3"
+"audio/ghizlane-a8848ac374.mp3"
+],
+"m": [
+"audio/hamid-a8848ac374.mp3"
 ]
 },
 "صحابنا": {
 "f": [
-"audio/sarah-c042e2f07a.mp3"
+"audio/ghizlane-c042e2f07a.mp3"
+],
+"m": [
+"audio/hamid-c042e2f07a.mp3"
 ]
 },
 "الدار ديال كريم": {
 "f": [
-"audio/sarah-e32a2bcab9.mp3"
+"audio/ghizlane-e32a2bcab9.mp3"
+],
+"m": [
+"audio/hamid-e32a2bcab9.mp3"
 ]
 },
 "الخدمة ديالها مزيانة": {
 "f": [
-"audio/sarah-239890df34.mp3"
+"audio/ghizlane-239890df34.mp3"
+],
+"m": [
+"audio/hamid-239890df34.mp3"
 ]
 },
 "فين الدار ديالهم": {
 "f": [
-"audio/sarah-292d76d6ba.mp3"
+"audio/ghizlane-292d76d6ba.mp3"
+],
+"m": [
+"audio/hamid-292d76d6ba.mp3"
 ]
 },
 "مرحبا بيك تفضل گلس": {
 "m": [
-"audio/george-9daca720bc.mp3"
+"audio/hamid-9daca720bc.mp3"
 ]
 },
 "الله يخليك الدار ديالكم زوينة بزاف": {
 "f": [
-"audio/sarah-2859fcbf56.mp3"
+"audio/ghizlane-2859fcbf56.mp3"
 ]
 },
 "عندك الخوت": {
 "m": [
-"audio/george-571036d33c.mp3"
+"audio/hamid-571036d33c.mp3"
 ]
 },
 "إيه عندي خويا و ختي ختي مزوجة": {
 "f": [
-"audio/sarah-3a7a4780f4.mp3"
+"audio/ghizlane-3a7a4780f4.mp3"
 ]
 },
 "تبارك الله و الوالدين لاباس عليهم": {
 "m": [
-"audio/george-60061e5d22.mp3"
+"audio/hamid-60061e5d22.mp3"
 ]
 },
 "بخير الحمد لله": {
 "f": [
-"audio/sarah-3dd54797d9.mp3"
+"audio/ghizlane-3dd54797d9.mp3"
 ]
 },
 "كول كول ما كليتي والو": {
 "m": [
-"audio/george-4d4d584159.mp3"
+"audio/hamid-4d4d584159.mp3"
 ]
 },
 "شبعت الحمد لله بنين بزاف": {
 "f": [
-"audio/sarah-5e41f3f832.mp3"
+"audio/ghizlane-5e41f3f832.mp3"
 ]
 },
 "اليوم": {
 "f": [
-"audio/sarah-b76444a321.mp3"
+"audio/ghizlane-b76444a321.mp3"
+],
+"m": [
+"audio/hamid-b76444a321.mp3",
+"audio/jawad-b76444a321.mp3"
 ]
 },
 "غدا": {
 "f": [
-"audio/sarah-2bfe19fa8c.mp3"
+"audio/ghizlane-2bfe19fa8c.mp3"
+],
+"m": [
+"audio/hamid-2bfe19fa8c.mp3",
+"audio/jawad-2bfe19fa8c.mp3"
 ]
 },
 "إمتى": {
 "f": [
-"audio/sarah-9a5ed24b1e.mp3"
+"audio/ghizlane-9a5ed24b1e.mp3"
+],
+"m": [
+"audio/hamid-9a5ed24b1e.mp3",
+"audio/jawad-9a5ed24b1e.mp3"
 ]
 },
 "غادي نمشي": {
 "f": [
-"audio/sarah-104fe5c215.mp3"
+"audio/ghizlane-104fe5c215.mp3"
+],
+"m": [
+"audio/hamid-104fe5c215.mp3",
+"audio/jawad-104fe5c215.mp3"
 ]
 },
 "غادي نجي غدا": {
 "f": [
-"audio/sarah-8a9abfc615.mp3"
+"audio/ghizlane-8a9abfc615.mp3"
+],
+"m": [
+"audio/hamid-8a9abfc615.mp3",
+"audio/jawad-8a9abfc615.mp3"
 ]
 },
 "من بعد": {
 "f": [
-"audio/sarah-b254a94ae0.mp3"
+"audio/ghizlane-b254a94ae0.mp3"
+],
+"m": [
+"audio/hamid-b254a94ae0.mp3",
+"audio/jawad-b254a94ae0.mp3"
 ]
 },
 "يالاه": {
 "f": [
-"audio/sarah-02d4abccda.mp3"
+"audio/ghizlane-02d4abccda.mp3"
+],
+"m": [
+"audio/hamid-02d4abccda.mp3",
+"audio/jawad-02d4abccda.mp3"
 ]
 },
 "يالاه نمشيو": {
 "f": [
-"audio/sarah-0ce9bf8f43.mp3"
+"audio/ghizlane-0ce9bf8f43.mp3"
+],
+"m": [
+"audio/hamid-0ce9bf8f43.mp3",
+"audio/jawad-0ce9bf8f43.mp3"
 ]
 },
 "واش مسالي": {
 "f": [
-"audio/sarah-69e859030b.mp3"
+"audio/ghizlane-69e859030b.mp3"
+],
+"m": [
+"audio/hamid-69e859030b.mp3",
+"audio/jawad-69e859030b.mp3"
 ]
 },
 "أنا مشغول": {
 "f": [
-"audio/sarah-bce37b1888.mp3"
+"audio/ghizlane-bce37b1888.mp3"
+],
+"m": [
+"audio/hamid-bce37b1888.mp3",
+"audio/jawad-bce37b1888.mp3"
 ]
 },
 "نتلاقاو": {
 "f": [
-"audio/sarah-4870c2701f.mp3"
+"audio/ghizlane-4870c2701f.mp3"
+],
+"m": [
+"audio/hamid-4870c2701f.mp3",
+"audio/jawad-4870c2701f.mp3"
 ]
 },
 "نتلاقاو فالخمسة": {
 "f": [
-"audio/sarah-b7f3250e99.mp3"
+"audio/ghizlane-b7f3250e99.mp3"
+],
+"m": [
+"audio/hamid-b7f3250e99.mp3",
+"audio/jawad-b7f3250e99.mp3"
 ]
 },
 "عيط ليا": {
 "f": [
-"audio/sarah-09c677dbad.mp3"
+"audio/ghizlane-09c677dbad.mp3"
+],
+"m": [
+"audio/hamid-09c677dbad.mp3",
+"audio/jawad-09c677dbad.mp3"
 ]
 },
 "إن شاء الله": {
 "f": [
-"audio/sarah-b092517c16.mp3"
+"audio/ghizlane-b092517c16.mp3"
+],
+"m": [
+"audio/hamid-b092517c16.mp3",
+"audio/jawad-b092517c16.mp3"
 ]
 },
 "هاد السيمانة": {
 "f": [
-"audio/sarah-76db9dde08.mp3"
+"audio/ghizlane-76db9dde08.mp3"
+],
+"m": [
+"audio/hamid-76db9dde08.mp3"
 ]
 },
 "السيمانة الجاية": {
 "f": [
-"audio/sarah-7e1887e0ba.mp3"
+"audio/ghizlane-7e1887e0ba.mp3"
+],
+"m": [
+"audio/hamid-7e1887e0ba.mp3",
+"audio/jawad-7e1887e0ba.mp3"
 ]
 },
 "التنين": {
 "f": [
-"audio/sarah-7d0111e129.mp3"
+"audio/ghizlane-7d0111e129.mp3"
+],
+"m": [
+"audio/hamid-7d0111e129.mp3",
+"audio/jawad-7d0111e129.mp3"
 ]
 },
 "التلات": {
 "f": [
-"audio/sarah-d79e070ef9.mp3"
+"audio/ghizlane-d79e070ef9.mp3"
+],
+"m": [
+"audio/hamid-d79e070ef9.mp3",
+"audio/jawad-d79e070ef9.mp3"
 ]
 },
 "لاربع": {
 "f": [
-"audio/sarah-9fbfbf3c63.mp3"
+"audio/ghizlane-9fbfbf3c63.mp3"
+],
+"m": [
+"audio/hamid-9fbfbf3c63.mp3",
+"audio/jawad-9fbfbf3c63.mp3"
 ]
 },
 "الخميس": {
 "f": [
-"audio/sarah-ea7bf454d2.mp3"
+"audio/ghizlane-ea7bf454d2.mp3"
+],
+"m": [
+"audio/hamid-ea7bf454d2.mp3",
+"audio/jawad-ea7bf454d2.mp3"
 ]
 },
 "الجمعة": {
 "f": [
-"audio/sarah-8d067a376a.mp3"
+"audio/ghizlane-8d067a376a.mp3"
+],
+"m": [
+"audio/hamid-8d067a376a.mp3",
+"audio/jawad-8d067a376a.mp3"
 ]
 },
 "السبت": {
 "f": [
-"audio/sarah-c7e6b0c840.mp3"
+"audio/ghizlane-c7e6b0c840.mp3"
+],
+"m": [
+"audio/hamid-c7e6b0c840.mp3",
+"audio/jawad-c7e6b0c840.mp3"
 ]
 },
 "الحد": {
 "f": [
-"audio/sarah-f8542e7af4.mp3"
+"audio/ghizlane-f8542e7af4.mp3"
+],
+"m": [
+"audio/hamid-f8542e7af4.mp3",
+"audio/jawad-f8542e7af4.mp3"
 ]
 },
 "البحر": {
 "f": [
-"audio/sarah-045f2b0eef.mp3"
+"audio/ghizlane-045f2b0eef.mp3"
+],
+"m": [
+"audio/hamid-045f2b0eef.mp3",
+"audio/jawad-045f2b0eef.mp3"
 ]
 },
 "بغيتي تمشي معايا": {
 "f": [
-"audio/sarah-f4304cd5b4.mp3"
+"audio/ghizlane-f4304cd5b4.mp3"
+],
+"m": [
+"audio/hamid-f4304cd5b4.mp3",
+"audio/jawad-f4304cd5b4.mp3"
 ]
 },
 "فكرة مزيانة": {
 "f": [
-"audio/sarah-337ce6a97b.mp3"
+"audio/ghizlane-337ce6a97b.mp3"
+],
+"m": [
+"audio/hamid-337ce6a97b.mp3",
+"audio/jawad-337ce6a97b.mp3"
 ]
 },
 "ماشي مشكل": {
 "f": [
-"audio/sarah-245b3bfbec.mp3"
+"audio/ghizlane-245b3bfbec.mp3"
+],
+"m": [
+"audio/hamid-245b3bfbec.mp3",
+"audio/jawad-245b3bfbec.mp3"
 ]
 },
 "غادي نخدم غدا": {
 "f": [
-"audio/sarah-42e1faaee8.mp3"
+"audio/ghizlane-42e1faaee8.mp3"
+],
+"m": [
+"audio/hamid-42e1faaee8.mp3"
 ]
 },
 "غادي ناكلو من بعد": {
 "f": [
-"audio/sarah-0a62222381.mp3"
+"audio/ghizlane-0a62222381.mp3"
+],
+"m": [
+"audio/hamid-0a62222381.mp3"
 ]
 },
 "غادي يجي نهار الجمعة": {
 "f": [
-"audio/sarah-f4c69aafa0.mp3"
+"audio/ghizlane-f4c69aafa0.mp3"
+],
+"m": [
+"audio/hamid-f4c69aafa0.mp3"
 ]
 },
 "ما غاديش نمشي": {
 "f": [
-"audio/sarah-c4e50c5aa4.mp3"
+"audio/ghizlane-c4e50c5aa4.mp3"
+],
+"m": [
+"audio/hamid-c4e50c5aa4.mp3"
 ]
 },
 "إمتى غادي تجي": {
 "f": [
-"audio/sarah-b158158647.mp3"
+"audio/ghizlane-b158158647.mp3"
+],
+"m": [
+"audio/hamid-b158158647.mp3"
 ]
 },
 "غادي يشربو أتاي هنا": {
 "f": [
-"audio/sarah-20a46f41ef.mp3"
+"audio/ghizlane-20a46f41ef.mp3"
+],
+"m": [
+"audio/hamid-20a46f41ef.mp3"
 ]
 },
 "سلام واش مسالي نهار السبت": {
 "m": [
-"audio/george-28d3ddedbf.mp3"
+"audio/hamid-28d3ddedbf.mp3"
 ]
 },
 "إيه علاش": {
 "f": [
-"audio/sarah-59f0bbc2b0.mp3"
+"audio/ghizlane-59f0bbc2b0.mp3"
 ]
 },
 "غادي نمشيو للبحر بغيتي تمشي معانا": {
 "m": [
-"audio/george-0fa87838fb.mp3"
+"audio/hamid-0fa87838fb.mp3"
 ]
 },
 "فكرة مزيانة إمتى نتلاقاو": {
 "f": [
-"audio/sarah-d84e971bb8.mp3"
+"audio/ghizlane-d84e971bb8.mp3"
 ]
 },
 "فالعشرة د الصباح حدا المحطة": {
 "m": [
-"audio/george-d50945b438.mp3"
+"audio/hamid-d50945b438.mp3"
 ]
 },
 "واخا شنو خاصني نجيب": {
 "f": [
-"audio/sarah-edf2fcc990.mp3"
+"audio/ghizlane-edf2fcc990.mp3"
 ]
 },
 "والو غير جيب الما نتلاقاو": {
 "m": [
-"audio/george-42dfaf7eab.mp3"
+"audio/hamid-42dfaf7eab.mp3"
 ]
 },
 "إن شاء الله بسلامة": {
 "f": [
-"audio/sarah-9fb7246324.mp3"
+"audio/ghizlane-9fb7246324.mp3"
 ]
 },
 "البارح": {
 "f": [
-"audio/sarah-eda16a7b0b.mp3"
+"audio/ghizlane-eda16a7b0b.mp3"
+],
+"m": [
+"audio/hamid-eda16a7b0b.mp3",
+"audio/jawad-eda16a7b0b.mp3"
 ]
 },
 "مشيت": {
 "f": [
-"audio/sarah-dc3ee61111.mp3"
+"audio/ghizlane-dc3ee61111.mp3"
+],
+"m": [
+"audio/hamid-dc3ee61111.mp3",
+"audio/jawad-dc3ee61111.mp3"
 ]
 },
 "جيت": {
 "f": [
-"audio/sarah-8ab9a7bddf.mp3"
+"audio/ghizlane-8ab9a7bddf.mp3"
+],
+"m": [
+"audio/hamid-8ab9a7bddf.mp3",
+"audio/jawad-8ab9a7bddf.mp3"
 ]
 },
 "درت": {
 "f": [
-"audio/sarah-855a792561.mp3"
+"audio/ghizlane-855a792561.mp3"
+],
+"m": [
+"audio/hamid-855a792561.mp3",
+"audio/jawad-855a792561.mp3"
 ]
 },
 "شفت": {
 "f": [
-"audio/sarah-16188fc76d.mp3"
+"audio/ghizlane-16188fc76d.mp3"
+],
+"m": [
+"audio/hamid-16188fc76d.mp3",
+"audio/jawad-16188fc76d.mp3"
 ]
 },
 "كليت": {
 "f": [
-"audio/sarah-0da8a3b27f.mp3"
+"audio/ghizlane-0da8a3b27f.mp3"
+],
+"m": [
+"audio/hamid-0da8a3b27f.mp3",
+"audio/jawad-0da8a3b27f.mp3"
 ]
 },
 "شربت": {
 "f": [
-"audio/sarah-d620f9fd4a.mp3"
+"audio/ghizlane-d620f9fd4a.mp3"
+],
+"m": [
+"audio/hamid-d620f9fd4a.mp3",
+"audio/jawad-d620f9fd4a.mp3"
 ]
 },
 "شريت": {
 "f": [
-"audio/sarah-b53c98f3da.mp3"
+"audio/ghizlane-b53c98f3da.mp3"
+],
+"m": [
+"audio/hamid-b53c98f3da.mp3",
+"audio/jawad-b53c98f3da.mp3"
 ]
 },
 "خدمت": {
 "f": [
-"audio/sarah-c50cb3b92d.mp3"
+"audio/ghizlane-c50cb3b92d.mp3"
+],
+"m": [
+"audio/hamid-c50cb3b92d.mp3",
+"audio/jawad-c50cb3b92d.mp3"
 ]
 },
 "نعست": {
 "f": [
-"audio/sarah-3afd73ecb6.mp3"
+"audio/ghizlane-3afd73ecb6.mp3"
+],
+"m": [
+"audio/hamid-3afd73ecb6.mp3",
+"audio/jawad-3afd73ecb6.mp3"
 ]
 },
 "هضرت معاه": {
 "f": [
-"audio/sarah-8cb27c4df4.mp3"
+"audio/ghizlane-8cb27c4df4.mp3"
+],
+"m": [
+"audio/hamid-8cb27c4df4.mp3",
+"audio/jawad-8cb27c4df4.mp3"
 ]
 },
 "گلت ليك": {
 "f": [
-"audio/sarah-fc54078045.mp3"
+"audio/ghizlane-fc54078045.mp3"
+],
+"m": [
+"audio/hamid-fc54078045.mp3",
+"audio/jawad-fc54078045.mp3"
 ]
 },
 "نسيت": {
 "f": [
-"audio/sarah-067d798ab5.mp3"
+"audio/ghizlane-067d798ab5.mp3"
+],
+"m": [
+"audio/hamid-067d798ab5.mp3",
+"audio/jawad-067d798ab5.mp3"
 ]
 },
 "وصلت": {
 "f": [
-"audio/sarah-a378a54086.mp3"
+"audio/ghizlane-a378a54086.mp3"
+],
+"m": [
+"audio/hamid-a378a54086.mp3",
+"audio/jawad-a378a54086.mp3"
 ]
 },
 "تعطلت": {
 "f": [
-"audio/sarah-40e8a8e409.mp3"
+"audio/ghizlane-40e8a8e409.mp3"
+],
+"m": [
+"audio/hamid-40e8a8e409.mp3",
+"audio/jawad-40e8a8e409.mp3"
 ]
 },
 "كنت": {
 "f": [
-"audio/sarah-87b71ca9de.mp3"
+"audio/ghizlane-87b71ca9de.mp3"
+],
+"m": [
+"audio/hamid-87b71ca9de.mp3",
+"audio/jawad-87b71ca9de.mp3"
 ]
 },
 "كان": {
 "f": [
-"audio/sarah-1e55b052a7.mp3"
+"audio/ghizlane-1e55b052a7.mp3"
+],
+"m": [
+"audio/hamid-1e55b052a7.mp3",
+"audio/jawad-1e55b052a7.mp3"
 ]
 },
 "شنو درتي البارح": {
 "f": [
-"audio/sarah-f3a742a034.mp3"
+"audio/ghizlane-f3a742a034.mp3"
+],
+"m": [
+"audio/hamid-f3a742a034.mp3",
+"audio/jawad-f3a742a034.mp3"
 ]
 },
 "واش كليتي": {
 "f": [
-"audio/sarah-454ba0e904.mp3"
+"audio/ghizlane-454ba0e904.mp3"
+],
+"m": [
+"audio/hamid-454ba0e904.mp3",
+"audio/jawad-454ba0e904.mp3"
 ]
 },
 "ما مشيتش": {
 "f": [
-"audio/sarah-710c70893c.mp3"
+"audio/ghizlane-710c70893c.mp3"
+],
+"m": [
+"audio/hamid-710c70893c.mp3",
+"audio/jawad-710c70893c.mp3"
 ]
 },
 "قبل": {
 "f": [
-"audio/sarah-78b26afc7d.mp3"
+"audio/ghizlane-78b26afc7d.mp3"
+],
+"m": [
+"audio/hamid-78b26afc7d.mp3",
+"audio/jawad-78b26afc7d.mp3"
 ]
 },
 "هادي سيمانة": {
 "f": [
-"audio/sarah-f5f9c97f11.mp3"
+"audio/ghizlane-f5f9c97f11.mp3"
+],
+"m": [
+"audio/hamid-f5f9c97f11.mp3",
+"audio/jawad-f5f9c97f11.mp3"
 ]
 },
 "مرة وحدة": {
 "f": [
-"audio/sarah-a8761fc6be.mp3"
+"audio/ghizlane-a8761fc6be.mp3"
+],
+"m": [
+"audio/hamid-a8761fc6be.mp3",
+"audio/jawad-a8761fc6be.mp3"
 ]
 },
 "و من بعد": {
 "f": [
-"audio/sarah-8ab4b5af85.mp3"
+"audio/ghizlane-8ab4b5af85.mp3"
+],
+"m": [
+"audio/hamid-8ab4b5af85.mp3",
+"audio/jawad-8ab4b5af85.mp3"
 ]
 },
 "عجبني الحال": {
 "f": [
-"audio/sarah-21e9bc0443.mp3"
+"audio/ghizlane-21e9bc0443.mp3"
+],
+"m": [
+"audio/hamid-21e9bc0443.mp3",
+"audio/jawad-21e9bc0443.mp3"
 ]
 },
 "علاش": {
 "f": [
-"audio/sarah-845c272f37.mp3"
+"audio/ghizlane-845c272f37.mp3"
+],
+"m": [
+"audio/hamid-845c272f37.mp3",
+"audio/jawad-845c272f37.mp3"
 ]
 },
 "شنو كليتي": {
 "f": [
-"audio/sarah-3362139a4d.mp3"
+"audio/ghizlane-3362139a4d.mp3"
+],
+"m": [
+"audio/hamid-3362139a4d.mp3"
 ]
 },
 "مشينا للبحر": {
 "f": [
-"audio/sarah-c77dfaa20a.mp3"
+"audio/ghizlane-c77dfaa20a.mp3"
+],
+"m": [
+"audio/hamid-c77dfaa20a.mp3"
 ]
 },
 "جا البارح": {
 "f": [
-"audio/sarah-7c51345b9e.mp3"
+"audio/ghizlane-7c51345b9e.mp3"
+],
+"m": [
+"audio/hamid-7c51345b9e.mp3"
 ]
 },
 "ما جاتش": {
 "f": [
-"audio/sarah-d403730c92.mp3"
+"audio/ghizlane-d403730c92.mp3"
+],
+"m": [
+"audio/hamid-d403730c92.mp3"
 ]
 },
 "خدمو بزاف": {
 "f": [
-"audio/sarah-09a6dde3b0.mp3"
+"audio/ghizlane-09a6dde3b0.mp3"
+],
+"m": [
+"audio/hamid-09a6dde3b0.mp3"
 ]
 },
 "ما شفتوش": {
 "f": [
-"audio/sarah-89a4664f9c.mp3"
+"audio/ghizlane-89a4664f9c.mp3"
+],
+"m": [
+"audio/hamid-89a4664f9c.mp3"
 ]
 },
 "فين مشيتي": {
 "f": [
-"audio/sarah-5c327d9760.mp3"
+"audio/ghizlane-5c327d9760.mp3"
+],
+"m": [
+"audio/hamid-5c327d9760.mp3"
 ]
 },
 "فين كنتي البارح عيطت ليك": {
 "m": [
-"audio/george-cc6b5e72fc.mp3"
+"audio/hamid-cc6b5e72fc.mp3"
 ]
 },
 "سمح ليا مشيت لمراكش": {
 "f": [
-"audio/sarah-822c499f61.mp3"
+"audio/ghizlane-822c499f61.mp3"
 ]
 },
 "زوين شنو درتي تما": {
 "m": [
-"audio/george-655f73976b.mp3"
+"audio/hamid-655f73976b.mp3"
 ]
 },
 "شفت المدينة كليت طاجين و شريت شي حوايج": {
 "f": [
-"audio/sarah-951c56c6dd.mp3"
+"audio/ghizlane-951c56c6dd.mp3"
 ]
 },
 "مشيتي بالتران": {
 "m": [
-"audio/george-f7ad328bd2.mp3"
+"audio/hamid-f7ad328bd2.mp3"
 ]
 },
 "إيه ولكن تعطل وصلت بالليل": {
 "f": [
-"audio/sarah-ca20e349c3.mp3"
+"audio/ghizlane-ca20e349c3.mp3"
 ]
 },
 "و عجبك الحال": {
 "m": [
-"audio/george-be8952a3ea.mp3"
+"audio/hamid-be8952a3ea.mp3"
 ]
 },
 "بزاف غادي نمشي مرة خرا": {
 "f": [
-"audio/sarah-d3ad59a0a6.mp3"
+"audio/ghizlane-d3ad59a0a6.mp3"
 ]
 },
 "فرحان": {
 "f": [
-"audio/sarah-a9b0aa76e7.mp3"
+"audio/ghizlane-a9b0aa76e7.mp3"
+],
+"m": [
+"audio/hamid-a9b0aa76e7.mp3",
+"audio/jawad-a9b0aa76e7.mp3"
 ]
 },
 "عيان": {
 "f": [
-"audio/sarah-f69807c25f.mp3"
+"audio/ghizlane-f69807c25f.mp3"
+],
+"m": [
+"audio/hamid-f69807c25f.mp3",
+"audio/jawad-f69807c25f.mp3"
 ]
 },
 "مريض": {
 "f": [
-"audio/sarah-992759e3c7.mp3"
+"audio/ghizlane-992759e3c7.mp3"
+],
+"m": [
+"audio/hamid-992759e3c7.mp3",
+"audio/jawad-992759e3c7.mp3"
 ]
 },
 "مقلق": {
 "f": [
-"audio/sarah-618169fa13.mp3"
+"audio/ghizlane-618169fa13.mp3"
+],
+"m": [
+"audio/hamid-618169fa13.mp3",
+"audio/jawad-618169fa13.mp3"
 ]
 },
 "خايف": {
 "f": [
-"audio/sarah-30f5b4cb7f.mp3"
+"audio/ghizlane-30f5b4cb7f.mp3"
+],
+"m": [
+"audio/hamid-30f5b4cb7f.mp3",
+"audio/jawad-30f5b4cb7f.mp3"
 ]
 },
 "فيا البرد": {
 "f": [
-"audio/sarah-1545b80d29.mp3"
+"audio/ghizlane-1545b80d29.mp3"
+],
+"m": [
+"audio/hamid-1545b80d29.mp3",
+"audio/jawad-1545b80d29.mp3"
 ]
 },
 "فيا النعاس": {
 "f": [
-"audio/sarah-0c4d16a2ba.mp3"
+"audio/ghizlane-0c4d16a2ba.mp3"
+],
+"m": [
+"audio/hamid-0c4d16a2ba.mp3",
+"audio/jawad-0c4d16a2ba.mp3"
 ]
 },
 "فيا الجوع": {
 "f": [
-"audio/sarah-aa42d86024.mp3"
+"audio/ghizlane-aa42d86024.mp3"
+],
+"m": [
+"audio/hamid-aa42d86024.mp3",
+"audio/jawad-aa42d86024.mp3"
 ]
 },
 "كيضرني راسي": {
 "f": [
-"audio/sarah-8c36fd931d.mp3"
+"audio/ghizlane-8c36fd931d.mp3"
+],
+"m": [
+"audio/hamid-8c36fd931d.mp3",
+"audio/jawad-8c36fd931d.mp3"
 ]
 },
 "كتضرني كرشي": {
 "f": [
-"audio/sarah-85220a5546.mp3"
+"audio/ghizlane-85220a5546.mp3"
+],
+"m": [
+"audio/hamid-85220a5546.mp3",
+"audio/jawad-85220a5546.mp3"
 ]
 },
 "شنو عندك": {
 "f": [
-"audio/sarah-33b03d4672.mp3"
+"audio/ghizlane-33b03d4672.mp3"
+],
+"m": [
+"audio/hamid-33b03d4672.mp3",
+"audio/jawad-33b03d4672.mp3"
 ]
 },
 "بغيت نشوف الطبيب": {
 "f": [
-"audio/sarah-fc415ba1b2.mp3"
+"audio/ghizlane-fc415ba1b2.mp3"
+],
+"m": [
+"audio/hamid-fc415ba1b2.mp3",
+"audio/jawad-fc415ba1b2.mp3"
 ]
 },
 "فين كاينة الفرمسيان": {
 "f": [
-"audio/sarah-404bc84263.mp3"
+"audio/ghizlane-404bc84263.mp3"
+],
+"m": [
+"audio/hamid-404bc84263.mp3",
+"audio/jawad-404bc84263.mp3"
 ]
 },
 "الدوا": {
 "f": [
-"audio/sarah-a7d3441e7c.mp3"
+"audio/ghizlane-a7d3441e7c.mp3"
+],
+"m": [
+"audio/hamid-a7d3441e7c.mp3",
+"audio/jawad-a7d3441e7c.mp3"
 ]
 },
 "السبيطار": {
 "f": [
-"audio/sarah-c52ae6c87c.mp3"
+"audio/ghizlane-c52ae6c87c.mp3"
+],
+"m": [
+"audio/hamid-c52ae6c87c.mp3",
+"audio/jawad-c52ae6c87c.mp3"
 ]
 },
 "البرد": {
 "f": [
-"audio/sarah-671918b5e5.mp3"
+"audio/ghizlane-671918b5e5.mp3"
+],
+"m": [
+"audio/hamid-671918b5e5.mp3",
+"audio/jawad-671918b5e5.mp3"
 ]
 },
 "السخانة": {
 "f": [
-"audio/sarah-7812503d0c.mp3"
+"audio/ghizlane-7812503d0c.mp3"
+],
+"m": [
+"audio/hamid-7812503d0c.mp3",
+"audio/jawad-7812503d0c.mp3"
 ]
 },
 "عاونّي": {
 "f": [
-"audio/sarah-885abddb7b.mp3"
+"audio/ghizlane-885abddb7b.mp3"
+],
+"m": [
+"audio/hamid-885abddb7b.mp3",
+"audio/jawad-885abddb7b.mp3"
 ]
 },
 "الله يشافيك": {
 "f": [
-"audio/sarah-ddbdc09d61.mp3"
+"audio/ghizlane-ddbdc09d61.mp3"
+],
+"m": [
+"audio/hamid-ddbdc09d61.mp3",
+"audio/jawad-ddbdc09d61.mp3"
 ]
 },
 "تهلا فراسك": {
 "f": [
-"audio/sarah-b08ed0cab9.mp3"
+"audio/ghizlane-b08ed0cab9.mp3"
+],
+"m": [
+"audio/hamid-b08ed0cab9.mp3",
+"audio/jawad-b08ed0cab9.mp3"
 ]
 },
 "شنو وقع": {
 "f": [
-"audio/sarah-7a00dced65.mp3"
+"audio/ghizlane-7a00dced65.mp3"
 ],
 "m": [
-"audio/george-7a00dced65.mp3"
+"audio/hamid-7a00dced65.mp3",
+"audio/jawad-7a00dced65.mp3"
 ]
 },
 "كلشي مزيان": {
 "f": [
-"audio/sarah-4cbb51121d.mp3"
+"audio/ghizlane-4cbb51121d.mp3"
+],
+"m": [
+"audio/hamid-4cbb51121d.mp3",
+"audio/jawad-4cbb51121d.mp3"
 ]
 },
 "حسن": {
 "f": [
-"audio/sarah-037038c4b9.mp3"
+"audio/ghizlane-037038c4b9.mp3"
+],
+"m": [
+"audio/hamid-037038c4b9.mp3",
+"audio/jawad-037038c4b9.mp3"
 ]
 },
 "بخير دابا": {
 "f": [
-"audio/sarah-45eaf0a8a8.mp3"
+"audio/ghizlane-45eaf0a8a8.mp3"
+],
+"m": [
+"audio/hamid-45eaf0a8a8.mp3",
+"audio/jawad-45eaf0a8a8.mp3"
 ]
 },
 "خاصك الدوا": {
 "f": [
-"audio/sarah-1076654dc7.mp3"
+"audio/ghizlane-1076654dc7.mp3"
+],
+"m": [
+"audio/hamid-1076654dc7.mp3"
 ]
 },
 "خاصو يرتاح": {
 "f": [
-"audio/sarah-63dc820edf.mp3"
+"audio/ghizlane-63dc820edf.mp3"
+],
+"m": [
+"audio/hamid-63dc820edf.mp3"
 ]
 },
 "واش كيضرك راسك": {
 "f": [
-"audio/sarah-0c5ada329a.mp3"
+"audio/ghizlane-0c5ada329a.mp3"
+],
+"m": [
+"audio/hamid-0c5ada329a.mp3"
 ]
 },
 "شفتك البارح": {
 "f": [
-"audio/sarah-7e84a024eb.mp3"
+"audio/ghizlane-7e84a024eb.mp3"
+],
+"m": [
+"audio/hamid-7e84a024eb.mp3"
 ]
 },
 "خاصنا الما": {
 "f": [
-"audio/sarah-07229b8650.mp3"
+"audio/ghizlane-07229b8650.mp3"
+],
+"m": [
+"audio/hamid-07229b8650.mp3"
 ]
 },
 "واش عجبك": {
 "f": [
-"audio/sarah-5dd2b4890b.mp3"
+"audio/ghizlane-5dd2b4890b.mp3"
+],
+"m": [
+"audio/hamid-5dd2b4890b.mp3"
 ]
 },
 "سلام شنو عندك": {
 "m": [
-"audio/george-c87f3046c0.mp3"
+"audio/hamid-c87f3046c0.mp3"
 ]
 },
 "كيضرني راسي و فيا السخانة": {
 "f": [
-"audio/sarah-82feda66a2.mp3"
+"audio/ghizlane-82feda66a2.mp3"
 ]
 },
 "من إمتى": {
 "m": [
-"audio/george-2844addfbe.mp3"
+"audio/hamid-2844addfbe.mp3"
 ]
 },
 "من البارح بالليل ما نعستش": {
 "f": [
-"audio/sarah-a130b17d8f.mp3"
+"audio/ghizlane-a130b17d8f.mp3"
 ]
 },
 "واش عندك شي حساسية": {
 "m": [
-"audio/george-de71413b9e.mp3"
+"audio/hamid-de71413b9e.mp3"
 ]
 },
 "لا ما عنديش": {
 "f": [
-"audio/sarah-85ec2665fc.mp3"
+"audio/ghizlane-85ec2665fc.mp3"
 ]
 },
 "خود هاد الدوا جوج مرات فالنهار و رتاح": {
 "m": [
-"audio/george-ad837513ec.mp3"
+"audio/hamid-ad837513ec.mp3"
 ]
 },
 "شكرا بزاف الله يخليك": {
 "f": [
-"audio/sarah-9cb71d26f8.mp3"
+"audio/ghizlane-9cb71d26f8.mp3"
 ]
 },
 "ولكن": {
 "f": [
-"audio/sarah-e63a6a58f2.mp3"
+"audio/ghizlane-e63a6a58f2.mp3"
+],
+"m": [
+"audio/hamid-e63a6a58f2.mp3",
+"audio/jawad-e63a6a58f2.mp3"
 ]
 },
 "حيت": {
 "f": [
-"audio/sarah-7d2b363b3f.mp3"
+"audio/ghizlane-7d2b363b3f.mp3"
+],
+"m": [
+"audio/hamid-7d2b363b3f.mp3",
+"audio/jawad-7d2b363b3f.mp3"
 ]
 },
 "يعني": {
 "f": [
-"audio/sarah-befa0913ac.mp3"
+"audio/ghizlane-befa0913ac.mp3"
+],
+"m": [
+"audio/hamid-befa0913ac.mp3",
+"audio/jawad-befa0913ac.mp3"
 ]
 },
 "بحال": {
 "f": [
-"audio/sarah-e4bd40c51b.mp3"
+"audio/ghizlane-e4bd40c51b.mp3"
+],
+"m": [
+"audio/hamid-e4bd40c51b.mp3",
+"audio/jawad-e4bd40c51b.mp3"
 ]
 },
 "بحال بحال": {
 "f": [
-"audio/sarah-8f18e64941.mp3"
+"audio/ghizlane-8f18e64941.mp3"
+],
+"m": [
+"audio/hamid-8f18e64941.mp3",
+"audio/jawad-8f18e64941.mp3"
 ]
 },
 "بصح": {
 "f": [
-"audio/sarah-1e529a6d8e.mp3"
+"audio/ghizlane-1e529a6d8e.mp3"
+],
+"m": [
+"audio/hamid-1e529a6d8e.mp3",
+"audio/jawad-1e529a6d8e.mp3"
 ]
 },
 "واقيلا": {
 "f": [
-"audio/sarah-6db25e3a58.mp3"
+"audio/ghizlane-6db25e3a58.mp3"
+],
+"m": [
+"audio/hamid-6db25e3a58.mp3",
+"audio/jawad-6db25e3a58.mp3"
 ]
 },
 "إلا": {
 "f": [
-"audio/sarah-9bca256fa1.mp3"
+"audio/ghizlane-9bca256fa1.mp3"
+],
+"m": [
+"audio/hamid-9bca256fa1.mp3",
+"audio/jawad-9bca256fa1.mp3"
 ]
 },
 "ملي": {
 "f": [
-"audio/sarah-f1541a0455.mp3"
+"audio/ghizlane-f1541a0455.mp3"
+],
+"m": [
+"audio/hamid-f1541a0455.mp3",
+"audio/jawad-f1541a0455.mp3"
 ]
 },
 "باش": {
 "f": [
-"audio/sarah-a98422b271.mp3"
+"audio/ghizlane-a98422b271.mp3"
+],
+"m": [
+"audio/hamid-a98422b271.mp3",
+"audio/jawad-a98422b271.mp3"
 ]
 },
 "بلي": {
 "f": [
-"audio/sarah-32b77d8941.mp3"
+"audio/ghizlane-32b77d8941.mp3"
+],
+"m": [
+"audio/hamid-32b77d8941.mp3",
+"audio/jawad-32b77d8941.mp3"
 ]
 },
 "عندك الحق": {
 "f": [
-"audio/sarah-f2c6ff2065.mp3"
+"audio/ghizlane-f2c6ff2065.mp3"
+],
+"m": [
+"audio/hamid-f2c6ff2065.mp3",
+"audio/jawad-f2c6ff2065.mp3"
 ]
 },
 "شنو بان ليك": {
 "f": [
-"audio/sarah-cc4eeec803.mp3"
+"audio/ghizlane-cc4eeec803.mp3"
+],
+"m": [
+"audio/hamid-cc4eeec803.mp3",
+"audio/jawad-cc4eeec803.mp3"
 ]
 },
 "بان ليا": {
 "f": [
-"audio/sarah-bd5fb11d0d.mp3"
+"audio/ghizlane-bd5fb11d0d.mp3"
+],
+"m": [
+"audio/hamid-bd5fb11d0d.mp3",
+"audio/jawad-bd5fb11d0d.mp3"
 ]
 },
 "على حساب": {
 "f": [
-"audio/sarah-9b9e74cb18.mp3"
+"audio/ghizlane-9b9e74cb18.mp3"
+],
+"m": [
+"audio/hamid-9b9e74cb18.mp3",
+"audio/jawad-9b9e74cb18.mp3"
 ]
 },
 "علاش لا": {
 "f": [
-"audio/sarah-3d17beb2b3.mp3"
+"audio/ghizlane-3d17beb2b3.mp3"
+],
+"m": [
+"audio/hamid-3d17beb2b3.mp3",
+"audio/jawad-3d17beb2b3.mp3"
 ]
 },
 "هادشي": {
 "f": [
-"audio/sarah-8ddbf5433e.mp3"
+"audio/ghizlane-8ddbf5433e.mp3"
+],
+"m": [
+"audio/hamid-8ddbf5433e.mp3",
+"audio/jawad-8ddbf5433e.mp3"
 ]
 },
 "هادشي زوين بزاف": {
 "f": [
-"audio/sarah-c37d820218.mp3"
+"audio/ghizlane-c37d820218.mp3"
+],
+"m": [
+"audio/hamid-c37d820218.mp3",
+"audio/jawad-c37d820218.mp3"
 ]
 },
 "هكا": {
 "f": [
-"audio/sarah-be6d0e619b.mp3"
+"audio/ghizlane-be6d0e619b.mp3"
+],
+"m": [
+"audio/hamid-be6d0e619b.mp3",
+"audio/jawad-be6d0e619b.mp3"
 ]
 },
 "تبارك الله": {
 "f": [
-"audio/sarah-7bb29b00e9.mp3"
+"audio/ghizlane-7bb29b00e9.mp3"
+],
+"m": [
+"audio/hamid-7bb29b00e9.mp3",
+"audio/jawad-7bb29b00e9.mp3"
 ]
 },
 "هانية": {
 "f": [
-"audio/sarah-83169ada30.mp3"
+"audio/ghizlane-83169ada30.mp3"
+],
+"m": [
+"audio/hamid-83169ada30.mp3",
+"audio/jawad-83169ada30.mp3"
 ]
 },
 "حشومة": {
 "f": [
-"audio/sarah-5b2a35c20f.mp3"
+"audio/ghizlane-5b2a35c20f.mp3"
+],
+"m": [
+"audio/hamid-5b2a35c20f.mp3",
+"audio/jawad-5b2a35c20f.mp3"
 ]
 },
 "فهمتي": {
 "f": [
-"audio/sarah-52c62a5925.mp3"
+"audio/ghizlane-52c62a5925.mp3"
+],
+"m": [
+"audio/hamid-52c62a5925.mp3",
+"audio/jawad-52c62a5925.mp3"
 ]
 },
 "كلشي": {
 "f": [
-"audio/sarah-6d235e48f0.mp3"
+"audio/ghizlane-6d235e48f0.mp3"
+],
+"m": [
+"audio/hamid-6d235e48f0.mp3",
+"audio/jawad-6d235e48f0.mp3"
 ]
 },
 "حتى واحد": {
 "f": [
-"audio/sarah-93b9968d64.mp3"
+"audio/ghizlane-93b9968d64.mp3"
+],
+"m": [
+"audio/hamid-93b9968d64.mp3",
+"audio/jawad-93b9968d64.mp3"
 ]
 },
 "بكري": {
 "f": [
-"audio/sarah-e3ad149c73.mp3"
+"audio/ghizlane-e3ad149c73.mp3"
+],
+"m": [
+"audio/hamid-e3ad149c73.mp3",
+"audio/jawad-e3ad149c73.mp3"
 ]
 },
 "حسن من": {
 "f": [
-"audio/sarah-185e2cefe7.mp3"
+"audio/ghizlane-185e2cefe7.mp3"
+],
+"m": [
+"audio/hamid-185e2cefe7.mp3",
+"audio/jawad-185e2cefe7.mp3"
 ]
 },
 "أنا عيان حيت خدمت بزاف": {
 "f": [
-"audio/sarah-2ed90e9e67.mp3"
+"audio/ghizlane-2ed90e9e67.mp3"
+],
+"m": [
+"audio/hamid-2ed90e9e67.mp3"
 ]
 },
 "زوين ولكن غالي": {
 "f": [
-"audio/sarah-981a7f9404.mp3"
+"audio/ghizlane-981a7f9404.mp3"
+],
+"m": [
+"audio/hamid-981a7f9404.mp3"
 ]
 },
 "إلا بغيتي يالاه نمشيو": {
 "f": [
-"audio/sarah-b31d5a5d98.mp3"
+"audio/ghizlane-b31d5a5d98.mp3"
+],
+"m": [
+"audio/hamid-b31d5a5d98.mp3"
 ]
 },
 "كنقرا باش نهضر مع الناس": {
 "f": [
-"audio/sarah-d91fea32b4.mp3"
+"audio/ghizlane-d91fea32b4.mp3"
+],
+"m": [
+"audio/hamid-d91fea32b4.mp3"
 ]
 },
 "بان ليا بلي هو مشغول": {
 "f": [
-"audio/sarah-e49b270034.mp3"
+"audio/ghizlane-e49b270034.mp3"
+],
+"m": [
+"audio/hamid-e49b270034.mp3"
 ]
 },
 "ملي ما كنفهمش كنسوّل": {
 "f": [
-"audio/sarah-f06424a76e.mp3"
+"audio/ghizlane-f06424a76e.mp3"
+],
+"m": [
+"audio/hamid-f06424a76e.mp3"
 ]
 },
 "شنو بان ليك كازا ولا مراكش": {
 "m": [
-"audio/george-f6f9ed1bd7.mp3"
+"audio/hamid-f6f9ed1bd7.mp3"
 ]
 },
 "بان ليا مراكش حسن حيت زوينة بزاف": {
 "f": [
-"audio/sarah-f7d12168c8.mp3"
+"audio/ghizlane-f7d12168c8.mp3"
 ]
 },
 "عندك الحق ولكن فيها الصهد بزاف": {
 "m": [
-"audio/george-7e67fdb88f.mp3"
+"audio/hamid-7e67fdb88f.mp3"
 ]
 },
 "بصح و كازا فيها البحر": {
 "f": [
-"audio/sarah-acbd25e4ee.mp3"
+"audio/ghizlane-acbd25e4ee.mp3"
 ]
 },
 "يعني فين بغيتي تسكن": {
 "m": [
-"audio/george-5903fdd925.mp3"
+"audio/hamid-5903fdd925.mp3"
 ]
 },
 "على حساب الخدمة واقيلا فكازا": {
 "f": [
-"audio/sarah-f9fd99f07c.mp3"
+"audio/ghizlane-f9fd99f07c.mp3"
 ]
 },
 "تبارك الله وليتي كتهضر مزيان": {
 "m": [
-"audio/george-30922527d5.mp3"
+"audio/hamid-30922527d5.mp3"
 ]
 },
 "عندي مشكل": {
 "f": [
-"audio/sarah-7e21a1aa50.mp3"
+"audio/ghizlane-7e21a1aa50.mp3"
+],
+"m": [
+"audio/hamid-7e21a1aa50.mp3",
+"audio/jawad-7e21a1aa50.mp3"
 ]
 },
 "بغيت واحد البيت": {
 "f": [
-"audio/sarah-5ddd6ee018.mp3"
+"audio/ghizlane-5ddd6ee018.mp3"
+],
+"m": [
+"audio/hamid-5ddd6ee018.mp3",
+"audio/jawad-5ddd6ee018.mp3"
 ]
 },
 "شحال الليلة": {
 "f": [
-"audio/sarah-b52f7caa7d.mp3"
+"audio/ghizlane-b52f7caa7d.mp3"
+],
+"m": [
+"audio/hamid-b52f7caa7d.mp3",
+"audio/jawad-b52f7caa7d.mp3"
 ]
 },
 "الساروت": {
 "f": [
-"audio/sarah-f273bcce8d.mp3"
+"audio/ghizlane-f273bcce8d.mp3"
+],
+"m": [
+"audio/hamid-f273bcce8d.mp3",
+"audio/jawad-f273bcce8d.mp3"
 ]
 },
 "ما خدامش": {
 "f": [
-"audio/sarah-5dd62d027c.mp3"
+"audio/ghizlane-5dd62d027c.mp3"
+],
+"m": [
+"audio/hamid-5dd62d027c.mp3",
+"audio/jawad-5dd62d027c.mp3"
 ]
 },
 "التيليفون": {
 "f": [
-"audio/sarah-0fa294b222.mp3"
+"audio/ghizlane-0fa294b222.mp3"
+],
+"m": [
+"audio/hamid-0fa294b222.mp3",
+"audio/jawad-0fa294b222.mp3"
 ]
 },
 "النمرة ديالك": {
 "f": [
-"audio/sarah-6fbd35ff1b.mp3"
+"audio/ghizlane-6fbd35ff1b.mp3"
+],
+"m": [
+"audio/hamid-6fbd35ff1b.mp3",
+"audio/jawad-6fbd35ff1b.mp3"
 ]
 },
 "صيفط ليا ميساج": {
 "f": [
-"audio/sarah-c3bc54f0f6.mp3"
+"audio/ghizlane-c3bc54f0f6.mp3"
+],
+"m": [
+"audio/hamid-c3bc54f0f6.mp3",
+"audio/jawad-c3bc54f0f6.mp3"
 ]
 },
 "تسرق ليا التيليفون": {
 "f": [
-"audio/sarah-de37279611.mp3"
+"audio/ghizlane-de37279611.mp3"
+],
+"m": [
+"audio/hamid-de37279611.mp3",
+"audio/jawad-de37279611.mp3"
 ]
 },
 "تلف ليا الباسبور": {
 "f": [
-"audio/sarah-ed9a5ce072.mp3"
+"audio/ghizlane-ed9a5ce072.mp3"
+],
+"m": [
+"audio/hamid-ed9a5ce072.mp3",
+"audio/jawad-ed9a5ce072.mp3"
 ]
 },
 "فين البوليس": {
 "f": [
-"audio/sarah-bf45ccce80.mp3"
+"audio/ghizlane-bf45ccce80.mp3"
+],
+"m": [
+"audio/hamid-bf45ccce80.mp3",
+"audio/jawad-bf45ccce80.mp3"
 ]
 },
 "بعد مني": {
 "f": [
-"audio/sarah-101727e283.mp3"
+"audio/ghizlane-101727e283.mp3"
+],
+"m": [
+"audio/hamid-101727e283.mp3",
+"audio/jawad-101727e283.mp3"
 ]
 },
 "خليني": {
 "f": [
-"audio/sarah-efb72dffde.mp3"
+"audio/ghizlane-efb72dffde.mp3"
+],
+"m": [
+"audio/hamid-efb72dffde.mp3",
+"audio/jawad-efb72dffde.mp3"
 ]
 },
 "شكون فالباب": {
 "f": [
-"audio/sarah-5ff45c46a2.mp3"
+"audio/ghizlane-5ff45c46a2.mp3"
+],
+"m": [
+"audio/hamid-5ff45c46a2.mp3",
+"audio/jawad-5ff45c46a2.mp3"
 ]
 },
 "حل": {
 "f": [
-"audio/sarah-fc4046c90f.mp3",
-"audio/laura-fc4046c90f.mp3"
+"audio/ghizlane-fc4046c90f.mp3"
 ],
 "m": [
-"audio/george-fc4046c90f.mp3"
+"audio/hamid-fc4046c90f.mp3",
+"audio/jawad-fc4046c90f.mp3"
 ]
 },
 "سد": {
-"f": [
-"audio/sarah-62a406a0de.mp3"
+"m": [
+"audio/hamid-62a406a0de.mp3"
 ]
 },
 "محلول": {
 "f": [
-"audio/sarah-eebc94e2ad.mp3"
+"audio/ghizlane-eebc94e2ad.mp3"
+],
+"m": [
+"audio/hamid-eebc94e2ad.mp3",
+"audio/jawad-eebc94e2ad.mp3"
 ]
 },
 "مسدود": {
 "f": [
-"audio/sarah-24d58e184c.mp3"
+"audio/ghizlane-24d58e184c.mp3"
+],
+"m": [
+"audio/hamid-24d58e184c.mp3",
+"audio/jawad-24d58e184c.mp3"
 ]
 },
 "الباگاج": {
 "f": [
-"audio/sarah-1538e53806.mp3"
+"audio/ghizlane-1538e53806.mp3"
+],
+"m": [
+"audio/hamid-1538e53806.mp3",
+"audio/jawad-1538e53806.mp3"
 ]
 },
 "نقدر نخلي الباگاج هنا": {
 "f": [
-"audio/sarah-b6dcbd088d.mp3"
+"audio/ghizlane-b6dcbd088d.mp3"
+],
+"m": [
+"audio/hamid-b6dcbd088d.mp3",
+"audio/jawad-b6dcbd088d.mp3"
 ]
 },
 "نقدر نخلص بالكارط": {
 "f": [
-"audio/sarah-22fe199865.mp3"
+"audio/ghizlane-22fe199865.mp3"
+],
+"m": [
+"audio/hamid-22fe199865.mp3",
+"audio/jawad-22fe199865.mp3"
 ]
 },
 "شكون المسؤول هنا": {
 "f": [
-"audio/sarah-5b9ff5c40a.mp3"
+"audio/ghizlane-5b9ff5c40a.mp3"
+],
+"m": [
+"audio/hamid-5b9ff5c40a.mp3",
+"audio/jawad-5b9ff5c40a.mp3"
 ]
 },
 "ما يمكنش": {
 "f": [
-"audio/sarah-0d5f965765.mp3"
+"audio/ghizlane-0d5f965765.mp3"
+],
+"m": [
+"audio/hamid-0d5f965765.mp3",
+"audio/jawad-0d5f965765.mp3"
 ]
 },
 "كيفاش نقدر نمشي ل": {
 "f": [
-"audio/sarah-fca2d927c2.mp3"
+"audio/ghizlane-fca2d927c2.mp3"
+],
+"m": [
+"audio/hamid-fca2d927c2.mp3",
+"audio/jawad-fca2d927c2.mp3"
 ]
 },
 "هادشي ماشي معقول": {
 "f": [
-"audio/sarah-33cb9410cc.mp3"
+"audio/ghizlane-33cb9410cc.mp3"
+],
+"m": [
+"audio/hamid-33cb9410cc.mp3",
+"audio/jawad-33cb9410cc.mp3"
 ]
 },
 "الحانوت مسدود": {
 "f": [
-"audio/sarah-0c720f1243.mp3"
+"audio/ghizlane-0c720f1243.mp3"
+],
+"m": [
+"audio/hamid-0c720f1243.mp3"
 ]
 },
 "واش الفرمسيان محلولة": {
 "f": [
-"audio/sarah-43bee69cc4.mp3"
+"audio/ghizlane-43bee69cc4.mp3"
+],
+"m": [
+"audio/hamid-43bee69cc4.mp3"
 ]
 },
 "ماشي ديالي": {
 "f": [
-"audio/sarah-2a05ea7a4c.mp3"
+"audio/ghizlane-2a05ea7a4c.mp3"
+],
+"m": [
+"audio/hamid-2a05ea7a4c.mp3"
 ]
 },
 "التيليفون مهرس": {
 "f": [
-"audio/sarah-27dbe09635.mp3"
+"audio/ghizlane-27dbe09635.mp3"
+],
+"m": [
+"audio/hamid-27dbe09635.mp3"
 ]
 },
 "هادشي ماشي مزيان": {
 "f": [
-"audio/sarah-e1c182ee29.mp3"
+"audio/ghizlane-e1c182ee29.mp3"
+],
+"m": [
+"audio/hamid-e1c182ee29.mp3"
 ]
 },
 "الويفي ما خدامش": {
 "f": [
-"audio/sarah-756e4bdf40.mp3"
+"audio/ghizlane-756e4bdf40.mp3"
+],
+"m": [
+"audio/hamid-756e4bdf40.mp3"
 ]
 },
 "سمح ليا عندي مشكل فالبيت": {
 "f": [
-"audio/sarah-46f400a0aa.mp3"
+"audio/ghizlane-46f400a0aa.mp3"
 ]
 },
 "الما سخون ما كاينش و الويفي ما خدامش": {
 "f": [
-"audio/sarah-1773bccc9f.mp3"
+"audio/ghizlane-1773bccc9f.mp3"
 ]
 },
 "سمح لينا بزاف غادي نعطيك بيت آخر": {
 "m": [
-"audio/george-de8dad0f09.mp3"
+"audio/hamid-de8dad0f09.mp3"
 ]
 },
 "شكرا نقدر نخلي الباگاج هنا": {
 "f": [
-"audio/sarah-702033af13.mp3"
+"audio/ghizlane-702033af13.mp3"
 ]
 },
 "إيه ماشي مشكل ها الساروت": {
 "m": [
-"audio/george-7286c2d31f.mp3"
+"audio/hamid-7286c2d31f.mp3"
 ]
 },
 "الله يخليك فين كاين البيت": {
 "f": [
-"audio/sarah-2ad8f948a7.mp3"
+"audio/ghizlane-2ad8f948a7.mp3"
 ]
 },
 "قدام الباب الكبير على ليمن": {
 "m": [
-"audio/george-334870c298.mp3"
+"audio/hamid-334870c298.mp3"
 ]
 },
-"فحم": {
+"الحوايج": {
 "f": [
-"audio/sarah-fc10757a22.mp3",
-"audio/laura-fc10757a22.mp3"
+"audio/ghizlane-db7d97fe11.mp3"
 ],
 "m": [
-"audio/george-fc10757a22.mp3"
+"audio/hamid-db7d97fe11.mp3",
+"audio/jawad-db7d97fe11.mp3"
 ]
 },
-"فهم": {
+"قميجة": {
 "f": [
-"audio/sarah-3e7ad5d528.mp3",
-"audio/laura-3e7ad5d528.mp3"
+"audio/ghizlane-6e2ed41d7d.mp3"
 ],
 "m": [
-"audio/george-3e7ad5d528.mp3"
+"audio/hamid-6e2ed41d7d.mp3",
+"audio/jawad-6e2ed41d7d.mp3"
 ]
 },
-"حدّ": {
+"سروال": {
 "f": [
-"audio/sarah-95324ab2b1.mp3",
-"audio/laura-95324ab2b1.mp3"
+"audio/ghizlane-0602479358.mp3"
 ],
 "m": [
-"audio/george-95324ab2b1.mp3"
+"audio/hamid-0602479358.mp3",
+"audio/jawad-0602479358.mp3"
 ]
 },
-"هدّ": {
+"صباط": {
 "f": [
-"audio/sarah-c418ba2bb3.mp3",
-"audio/laura-c418ba2bb3.mp3"
+"audio/ghizlane-3f0627e0a5.mp3"
 ],
 "m": [
-"audio/george-c418ba2bb3.mp3"
+"audio/hamid-3f0627e0a5.mp3"
 ]
 },
-"حال": {
+"جلابة": {
 "f": [
-"audio/sarah-c99849f27f.mp3",
-"audio/laura-c99849f27f.mp3"
+"audio/ghizlane-132fa8933e.mp3"
 ],
 "m": [
-"audio/george-c99849f27f.mp3"
+"audio/hamid-132fa8933e.mp3",
+"audio/jawad-132fa8933e.mp3"
 ]
 },
-"خال": {
+"بلغة": {
 "f": [
-"audio/sarah-d186bd9833.mp3",
-"audio/laura-d186bd9833.mp3"
+"audio/ghizlane-3b38b07916.mp3"
 ],
 "m": [
-"audio/george-d186bd9833.mp3"
+"audio/hamid-3b38b07916.mp3",
+"audio/jawad-3b38b07916.mp3"
 ]
 },
-"حيط": {
+"القياس": {
 "f": [
-"audio/sarah-93f6962933.mp3",
-"audio/laura-93f6962933.mp3"
+"audio/ghizlane-201ee0e542.mp3"
 ],
 "m": [
-"audio/george-93f6962933.mp3"
+"audio/hamid-201ee0e542.mp3",
+"audio/jawad-201ee0e542.mp3"
 ]
 },
-"خيط": {
+"شنو القياس ديالك": {
 "f": [
-"audio/sarah-1ee0564708.mp3",
-"audio/laura-1ee0564708.mp3"
+"audio/ghizlane-07ee30dc0e.mp3"
 ],
 "m": [
-"audio/george-1ee0564708.mp3"
+"audio/hamid-07ee30dc0e.mp3",
+"audio/jawad-07ee30dc0e.mp3"
 ]
 },
-"خل": {
+"نقدر نقيسها": {
 "f": [
-"audio/sarah-7132b02cc8.mp3",
-"audio/laura-7132b02cc8.mp3"
+"audio/ghizlane-c3d4297b99.mp3"
 ],
 "m": [
-"audio/george-7132b02cc8.mp3"
+"audio/hamid-c3d4297b99.mp3",
+"audio/jawad-c3d4297b99.mp3"
 ]
 },
-"قلب": {
+"واسع": {
 "f": [
-"audio/sarah-82f1b4b7d9.mp3",
-"audio/laura-82f1b4b7d9.mp3"
+"audio/ghizlane-9d8955d842.mp3"
 ],
 "m": [
-"audio/george-82f1b4b7d9.mp3"
+"audio/hamid-9d8955d842.mp3",
+"audio/jawad-9d8955d842.mp3"
 ]
 },
-"كلب": {
+"مزير": {
 "f": [
-"audio/sarah-ec0c56b3b9.mp3",
-"audio/laura-ec0c56b3b9.mp3"
+"audio/ghizlane-b514eafb2a.mp3"
 ],
 "m": [
-"audio/george-ec0c56b3b9.mp3"
+"audio/hamid-b514eafb2a.mp3",
+"audio/jawad-b514eafb2a.mp3"
+]
+},
+"طويل": {
+"f": [
+"audio/ghizlane-ecbbe8f9a9.mp3"
+],
+"m": [
+"audio/hamid-ecbbe8f9a9.mp3",
+"audio/jawad-ecbbe8f9a9.mp3"
+]
+},
+"قصير": {
+"f": [
+"audio/ghizlane-6d7896feca.mp3"
+],
+"m": [
+"audio/hamid-6d7896feca.mp3",
+"audio/jawad-6d7896feca.mp3"
+]
+},
+"جديد": {
+"f": [
+"audio/ghizlane-89465c43e4.mp3"
+],
+"m": [
+"audio/hamid-89465c43e4.mp3",
+"audio/jawad-89465c43e4.mp3"
+]
+},
+"قديم": {
+"f": [
+"audio/ghizlane-d9738f68a6.mp3"
+],
+"m": [
+"audio/hamid-d9738f68a6.mp3",
+"audio/jawad-d9738f68a6.mp3"
+]
+},
+"كنلبس": {
+"f": [
+"audio/ghizlane-02e79897c3.mp3"
+],
+"m": [
+"audio/hamid-02e79897c3.mp3",
+"audio/jawad-02e79897c3.mp3"
+]
+},
+"اللون": {
+"f": [
+"audio/ghizlane-bd59217a38.mp3"
+],
+"m": [
+"audio/hamid-bd59217a38.mp3",
+"audio/jawad-bd59217a38.mp3"
+]
+},
+"كاين شي لون آخر": {
+"f": [
+"audio/ghizlane-4a881eda74.mp3"
+],
+"m": [
+"audio/hamid-4a881eda74.mp3",
+"audio/jawad-4a881eda74.mp3"
+]
+},
+"شعر": {
+"f": [
+"audio/ghizlane-28e3a74a2b.mp3"
+],
+"m": [
+"audio/hamid-28e3a74a2b.mp3",
+"audio/jawad-28e3a74a2b.mp3"
+]
+},
+"عينين": {
+"f": [
+"audio/ghizlane-cc9ea0a027.mp3"
+],
+"m": [
+"audio/hamid-cc9ea0a027.mp3",
+"audio/jawad-cc9ea0a027.mp3"
+]
+},
+"الوجه": {
+"f": [
+"audio/ghizlane-0518c05520.mp3"
+],
+"m": [
+"audio/hamid-0518c05520.mp3",
+"audio/jawad-0518c05520.mp3"
+]
+},
+"يدي": {
+"f": [
+"audio/ghizlane-aaa1234397.mp3"
+],
+"m": [
+"audio/hamid-aaa1234397.mp3",
+"audio/jawad-aaa1234397.mp3"
+]
+},
+"رجلي": {
+"f": [
+"audio/ghizlane-79d6137ee5.mp3"
+],
+"m": [
+"audio/hamid-79d6137ee5.mp3",
+"audio/jawad-79d6137ee5.mp3"
+]
+},
+"نقي": {
+"f": [
+"audio/ghizlane-19c7f2492f.mp3"
+],
+"m": [
+"audio/hamid-19c7f2492f.mp3",
+"audio/jawad-19c7f2492f.mp3"
+]
+},
+"موسخ": {
+"f": [
+"audio/ghizlane-9019c74fcf.mp3"
+],
+"m": [
+"audio/hamid-9019c74fcf.mp3",
+"audio/jawad-9019c74fcf.mp3"
+]
+},
+"خويا طول مني": {
+"f": [
+"audio/ghizlane-15aff40d85.mp3"
+],
+"m": [
+"audio/hamid-15aff40d85.mp3"
+]
+},
+"هادا رخص من هاداك": {
+"f": [
+"audio/ghizlane-a68e46ba8d.mp3"
+],
+"m": [
+"audio/hamid-a68e46ba8d.mp3"
+]
+},
+"واش كاين شي واحد رخص": {
+"f": [
+"audio/ghizlane-41bde67613.mp3"
+],
+"m": [
+"audio/hamid-41bde67613.mp3"
+]
+},
+"بغيت شي واحد كبر": {
+"f": [
+"audio/ghizlane-6ee76b5c6e.mp3"
+],
+"m": [
+"audio/hamid-6ee76b5c6e.mp3"
+]
+},
+"ختي صغر مني": {
+"f": [
+"audio/ghizlane-78eb95fc54.mp3"
+],
+"m": [
+"audio/hamid-78eb95fc54.mp3"
+]
+},
+"هادا حسن": {
+"f": [
+"audio/ghizlane-0c0cbfb8bf.mp3"
+],
+"m": [
+"audio/hamid-0c0cbfb8bf.mp3"
+]
+},
+"سلام بغيت شي جلابة زرقا": {
+"f": [
+"audio/ghizlane-3f507d53d0.mp3"
+]
+},
+"مرحبا شنو القياس ديالك": {
+"m": [
+"audio/hamid-1e3a274251.mp3"
+]
+},
+"ما عرفتش نقدر نقيسها": {
+"f": [
+"audio/ghizlane-15f7ffd00d.mp3"
+]
+},
+"إيه تفضل كي جاتك": {
+"m": [
+"audio/hamid-f8fe18f9b5.mp3"
+]
+},
+"طويلة شوية واش عندك شي وحدة قصر": {
+"f": [
+"audio/ghizlane-72c0fce216.mp3"
+]
+},
+"ها هادي جاتك زوينة بزاف": {
+"m": [
+"audio/hamid-dd8a5ef7f2.mp3"
+]
+},
+"عجباتني شحال": {
+"f": [
+"audio/ghizlane-32b1898403.mp3"
+]
+},
+"تلت ميات درهم و بالصحة": {
+"m": [
+"audio/hamid-0de9b8c6a2.mp3"
+]
+},
+"البيت": {
+"f": [
+"audio/ghizlane-00ca75370f.mp3"
+],
+"m": [
+"audio/hamid-00ca75370f.mp3",
+"audio/jawad-00ca75370f.mp3"
+]
+},
+"بيت النعاس": {
+"f": [
+"audio/ghizlane-4a66a6e156.mp3"
+],
+"m": [
+"audio/hamid-4a66a6e156.mp3",
+"audio/jawad-4a66a6e156.mp3"
+]
+},
+"الكوزينة": {
+"f": [
+"audio/ghizlane-d0a9ec048e.mp3"
+],
+"m": [
+"audio/hamid-d0a9ec048e.mp3",
+"audio/jawad-d0a9ec048e.mp3"
+]
+},
+"الحمّام": {
+"f": [
+"audio/ghizlane-b4bef8f5de.mp3"
+],
+"m": [
+"audio/hamid-b4bef8f5de.mp3",
+"audio/jawad-b4bef8f5de.mp3"
+]
+},
+"الصالة": {
+"f": [
+"audio/ghizlane-203a6b0497.mp3"
+],
+"m": [
+"audio/hamid-203a6b0497.mp3",
+"audio/jawad-203a6b0497.mp3"
+]
+},
+"الباب": {
+"f": [
+"audio/ghizlane-c5a70e6594.mp3"
+],
+"m": [
+"audio/hamid-c5a70e6594.mp3",
+"audio/jawad-c5a70e6594.mp3"
+]
+},
+"الشرجم": {
+"f": [
+"audio/ghizlane-875731702f.mp3"
+],
+"m": [
+"audio/hamid-875731702f.mp3",
+"audio/jawad-875731702f.mp3"
+]
+},
+"الطبلة": {
+"f": [
+"audio/ghizlane-c18b39444c.mp3"
+],
+"m": [
+"audio/hamid-c18b39444c.mp3",
+"audio/jawad-c18b39444c.mp3"
+]
+},
+"الكرسي": {
+"f": [
+"audio/ghizlane-95df02b237.mp3"
+],
+"m": [
+"audio/hamid-95df02b237.mp3",
+"audio/jawad-95df02b237.mp3"
+]
+},
+"الناموسية": {
+"f": [
+"audio/ghizlane-93719e6e12.mp3"
+],
+"m": [
+"audio/hamid-93719e6e12.mp3",
+"audio/jawad-93719e6e12.mp3"
+]
+},
+"التلاجة": {
+"f": [
+"audio/ghizlane-ed6f12e8db.mp3"
+],
+"m": [
+"audio/hamid-ed6f12e8db.mp3",
+"audio/jawad-ed6f12e8db.mp3"
+]
+},
+"الضو": {
+"f": [
+"audio/ghizlane-4dd24061cb.mp3"
+],
+"m": [
+"audio/hamid-4dd24061cb.mp3",
+"audio/jawad-4dd24061cb.mp3"
+]
+},
+"شعل الضو": {
+"f": [
+"audio/ghizlane-7f340d2fe5.mp3"
+],
+"m": [
+"audio/hamid-7f340d2fe5.mp3",
+"audio/jawad-7f340d2fe5.mp3"
+]
+},
+"طفي الضو": {
+"f": [
+"audio/ghizlane-47320683f9.mp3"
+],
+"m": [
+"audio/hamid-47320683f9.mp3",
+"audio/jawad-47320683f9.mp3"
+]
+},
+"كاس": {
+"f": [
+"audio/ghizlane-f3679beb24.mp3"
+],
+"m": [
+"audio/hamid-f3679beb24.mp3",
+"audio/jawad-f3679beb24.mp3"
+]
+},
+"طبسيل": {
+"f": [
+"audio/ghizlane-2fc0e8128c.mp3"
+],
+"m": [
+"audio/hamid-2fc0e8128c.mp3",
+"audio/jawad-2fc0e8128c.mp3"
+]
+},
+"معلقة": {
+"f": [
+"audio/ghizlane-5a187bc9da.mp3"
+],
+"m": [
+"audio/hamid-5a187bc9da.mp3",
+"audio/jawad-5a187bc9da.mp3"
+]
+},
+"موس": {
+"f": [
+"audio/ghizlane-1d52d0c028.mp3"
+],
+"m": [
+"audio/hamid-1d52d0c028.mp3",
+"audio/jawad-1d52d0c028.mp3"
+]
+},
+"كنطيب": {
+"f": [
+"audio/ghizlane-42263a4f1f.mp3"
+],
+"m": [
+"audio/hamid-42263a4f1f.mp3",
+"audio/jawad-42263a4f1f.mp3"
+]
+},
+"كنغسل": {
+"f": [
+"audio/ghizlane-1b9049125b.mp3"
+],
+"m": [
+"audio/hamid-1b9049125b.mp3",
+"audio/jawad-1b9049125b.mp3"
+]
+},
+"كنجمع": {
+"f": [
+"audio/ghizlane-6290e5e8c7.mp3"
+],
+"m": [
+"audio/hamid-6290e5e8c7.mp3",
+"audio/jawad-6290e5e8c7.mp3"
+]
+},
+"فوق": {
+"f": [
+"audio/ghizlane-c5a2b45b5c.mp3"
+],
+"m": [
+"audio/hamid-c5a2b45b5c.mp3",
+"audio/jawad-c5a2b45b5c.mp3"
+]
+},
+"تحت": {
+"f": [
+"audio/ghizlane-0e3f64b485.mp3"
+],
+"m": [
+"audio/hamid-0e3f64b485.mp3",
+"audio/jawad-0e3f64b485.mp3"
+]
+},
+"وسط": {
+"f": [
+"audio/ghizlane-7435c4cdc6.mp3"
+],
+"m": [
+"audio/hamid-7435c4cdc6.mp3",
+"audio/jawad-7435c4cdc6.mp3"
+]
+},
+"الكرا": {
+"f": [
+"audio/ghizlane-735288c4db.mp3"
+],
+"m": [
+"audio/hamid-735288c4db.mp3",
+"audio/jawad-735288c4db.mp3"
+]
+},
+"الجيران": {
+"f": [
+"audio/ghizlane-389883f9f9.mp3"
+],
+"m": [
+"audio/hamid-389883f9f9.mp3",
+"audio/jawad-389883f9f9.mp3"
+]
+},
+"هاد البيت صغير": {
+"f": [
+"audio/ghizlane-56d244321f.mp3"
+],
+"m": [
+"audio/hamid-56d244321f.mp3"
+]
+},
+"ديك الدار غالية": {
+"f": [
+"audio/ghizlane-549147525d.mp3"
+],
+"m": [
+"audio/hamid-549147525d.mp3"
+]
+},
+"شكون دوك الناس": {
+"f": [
+"audio/ghizlane-a8f9933a15.mp3"
+],
+"m": [
+"audio/hamid-a8f9933a15.mp3"
+]
+},
+"عطيني داك الكاس": {
+"f": [
+"audio/ghizlane-bc23152471.mp3"
+],
+"m": [
+"audio/hamid-bc23152471.mp3"
+]
+},
+"هاد الكوزينة نقية": {
+"f": [
+"audio/ghizlane-e822e6d716.mp3"
+],
+"m": [
+"audio/hamid-e822e6d716.mp3"
+]
+},
+"التيليفون فوق الطبلة": {
+"f": [
+"audio/ghizlane-ba8039ad16.mp3"
+],
+"m": [
+"audio/hamid-ba8039ad16.mp3"
+]
+},
+"تفضل هادي الصالة و هنا الكوزينة": {
+"m": [
+"audio/hamid-52eef45ed9.mp3"
+]
+},
+"زوينة شحال من بيت كاين": {
+"f": [
+"audio/ghizlane-77c5dca9f8.mp3"
+]
+},
+"جوج د البيوت و الحمّام جديد": {
+"m": [
+"audio/hamid-9358cc2def.mp3"
+]
+},
+"و الجيران لاباس": {
+"f": [
+"audio/ghizlane-51287f7456.mp3"
+]
+},
+"ناس مزيانين ما كاين صداع": {
+"m": [
+"audio/hamid-a31baf867d.mp3"
+]
+},
+"شحال الكرا فالشهر": {
+"f": [
+"audio/ghizlane-9756fa624b.mp3"
+]
+},
+"تلتالاف درهم بالما و الضو": {
+"m": [
+"audio/hamid-7b7c4ee4bb.mp3"
+]
+},
+"واخا غادي نفكر و نعيط ليك": {
+"f": [
+"audio/ghizlane-492c6e8657.mp3"
+]
+},
+"الجو": {
+"f": [
+"audio/ghizlane-37926b2746.mp3"
+],
+"m": [
+"audio/hamid-37926b2746.mp3",
+"audio/jawad-37926b2746.mp3"
+]
+},
+"الشمس": {
+"f": [
+"audio/ghizlane-63902b83b5.mp3"
+],
+"m": [
+"audio/hamid-63902b83b5.mp3",
+"audio/jawad-63902b83b5.mp3"
+]
+},
+"الشتا": {
+"f": [
+"audio/ghizlane-e5e713b42f.mp3"
+],
+"m": [
+"audio/hamid-e5e713b42f.mp3",
+"audio/jawad-e5e713b42f.mp3"
+]
+},
+"كتطيح الشتا": {
+"f": [
+"audio/ghizlane-bea1d561aa.mp3"
+],
+"m": [
+"audio/hamid-bea1d561aa.mp3",
+"audio/jawad-bea1d561aa.mp3"
+]
+},
+"الريح": {
+"f": [
+"audio/ghizlane-80a3c03835.mp3"
+],
+"m": [
+"audio/hamid-80a3c03835.mp3",
+"audio/jawad-80a3c03835.mp3"
+]
+},
+"التلج": {
+"f": [
+"audio/ghizlane-78225769d1.mp3"
+],
+"m": [
+"audio/hamid-78225769d1.mp3",
+"audio/jawad-78225769d1.mp3"
+]
+},
+"الصهد": {
+"f": [
+"audio/ghizlane-cea0dda7d2.mp3"
+],
+"m": [
+"audio/hamid-cea0dda7d2.mp3",
+"audio/jawad-cea0dda7d2.mp3"
+]
+},
+"الحال سخون اليوم": {
+"f": [
+"audio/ghizlane-0c0acd99f8.mp3"
+],
+"m": [
+"audio/hamid-0c0acd99f8.mp3",
+"audio/jawad-0c0acd99f8.mp3"
+]
+},
+"الصيف": {
+"f": [
+"audio/ghizlane-274366dc84.mp3"
+],
+"m": [
+"audio/hamid-274366dc84.mp3",
+"audio/jawad-274366dc84.mp3"
+]
+},
+"الربيع": {
+"f": [
+"audio/ghizlane-24d624088a.mp3"
+],
+"m": [
+"audio/hamid-24d624088a.mp3",
+"audio/jawad-24d624088a.mp3"
+]
+},
+"الخريف": {
+"f": [
+"audio/ghizlane-e35bc37039.mp3"
+],
+"m": [
+"audio/hamid-e35bc37039.mp3",
+"audio/jawad-e35bc37039.mp3"
+]
+},
+"الدقيقة": {
+"f": [
+"audio/ghizlane-5ccde1ca4d.mp3"
+],
+"m": [
+"audio/hamid-5ccde1ca4d.mp3",
+"audio/jawad-5ccde1ca4d.mp3"
+]
+},
+"الساعة": {
+"f": [
+"audio/ghizlane-988a5dc961.mp3"
+],
+"m": [
+"audio/hamid-988a5dc961.mp3",
+"audio/jawad-988a5dc961.mp3"
+]
+},
+"النهار": {
+"f": [
+"audio/ghizlane-cdb40bbe6a.mp3"
+],
+"m": [
+"audio/hamid-cdb40bbe6a.mp3",
+"audio/jawad-cdb40bbe6a.mp3"
+]
+},
+"الليلة": {
+"f": [
+"audio/ghizlane-7689fb9c8b.mp3"
+],
+"m": [
+"audio/hamid-7689fb9c8b.mp3",
+"audio/jawad-7689fb9c8b.mp3"
+]
+},
+"الشهر": {
+"f": [
+"audio/ghizlane-b1472f66e2.mp3"
+],
+"m": [
+"audio/hamid-b1472f66e2.mp3",
+"audio/jawad-b1472f66e2.mp3"
+]
+},
+"العام": {
+"f": [
+"audio/ghizlane-710f549737.mp3"
+],
+"m": [
+"audio/hamid-710f549737.mp3",
+"audio/jawad-710f549737.mp3"
+]
+},
+"العام اللي فات": {
+"f": [
+"audio/ghizlane-822c6dbff0.mp3"
+],
+"m": [
+"audio/hamid-822c6dbff0.mp3",
+"audio/jawad-822c6dbff0.mp3"
+]
+},
+"هادي شهر": {
+"f": [
+"audio/ghizlane-4dc804b7f5.mp3"
+],
+"m": [
+"audio/hamid-4dc804b7f5.mp3",
+"audio/jawad-4dc804b7f5.mp3"
+]
+},
+"الوقت": {
+"f": [
+"audio/ghizlane-ba6b401d8f.mp3"
+],
+"m": [
+"audio/hamid-ba6b401d8f.mp3",
+"audio/jawad-ba6b401d8f.mp3"
+]
+},
+"ما عنديش الوقت": {
+"f": [
+"audio/ghizlane-8d551d705f.mp3"
+],
+"m": [
+"audio/hamid-8d551d705f.mp3",
+"audio/jawad-8d551d705f.mp3"
+]
+},
+"مازال": {
+"f": [
+"audio/ghizlane-16657935b3.mp3"
+],
+"m": [
+"audio/hamid-16657935b3.mp3",
+"audio/jawad-16657935b3.mp3"
+]
+},
+"عاد": {
+"f": [
+"audio/ghizlane-7429bbd1f7.mp3"
+],
+"m": [
+"audio/hamid-7429bbd1f7.mp3",
+"audio/jawad-7429bbd1f7.mp3"
+]
+},
+"دابا شوية": {
+"f": [
+"audio/ghizlane-13ab2a3b81.mp3"
+],
+"m": [
+"audio/hamid-13ab2a3b81.mp3",
+"audio/jawad-13ab2a3b81.mp3"
+]
+},
+"معطل": {
+"f": [
+"audio/ghizlane-01813f1fbf.mp3"
+],
+"m": [
+"audio/hamid-01813f1fbf.mp3",
+"audio/jawad-01813f1fbf.mp3"
+]
+},
+"من الصباح لليل": {
+"f": [
+"audio/ghizlane-ea5b171479.mp3"
+],
+"m": [
+"audio/hamid-ea5b171479.mp3",
+"audio/jawad-ea5b171479.mp3"
+]
+},
+"مازال كتطيح الشتا": {
+"f": [
+"audio/ghizlane-18a962118c.mp3"
+],
+"m": [
+"audio/hamid-18a962118c.mp3"
+]
+},
+"مازال ما كليت": {
+"f": [
+"audio/ghizlane-6ea9330a84.mp3"
+],
+"m": [
+"audio/hamid-6ea9330a84.mp3"
+]
+},
+"مازال ما جا": {
+"f": [
+"audio/ghizlane-4574420b55.mp3"
+],
+"m": [
+"audio/hamid-4574420b55.mp3"
+]
+},
+"عاد فقت": {
+"f": [
+"audio/ghizlane-387f136fd3.mp3"
+],
+"m": [
+"audio/hamid-387f136fd3.mp3"
+]
+},
+"عاد وصلنا": {
+"f": [
+"audio/ghizlane-deb358b759.mp3"
+],
+"m": [
+"audio/hamid-deb358b759.mp3"
+]
+},
+"واش مازال تما": {
+"f": [
+"audio/ghizlane-b75457494f.mp3"
+],
+"m": [
+"audio/hamid-b75457494f.mp3"
+]
+},
+"البرد بزاف اليوم": {
+"m": [
+"audio/hamid-633741ab47.mp3"
+]
+},
+"بصح واقيلا غادي تطيح الشتا": {
+"f": [
+"audio/ghizlane-4d00fd1803.mp3"
+]
+},
+"واش الكار مازال ما جا": {
+"m": [
+"audio/hamid-1e7eba9fbc.mp3"
+]
+},
+"مازال أنا هنا هادي نص ساعة": {
+"f": [
+"audio/ghizlane-8691f4a188.mp3"
+]
+},
+"ديما معطل من إينا بلاد نتا": {
+"m": [
+"audio/hamid-374ed04745.mp3"
+]
+},
+"من البرتغال تما الصيف سخون بحال هنا": {
+"f": [
+"audio/ghizlane-92b153acce.mp3"
+]
+},
+"ها الكار جا يالاه": {
+"m": [
+"audio/hamid-89e4083a9a.mp3"
+]
+},
+"البيرو": {
+"f": [
+"audio/ghizlane-e6767ba840.mp3"
+],
+"m": [
+"audio/hamid-e6767ba840.mp3",
+"audio/jawad-e6767ba840.mp3"
+]
+},
+"الاجتماع": {
+"f": [
+"audio/ghizlane-d8a15c31c1.mp3"
+],
+"m": [
+"audio/hamid-d8a15c31c1.mp3",
+"audio/jawad-d8a15c31c1.mp3"
+]
+},
+"المدير": {
+"f": [
+"audio/ghizlane-ec918b2497.mp3"
+],
+"m": [
+"audio/hamid-ec918b2497.mp3",
+"audio/jawad-ec918b2497.mp3"
+]
+},
+"المدرسة": {
+"f": [
+"audio/ghizlane-b95fd10982.mp3"
+],
+"m": [
+"audio/hamid-b95fd10982.mp3",
+"audio/jawad-b95fd10982.mp3"
+]
+},
+"الجامعة": {
+"f": [
+"audio/ghizlane-959647a589.mp3"
+],
+"m": [
+"audio/hamid-959647a589.mp3",
+"audio/jawad-959647a589.mp3"
+]
+},
+"الأستاد": {
+"f": [
+"audio/ghizlane-5a1cf87c80.mp3"
+],
+"m": [
+"audio/hamid-5a1cf87c80.mp3",
+"audio/jawad-5a1cf87c80.mp3"
+]
+},
+"طالب": {
+"f": [
+"audio/ghizlane-9ac0bbb8ad.mp3"
+],
+"m": [
+"audio/hamid-9ac0bbb8ad.mp3",
+"audio/jawad-9ac0bbb8ad.mp3"
+]
+},
+"الامتحان": {
+"f": [
+"audio/ghizlane-beecd26d1d.mp3"
+],
+"m": [
+"audio/hamid-beecd26d1d.mp3",
+"audio/jawad-beecd26d1d.mp3"
+]
+},
+"الدرس": {
+"f": [
+"audio/ghizlane-f3647760ea.mp3"
+],
+"m": [
+"audio/hamid-f3647760ea.mp3",
+"audio/jawad-f3647760ea.mp3"
+]
+},
+"كتاب": {
+"f": [
+"audio/ghizlane-0d27d5eb3a.mp3"
+],
+"m": [
+"audio/hamid-0d27d5eb3a.mp3",
+"audio/jawad-0d27d5eb3a.mp3"
+]
+},
+"ستيلو": {
+"m": [
+"audio/hamid-fc96a38350.mp3",
+"audio/jawad-fc96a38350.mp3"
+]
+},
+"البيسي": {
+"m": [
+"audio/hamid-46a376dd72.mp3",
+"audio/jawad-46a376dd72.mp3"
+]
+},
+"الانترنيت": {
+"f": [
+"audio/ghizlane-c7f3a3f3aa.mp3"
+],
+"m": [
+"audio/hamid-c7f3a3f3aa.mp3",
+"audio/jawad-c7f3a3f3aa.mp3"
+]
+},
+"كنعيط": {
+"f": [
+"audio/ghizlane-373e9c6586.mp3"
+],
+"m": [
+"audio/hamid-373e9c6586.mp3",
+"audio/jawad-373e9c6586.mp3"
+]
+},
+"كنصيفط": {
+"f": [
+"audio/ghizlane-aa28805d49.mp3"
+],
+"m": [
+"audio/hamid-aa28805d49.mp3",
+"audio/jawad-aa28805d49.mp3"
+]
+},
+"كنجاوب": {
+"f": [
+"audio/ghizlane-f8e4c9aadd.mp3"
+],
+"m": [
+"audio/hamid-f8e4c9aadd.mp3",
+"audio/jawad-f8e4c9aadd.mp3"
+]
+},
+"كنسوّل": {
+"f": [
+"audio/ghizlane-9cd3d922a7.mp3"
+],
+"m": [
+"audio/hamid-9cd3d922a7.mp3",
+"audio/jawad-9cd3d922a7.mp3"
+]
+},
+"كنفكر": {
+"f": [
+"audio/ghizlane-ddb2d50636.mp3"
+],
+"m": [
+"audio/hamid-ddb2d50636.mp3",
+"audio/jawad-ddb2d50636.mp3"
+]
+},
+"كنعلم": {
+"f": [
+"audio/ghizlane-4bbd4b0a1f.mp3"
+],
+"m": [
+"audio/hamid-4bbd4b0a1f.mp3",
+"audio/jawad-4bbd4b0a1f.mp3"
+]
+},
+"بديت": {
+"f": [
+"audio/ghizlane-fbacbd264f.mp3"
+],
+"m": [
+"audio/hamid-fbacbd264f.mp3",
+"audio/jawad-fbacbd264f.mp3"
+]
+},
+"ساليت": {
+"f": [
+"audio/ghizlane-a01dea96a1.mp3"
+],
+"m": [
+"audio/hamid-a01dea96a1.mp3",
+"audio/jawad-a01dea96a1.mp3"
+]
+},
+"صعيب": {
+"f": [
+"audio/ghizlane-60e30e073e.mp3"
+],
+"m": [
+"audio/hamid-60e30e073e.mp3",
+"audio/jawad-60e30e073e.mp3"
+]
+},
+"ساهل": {
+"f": [
+"audio/ghizlane-7515abec9c.mp3"
+],
+"m": [
+"audio/hamid-7515abec9c.mp3",
+"audio/jawad-7515abec9c.mp3"
+]
+},
+"مهم": {
+"f": [
+"audio/ghizlane-3a004200d9.mp3"
+],
+"m": [
+"audio/hamid-3a004200d9.mp3",
+"audio/jawad-3a004200d9.mp3"
+]
+},
+"العطلة": {
+"f": [
+"audio/ghizlane-9e50be5159.mp3"
+],
+"m": [
+"audio/hamid-9e50be5159.mp3",
+"audio/jawad-9e50be5159.mp3"
+]
+},
+"الخلاص": {
+"f": [
+"audio/ghizlane-8e379c8eb2.mp3"
+],
+"m": [
+"audio/hamid-8e379c8eb2.mp3",
+"audio/jawad-8e379c8eb2.mp3"
+]
+},
+"گال ليا": {
+"f": [
+"audio/ghizlane-c66b4e75c5.mp3"
+],
+"m": [
+"audio/hamid-c66b4e75c5.mp3"
+]
+},
+"غادي نگول ليك غدا": {
+"f": [
+"audio/ghizlane-1223a89126.mp3"
+],
+"m": [
+"audio/hamid-1223a89126.mp3"
+]
+},
+"عيطت ليه البارح": {
+"f": [
+"audio/ghizlane-5d3d968ef3.mp3"
+],
+"m": [
+"audio/hamid-5d3d968ef3.mp3"
+]
+},
+"غادي نصيفط ليها ميساج": {
+"f": [
+"audio/ghizlane-3d56099332.mp3"
+],
+"m": [
+"audio/hamid-3d56099332.mp3"
+]
+},
+"شنو گالو ليك": {
+"f": [
+"audio/ghizlane-9cf0911fd1.mp3"
+],
+"m": [
+"audio/hamid-9cf0911fd1.mp3"
+]
+},
+"عيط لينا من بعد": {
+"f": [
+"audio/ghizlane-ba544139d6.mp3"
+],
+"m": [
+"audio/hamid-ba544139d6.mp3"
+]
+},
+"كيف داير مع القراية": {
+"m": [
+"audio/hamid-44e001804e.mp3"
+]
+},
+"شوية صعيبة عندي الامتحان نهار الخميس": {
+"f": [
+"audio/ghizlane-b3d896948a.mp3"
+]
+},
+"واش راجعتي كلشي": {
+"m": [
+"audio/hamid-56f186fad4.mp3"
+]
+},
+"مازال بديت عاد البارح": {
+"f": [
+"audio/ghizlane-430a013a8f.mp3"
+]
+},
+"يالاه نقراو بجوج غدا فالبيبليوتيك": {
+"m": [
+"audio/hamid-732030dd86.mp3"
+]
+},
+"فكرة مزيانة صيفط ليا الوقت فميساج": {
+"f": [
+"audio/ghizlane-f36efd254a.mp3"
+]
+},
+"واخا و من بعد الامتحان العطلة": {
+"m": [
+"audio/hamid-84ac7e9f99.mp3"
+]
+},
+"الحمد لله": {
+"f": [
+"audio/ghizlane-c6e09f392c.mp3"
+]
+},
+"كنعطي": {
+"f": [
+"audio/ghizlane-2e18d0098a.mp3"
+],
+"m": [
+"audio/hamid-2e18d0098a.mp3",
+"audio/jawad-2e18d0098a.mp3"
+]
+},
+"كناخد": {
+"f": [
+"audio/ghizlane-0161013b1f.mp3"
+],
+"m": [
+"audio/hamid-0161013b1f.mp3",
+"audio/jawad-0161013b1f.mp3"
+]
+},
+"كنجيب": {
+"f": [
+"audio/ghizlane-de762b7927.mp3"
+],
+"m": [
+"audio/hamid-de762b7927.mp3",
+"audio/jawad-de762b7927.mp3"
+]
+},
+"كنحط": {
+"f": [
+"audio/ghizlane-81f2adf731.mp3"
+],
+"m": [
+"audio/hamid-81f2adf731.mp3",
+"audio/jawad-81f2adf731.mp3"
+]
+},
+"كنلقى": {
+"f": [
+"audio/ghizlane-ff1ad450c5.mp3"
+],
+"m": [
+"audio/hamid-ff1ad450c5.mp3",
+"audio/jawad-ff1ad450c5.mp3"
+]
+},
+"كنشري": {
+"f": [
+"audio/ghizlane-b4779356de.mp3"
+],
+"m": [
+"audio/hamid-b4779356de.mp3",
+"audio/jawad-b4779356de.mp3"
+]
+},
+"كنبيع": {
+"f": [
+"audio/ghizlane-83f20ff119.mp3"
+],
+"m": [
+"audio/hamid-83f20ff119.mp3",
+"audio/jawad-83f20ff119.mp3"
+]
+},
+"كنخلص": {
+"f": [
+"audio/ghizlane-3a9d305cc3.mp3"
+],
+"m": [
+"audio/hamid-3a9d305cc3.mp3",
+"audio/jawad-3a9d305cc3.mp3"
+]
+},
+"كنحل": {
+"f": [
+"audio/ghizlane-d39ad46860.mp3"
+],
+"m": [
+"audio/hamid-d39ad46860.mp3",
+"audio/jawad-d39ad46860.mp3"
+]
+},
+"كنسد": {
+"f": [
+"audio/ghizlane-8449f5ab7e.mp3"
+],
+"m": [
+"audio/hamid-8449f5ab7e.mp3",
+"audio/jawad-8449f5ab7e.mp3"
+]
+},
+"كندخل": {
+"f": [
+"audio/ghizlane-5c81508865.mp3"
+],
+"m": [
+"audio/hamid-5c81508865.mp3",
+"audio/jawad-5c81508865.mp3"
+]
+},
+"كنخرج": {
+"f": [
+"audio/ghizlane-b25d4d8906.mp3"
+],
+"m": [
+"audio/hamid-b25d4d8906.mp3",
+"audio/jawad-b25d4d8906.mp3"
+]
+},
+"كنرجع": {
+"f": [
+"audio/ghizlane-88c673eb2c.mp3"
+],
+"m": [
+"audio/hamid-88c673eb2c.mp3",
+"audio/jawad-88c673eb2c.mp3"
+]
+},
+"كنبقى": {
+"f": [
+"audio/ghizlane-5115151deb.mp3"
+],
+"m": [
+"audio/hamid-5115151deb.mp3",
+"audio/jawad-5115151deb.mp3"
+]
+},
+"كنوقف": {
+"f": [
+"audio/ghizlane-c6ac1e5fbb.mp3"
+],
+"m": [
+"audio/hamid-c6ac1e5fbb.mp3",
+"audio/jawad-c6ac1e5fbb.mp3"
+]
+},
+"كنجرب": {
+"f": [
+"audio/ghizlane-29319e050c.mp3"
+],
+"m": [
+"audio/hamid-29319e050c.mp3",
+"audio/jawad-29319e050c.mp3"
+]
+},
+"كنعاون": {
+"f": [
+"audio/ghizlane-fed39a046d.mp3"
+],
+"m": [
+"audio/hamid-fed39a046d.mp3",
+"audio/jawad-fed39a046d.mp3"
+]
+},
+"كنحاول": {
+"f": [
+"audio/ghizlane-87ec4a5052.mp3"
+],
+"m": [
+"audio/hamid-87ec4a5052.mp3",
+"audio/jawad-87ec4a5052.mp3"
+]
+},
+"كنتعشى": {
+"f": [
+"audio/ghizlane-a1eae1524b.mp3"
+],
+"m": [
+"audio/hamid-a1eae1524b.mp3",
+"audio/jawad-a1eae1524b.mp3"
+]
+},
+"كنتلاقا معاه": {
+"f": [
+"audio/ghizlane-b792f902ba.mp3"
+],
+"m": [
+"audio/hamid-b792f902ba.mp3",
+"audio/jawad-b792f902ba.mp3"
+]
+},
+"كنسكن ف": {
+"f": [
+"audio/ghizlane-592c6a447c.mp3"
+],
+"m": [
+"audio/hamid-592c6a447c.mp3",
+"audio/jawad-592c6a447c.mp3"
+]
+},
+"كنحمق على": {
+"f": [
+"audio/ghizlane-b3865ceab8.mp3"
+],
+"m": [
+"audio/hamid-b3865ceab8.mp3",
+"audio/jawad-b3865ceab8.mp3"
+]
+},
+"كنكره": {
+"f": [
+"audio/ghizlane-5959c50cd4.mp3"
+],
+"m": [
+"audio/hamid-5959c50cd4.mp3",
+"audio/jawad-5959c50cd4.mp3"
+]
+},
+"كنفضل": {
+"f": [
+"audio/ghizlane-e6b13314a9.mp3"
+],
+"m": [
+"audio/hamid-e6b13314a9.mp3",
+"audio/jawad-e6b13314a9.mp3"
+]
+},
+"كنتفكر": {
+"f": [
+"audio/ghizlane-c71b2c49eb.mp3"
+],
+"m": [
+"audio/hamid-c71b2c49eb.mp3",
+"audio/jawad-c71b2c49eb.mp3"
+]
+},
+"كنحلم": {
+"f": [
+"audio/ghizlane-2185f2c02b.mp3"
+],
+"m": [
+"audio/hamid-2185f2c02b.mp3",
+"audio/jawad-2185f2c02b.mp3"
+]
+},
+"كنت ساكن هنا": {
+"f": [
+"audio/ghizlane-641350c532.mp3"
+],
+"m": [
+"audio/hamid-641350c532.mp3"
+]
+},
+"كنت ناعس": {
+"f": [
+"audio/ghizlane-fbff917436.mp3"
+],
+"m": [
+"audio/hamid-fbff917436.mp3"
+]
+},
+"كان كيخدم معايا": {
+"f": [
+"audio/ghizlane-7aab8f211f.mp3"
+],
+"m": [
+"audio/hamid-7aab8f211f.mp3"
+]
+},
+"شنو كنتي كتدير": {
+"f": [
+"audio/ghizlane-cd8d8cdee1.mp3"
+],
+"m": [
+"audio/hamid-cd8d8cdee1.mp3"
+]
+},
+"كنا كنخرجو كل نهار": {
+"f": [
+"audio/ghizlane-09e3b0e406.mp3"
+],
+"m": [
+"audio/hamid-09e3b0e406.mp3"
+]
+},
+"كانت كتسناك": {
+"f": [
+"audio/ghizlane-6900f256fe.mp3"
+],
+"m": [
+"audio/hamid-6900f256fe.mp3"
+]
+},
+"كنقلب على الساروت ما لقيتوش": {
+"f": [
+"audio/ghizlane-6cc8c0231c.mp3"
+]
+},
+"فين حطيتيه آخر مرة": {
+"m": [
+"audio/hamid-101eb7a586.mp3"
+]
+},
+"كان فوق الطبلة فالقهوة": {
+"f": [
+"audio/ghizlane-ab3eb47d5f.mp3"
+]
+},
+"يالاه نرجعو واقيلا مازال تما": {
+"m": [
+"audio/hamid-732fe0278f.mp3"
+]
+},
+"تسنى ها هو كان فجيبي": {
+"f": [
+"audio/ghizlane-8519657bb5.mp3"
+]
+},
+"الحمد لله حل الباب فيا البرد": {
+"m": [
+"audio/hamid-1ba082a143.mp3"
+]
+},
+"البانكا": {
+"f": [
+"audio/ghizlane-f41bb03fd6.mp3"
+],
+"m": [
+"audio/hamid-f41bb03fd6.mp3",
+"audio/jawad-f41bb03fd6.mp3"
+]
+},
+"البوسطة": {
+"f": [
+"audio/ghizlane-4e1524ce68.mp3"
+],
+"m": [
+"audio/hamid-4e1524ce68.mp3",
+"audio/jawad-4e1524ce68.mp3"
+]
+},
+"الحلاق": {
+"f": [
+"audio/ghizlane-8c4608fcc2.mp3"
+],
+"m": [
+"audio/hamid-8c4608fcc2.mp3",
+"audio/jawad-8c4608fcc2.mp3"
+]
+},
+"حسن ليا شوية": {
+"f": [
+"audio/ghizlane-2200df0a47.mp3"
+],
+"m": [
+"audio/hamid-2200df0a47.mp3",
+"audio/jawad-2200df0a47.mp3"
+]
+},
+"الجامع": {
+"f": [
+"audio/ghizlane-edc5a9aa9c.mp3"
+],
+"m": [
+"audio/hamid-edc5a9aa9c.mp3",
+"audio/jawad-edc5a9aa9c.mp3"
+]
+},
+"الفرّان": {
+"f": [
+"audio/ghizlane-b7c0fa358a.mp3"
+],
+"m": [
+"audio/hamid-b7c0fa358a.mp3",
+"audio/jawad-b7c0fa358a.mp3"
+]
+},
+"السوق": {
+"f": [
+"audio/ghizlane-d8b2c7d370.mp3"
+],
+"m": [
+"audio/hamid-d8b2c7d370.mp3",
+"audio/jawad-d8b2c7d370.mp3"
+]
+},
+"المارشي": {
+"f": [
+"audio/ghizlane-f826725ffc.mp3"
+],
+"m": [
+"audio/hamid-f826725ffc.mp3",
+"audio/jawad-f826725ffc.mp3"
+]
+},
+"المطعم": {
+"f": [
+"audio/ghizlane-632dd4ead7.mp3"
+],
+"m": [
+"audio/hamid-632dd4ead7.mp3",
+"audio/jawad-632dd4ead7.mp3"
+]
+},
+"الحديقة": {
+"f": [
+"audio/ghizlane-f2acb6f896.mp3"
+],
+"m": [
+"audio/hamid-f2acb6f896.mp3",
+"audio/jawad-f2acb6f896.mp3"
+]
+},
+"الكورة": {
+"f": [
+"audio/ghizlane-3c248e872b.mp3"
+],
+"m": [
+"audio/hamid-3c248e872b.mp3",
+"audio/jawad-3c248e872b.mp3"
+]
+},
+"الماتش": {
+"f": [
+"audio/ghizlane-896c212b67.mp3"
+],
+"m": [
+"audio/hamid-896c212b67.mp3",
+"audio/jawad-896c212b67.mp3"
+]
+},
+"شكون ربح": {
+"f": [
+"audio/ghizlane-fd683bc001.mp3"
+],
+"m": [
+"audio/hamid-fd683bc001.mp3",
+"audio/jawad-fd683bc001.mp3"
+]
+},
+"الرياضة": {
+"f": [
+"audio/ghizlane-0132e61828.mp3"
+],
+"m": [
+"audio/hamid-0132e61828.mp3",
+"audio/jawad-0132e61828.mp3"
+]
+},
+"كنلعب الكورة": {
+"f": [
+"audio/ghizlane-24927f6b10.mp3"
+],
+"m": [
+"audio/hamid-24927f6b10.mp3",
+"audio/jawad-24927f6b10.mp3"
+]
+},
+"كنجري": {
+"f": [
+"audio/ghizlane-834e7cfba1.mp3"
+],
+"m": [
+"audio/hamid-834e7cfba1.mp3",
+"audio/jawad-834e7cfba1.mp3"
+]
+},
+"كنعوم": {
+"f": [
+"audio/ghizlane-e64febb168.mp3"
+],
+"m": [
+"audio/hamid-e64febb168.mp3",
+"audio/jawad-e64febb168.mp3"
+]
+},
+"الفيلم": {
+"f": [
+"audio/ghizlane-96945e0201.mp3"
+],
+"m": [
+"audio/hamid-96945e0201.mp3",
+"audio/jawad-96945e0201.mp3"
+]
+},
+"الموسيقى": {
+"f": [
+"audio/ghizlane-81fccec8ae.mp3"
+],
+"m": [
+"audio/hamid-81fccec8ae.mp3",
+"audio/jawad-81fccec8ae.mp3"
+]
+},
+"كنتفرج ف": {
+"f": [
+"audio/ghizlane-ab1ef81b4a.mp3"
+],
+"m": [
+"audio/hamid-ab1ef81b4a.mp3",
+"audio/jawad-ab1ef81b4a.mp3"
+]
+},
+"التصويرة": {
+"f": [
+"audio/ghizlane-ae6af2cc52.mp3"
+],
+"m": [
+"audio/hamid-ae6af2cc52.mp3",
+"audio/jawad-ae6af2cc52.mp3"
+]
+},
+"صوّرني عافاك": {
+"f": [
+"audio/ghizlane-004d52f2fe.mp3"
+],
+"m": [
+"audio/hamid-004d52f2fe.mp3",
+"audio/jawad-004d52f2fe.mp3"
+]
+},
+"محلول دابا": {
+"f": [
+"audio/ghizlane-f603d0ff47.mp3"
+],
+"m": [
+"audio/hamid-f603d0ff47.mp3",
+"audio/jawad-f603d0ff47.mp3"
+]
+},
+"الصف": {
+"f": [
+"audio/ghizlane-a2528a9e7f.mp3"
+],
+"m": [
+"audio/hamid-a2528a9e7f.mp3",
+"audio/jawad-a2528a9e7f.mp3"
+]
+},
+"نوبتي": {
+"f": [
+"audio/ghizlane-fbc2f48a2a.mp3"
+],
+"m": [
+"audio/hamid-fbc2f48a2a.mp3",
+"audio/jawad-fbc2f48a2a.mp3"
+]
+},
+"الراجل اللي جا البارح": {
+"f": [
+"audio/ghizlane-7f366a43d1.mp3"
+],
+"m": [
+"audio/hamid-7f366a43d1.mp3"
+]
+},
+"المطعم اللي كيعجبني": {
+"f": [
+"audio/ghizlane-a6da62206d.mp3"
+],
+"m": [
+"audio/hamid-a6da62206d.mp3"
+]
+},
+"اللي بغيتي": {
+"f": [
+"audio/ghizlane-0ebe9c9a49.mp3"
+],
+"m": [
+"audio/hamid-0ebe9c9a49.mp3"
+]
+},
+"شكون اللي ربح": {
+"f": [
+"audio/ghizlane-dbcf7b6b9a.mp3"
+],
+"m": [
+"audio/hamid-dbcf7b6b9a.mp3"
+]
+},
+"الناس اللي ساكنين هنا": {
+"f": [
+"audio/ghizlane-385f1edbb1.mp3"
+],
+"m": [
+"audio/hamid-385f1edbb1.mp3"
+]
+},
+"الفيلم اللي شفت كان مزيان": {
+"f": [
+"audio/ghizlane-f611cea557.mp3"
+],
+"m": [
+"audio/hamid-f611cea557.mp3"
+]
+},
+"مرحبا كيفاش بغيتي شعرك": {
+"m": [
+"audio/hamid-66eafb2c54.mp3"
+]
+},
+"قصر من هنا و خلي الفوق طويل شوية": {
+"f": [
+"audio/ghizlane-f739517247.mp3"
+]
+},
+"واخا كتفرج فالكورة": {
+"m": [
+"audio/hamid-9fa15dcddc.mp3"
+]
+},
+"إيه بزاف شكون ربح البارح": {
+"f": [
+"audio/ghizlane-b637556628.mp3"
+]
+},
+"المغرب جوج لواحد": {
+"m": [
+"audio/hamid-77f3a07358.mp3"
+]
+},
+"تبارك الله كان ماتش زوين": {
+"f": [
+"audio/ghizlane-644ee7a996.mp3"
+]
+},
+"واعر ها هو مريگل بالصحة": {
+"m": [
+"audio/hamid-1bf694dada.mp3"
+]
+},
+"الله يعطيك الصحة شحال": {
+"f": [
+"audio/ghizlane-a493e5a474.mp3"
+]
+},
+"مبروك": {
+"f": [
+"audio/ghizlane-1eaa0cee95.mp3"
+],
+"m": [
+"audio/hamid-1eaa0cee95.mp3",
+"audio/jawad-1eaa0cee95.mp3"
+]
+},
+"الله يبارك فيك": {
+"f": [
+"audio/ghizlane-d400e3bd2b.mp3"
+],
+"m": [
+"audio/hamid-d400e3bd2b.mp3",
+"audio/jawad-d400e3bd2b.mp3"
+]
+},
+"عيد مبارك": {
+"f": [
+"audio/ghizlane-744407c84b.mp3"
+],
+"m": [
+"audio/hamid-744407c84b.mp3",
+"audio/jawad-744407c84b.mp3"
+]
+},
+"مبروك العيد": {
+"f": [
+"audio/ghizlane-c13f7c1e66.mp3"
+],
+"m": [
+"audio/hamid-c13f7c1e66.mp3",
+"audio/jawad-c13f7c1e66.mp3"
+]
+},
+"رمضان": {
+"f": [
+"audio/ghizlane-8b6c945cd4.mp3"
+],
+"m": [
+"audio/hamid-8b6c945cd4.mp3",
+"audio/jawad-8b6c945cd4.mp3"
+]
+},
+"واش صايم": {
+"f": [
+"audio/ghizlane-b2bba3d069.mp3"
+],
+"m": [
+"audio/hamid-b2bba3d069.mp3",
+"audio/jawad-b2bba3d069.mp3"
+]
+},
+"العرس": {
+"f": [
+"audio/ghizlane-ed97a94b28.mp3"
+],
+"m": [
+"audio/hamid-ed97a94b28.mp3",
+"audio/jawad-ed97a94b28.mp3"
+]
+},
+"العروسة": {
+"f": [
+"audio/ghizlane-d6793af28c.mp3"
+],
+"m": [
+"audio/hamid-d6793af28c.mp3",
+"audio/jawad-d6793af28c.mp3"
+]
+},
+"عيد الميلاد": {
+"f": [
+"audio/ghizlane-df634f9247.mp3"
+],
+"m": [
+"audio/hamid-df634f9247.mp3",
+"audio/jawad-df634f9247.mp3"
+]
+},
+"كادو": {
+"f": [
+"audio/ghizlane-c3a5568473.mp3"
+],
+"m": [
+"audio/hamid-c3a5568473.mp3",
+"audio/jawad-c3a5568473.mp3"
+]
+},
+"العراضة": {
+"f": [
+"audio/ghizlane-56e8485723.mp3"
+],
+"m": [
+"audio/hamid-56e8485723.mp3",
+"audio/jawad-56e8485723.mp3"
+]
+},
+"أنا عارض عليك": {
+"f": [
+"audio/ghizlane-487f8238ce.mp3"
+],
+"m": [
+"audio/hamid-487f8238ce.mp3",
+"audio/jawad-487f8238ce.mp3"
+]
+},
+"الله يستر": {
+"f": [
+"audio/ghizlane-c37f2b1829.mp3"
+],
+"m": [
+"audio/hamid-c37f2b1829.mp3",
+"audio/jawad-c37f2b1829.mp3"
+]
+},
+"الله يرحمو": {
+"f": [
+"audio/ghizlane-b53fa3d736.mp3"
+],
+"m": [
+"audio/hamid-b53fa3d736.mp3",
+"audio/jawad-b53fa3d736.mp3"
+]
+},
+"البركة فراسك": {
+"f": [
+"audio/ghizlane-5eb4e85a8c.mp3"
+],
+"m": [
+"audio/hamid-5eb4e85a8c.mp3",
+"audio/jawad-5eb4e85a8c.mp3"
+]
+},
+"الله يعطيك الصحة": {
+"f": [
+"audio/ghizlane-2dc6c026fb.mp3"
+],
+"m": [
+"audio/hamid-2dc6c026fb.mp3",
+"audio/jawad-2dc6c026fb.mp3"
+]
+},
+"تحياتي للعائلة": {
+"f": [
+"audio/ghizlane-ad95be80db.mp3"
+],
+"m": [
+"audio/hamid-ad95be80db.mp3",
+"audio/jawad-ad95be80db.mp3"
+]
+},
+"توحشتك": {
+"f": [
+"audio/ghizlane-c33826dbdc.mp3"
+],
+"m": [
+"audio/hamid-c33826dbdc.mp3",
+"audio/jawad-c33826dbdc.mp3"
+]
+},
+"بالسلامة": {
+"f": [
+"audio/ghizlane-375b0d8930.mp3"
+],
+"m": [
+"audio/hamid-375b0d8930.mp3",
+"audio/jawad-375b0d8930.mp3"
+]
+},
+"طريق السلامة": {
+"f": [
+"audio/ghizlane-6acb5ec8e6.mp3"
+],
+"m": [
+"audio/hamid-6acb5ec8e6.mp3",
+"audio/jawad-6acb5ec8e6.mp3"
+]
+},
+"مرحبا بيك فأي وقت": {
+"f": [
+"audio/ghizlane-4d33f2be28.mp3"
+],
+"m": [
+"audio/hamid-4d33f2be28.mp3",
+"audio/jawad-4d33f2be28.mp3"
+]
+},
+"والله": {
+"f": [
+"audio/ghizlane-95f0164ca3.mp3"
+],
+"m": [
+"audio/hamid-95f0164ca3.mp3",
+"audio/jawad-95f0164ca3.mp3"
+]
+},
+"مسكين": {
+"f": [
+"audio/ghizlane-8f80d02190.mp3"
+],
+"m": [
+"audio/hamid-8f80d02190.mp3",
+"audio/jawad-8f80d02190.mp3"
+]
+},
+"الولاد": {
+"f": [
+"audio/ghizlane-a418358abc.mp3"
+],
+"m": [
+"audio/hamid-a418358abc.mp3",
+"audio/jawad-a418358abc.mp3"
+]
+},
+"الحلوة": {
+"f": [
+"audio/ghizlane-3cc3f4f3ff.mp3"
+],
+"m": [
+"audio/hamid-3cc3f4f3ff.mp3",
+"audio/jawad-3cc3f4f3ff.mp3"
+]
+},
+"الله يشافيه": {
+"f": [
+"audio/ghizlane-53347bb4dc.mp3"
+],
+"m": [
+"audio/hamid-53347bb4dc.mp3"
+]
+},
+"الله يعاونّا": {
+"f": [
+"audio/ghizlane-598a6dd704.mp3"
+],
+"m": [
+"audio/hamid-598a6dd704.mp3"
+]
+},
+"الله يرحم الوالدين": {
+"f": [
+"audio/ghizlane-115bec2b23.mp3"
+],
+"m": [
+"audio/hamid-115bec2b23.mp3"
+]
+},
+"مبروك الدار الجديدة": {
+"f": [
+"audio/ghizlane-16f9cdcc58.mp3"
+],
+"m": [
+"audio/hamid-16f9cdcc58.mp3"
+]
+},
+"توحشتك بزاف": {
+"f": [
+"audio/ghizlane-adf4927c3e.mp3"
+],
+"m": [
+"audio/hamid-adf4927c3e.mp3"
+]
+},
+"والله حتى بنين": {
+"f": [
+"audio/ghizlane-44fe3933f7.mp3"
+],
+"m": [
+"audio/hamid-44fe3933f7.mp3"
+]
+},
+"مرحبا بيك واش صايم اليوم": {
+"m": [
+"audio/hamid-8f222a1f33.mp3"
+]
+},
+"حاولت فيا الجوع بزاف": {
+"f": [
+"audio/ghizlane-8df37e7220.mp3"
+]
+},
+"ها الحريرة و ها التمر بسم الله": {
+"m": [
+"audio/hamid-1e760b69d8.mp3"
+]
+},
+"الله يعطيك الصحة الحريرة بنينة بزاف": {
+"f": [
+"audio/ghizlane-75e9f1be38.mp3"
+]
+},
+"مّي هي اللي طيباتها": {
+"m": [
+"audio/hamid-3a8df2c975.mp3"
+]
+},
+"الله يخليها ليك تحياتي ليها": {
+"f": [
+"audio/ghizlane-95d0f531e2.mp3"
+]
+},
+"زيد كول مازال الحلوة": {
+"m": [
+"audio/hamid-fe42a1d3b5.mp3"
+]
+},
+"شبعت والله": {
+"f": [
+"audio/ghizlane-4665e988e1.mp3"
+]
+},
+"واحد النهار": {
+"f": [
+"audio/ghizlane-4c027ff75d.mp3"
+],
+"m": [
+"audio/hamid-4c027ff75d.mp3",
+"audio/jawad-4c027ff75d.mp3"
+]
+},
+"فاللول": {
+"f": [
+"audio/ghizlane-81ec736cf6.mp3"
+],
+"m": [
+"audio/hamid-81ec736cf6.mp3",
+"audio/jawad-81ec736cf6.mp3"
+]
+},
+"فاللخر": {
+"f": [
+"audio/ghizlane-96330542a8.mp3"
+],
+"m": [
+"audio/hamid-96330542a8.mp3",
+"audio/jawad-96330542a8.mp3"
+]
+},
+"داك الساعة": {
+"f": [
+"audio/ghizlane-12a4983236.mp3"
+],
+"m": [
+"audio/hamid-12a4983236.mp3",
+"audio/jawad-12a4983236.mp3"
+]
+},
+"بلا ما": {
+"f": [
+"audio/ghizlane-f29d2c535a.mp3"
+],
+"m": [
+"audio/hamid-f29d2c535a.mp3",
+"audio/jawad-f29d2c535a.mp3"
+]
+},
+"قبل ما": {
+"f": [
+"audio/ghizlane-188ccf7625.mp3"
+],
+"m": [
+"audio/hamid-188ccf7625.mp3",
+"audio/jawad-188ccf7625.mp3"
+]
+},
+"من بعد ما": {
+"f": [
+"audio/ghizlane-945a455a10.mp3"
+],
+"m": [
+"audio/hamid-945a455a10.mp3",
+"audio/jawad-945a455a10.mp3"
+]
+},
+"حتى": {
+"f": [
+"audio/ghizlane-7de07dded6.mp3"
+],
+"m": [
+"audio/hamid-7de07dded6.mp3",
+"audio/jawad-7de07dded6.mp3"
+]
+},
+"و صافي": {
+"f": [
+"audio/ghizlane-0c4a3e24a6.mp3"
+],
+"m": [
+"audio/hamid-0c4a3e24a6.mp3",
+"audio/jawad-0c4a3e24a6.mp3"
+]
+},
+"تخيل": {
+"f": [
+"audio/ghizlane-a691061867.mp3"
+],
+"m": [
+"audio/hamid-a691061867.mp3",
+"audio/jawad-a691061867.mp3"
+]
+},
+"ما تخافش": {
+"f": [
+"audio/ghizlane-6cba190b28.mp3"
+],
+"m": [
+"audio/hamid-6cba190b28.mp3",
+"audio/jawad-6cba190b28.mp3"
+]
+},
+"من اللول": {
+"f": [
+"audio/ghizlane-6adab8bcc2.mp3"
+],
+"m": [
+"audio/hamid-6adab8bcc2.mp3",
+"audio/jawad-6adab8bcc2.mp3"
+]
+},
+"ضحكت": {
+"f": [
+"audio/ghizlane-d24929ec99.mp3"
+],
+"m": [
+"audio/hamid-d24929ec99.mp3",
+"audio/jawad-d24929ec99.mp3"
+]
+},
+"بكيت": {
+"f": [
+"audio/ghizlane-59e4009986.mp3"
+],
+"m": [
+"audio/hamid-59e4009986.mp3",
+"audio/jawad-59e4009986.mp3"
+]
+},
+"تخلعت": {
+"f": [
+"audio/ghizlane-f57e6edd00.mp3"
+],
+"m": [
+"audio/hamid-f57e6edd00.mp3",
+"audio/jawad-f57e6edd00.mp3"
+]
+},
+"تقلقت": {
+"f": [
+"audio/ghizlane-64148d9f4f.mp3"
+],
+"m": [
+"audio/hamid-64148d9f4f.mp3",
+"audio/jawad-64148d9f4f.mp3"
+]
+},
+"فرحت": {
+"f": [
+"audio/ghizlane-b526c426ea.mp3"
+],
+"m": [
+"audio/hamid-b526c426ea.mp3",
+"audio/jawad-b526c426ea.mp3"
+]
+},
+"سبحان الله": {
+"f": [
+"audio/ghizlane-d691d33c6c.mp3"
+],
+"m": [
+"audio/hamid-d691d33c6c.mp3",
+"audio/jawad-d691d33c6c.mp3"
+]
+},
+"هادي هي": {
+"f": [
+"audio/ghizlane-8bf42504ab.mp3"
+],
+"m": [
+"audio/hamid-8bf42504ab.mp3",
+"audio/jawad-8bf42504ab.mp3"
+]
+},
+"واعر": {
+"m": [
+"audio/hamid-b580630b62.mp3",
+"audio/jawad-b580630b62.mp3"
+]
+},
+"الحقيقة": {
+"f": [
+"audio/ghizlane-a2d0875161.mp3"
+],
+"m": [
+"audio/hamid-a2d0875161.mp3",
+"audio/jawad-a2d0875161.mp3"
+]
+},
+"بالمرة": {
+"f": [
+"audio/ghizlane-ba42e5fa88.mp3"
+],
+"m": [
+"audio/hamid-ba42e5fa88.mp3",
+"audio/jawad-ba42e5fa88.mp3"
+]
+},
+"كيف كيف": {
+"f": [
+"audio/ghizlane-cc47718597.mp3"
+],
+"m": [
+"audio/hamid-cc47718597.mp3",
+"audio/jawad-cc47718597.mp3"
+]
+},
+"شي نهار": {
+"f": [
+"audio/ghizlane-881934b81c.mp3"
+],
+"m": [
+"audio/hamid-881934b81c.mp3",
+"audio/jawad-881934b81c.mp3"
+]
+},
+"بدا كيضحك": {
+"f": [
+"audio/ghizlane-3d9ae71076.mp3"
+],
+"m": [
+"audio/hamid-3d9ae71076.mp3"
+]
+},
+"بديت كنتعلّم الدارجة": {
+"f": [
+"audio/ghizlane-8efde0e3e8.mp3"
+],
+"m": [
+"audio/hamid-8efde0e3e8.mp3"
+]
+},
+"بقيت كنتسنى حتى للخمسة": {
+"f": [
+"audio/ghizlane-d059c0e528.mp3"
+],
+"m": [
+"audio/hamid-d059c0e528.mp3"
+]
+},
+"وليت كنفهم": {
+"f": [
+"audio/ghizlane-eb5653f1e7.mp3"
+],
+"m": [
+"audio/hamid-eb5653f1e7.mp3"
+]
+},
+"بقات كتهضر": {
+"f": [
+"audio/ghizlane-c816147e80.mp3"
+],
+"m": [
+"audio/hamid-c816147e80.mp3"
+]
+},
+"خرجت بلا ما ناكل": {
+"f": [
+"audio/ghizlane-7cbbddcb6e.mp3"
+],
+"m": [
+"audio/hamid-7cbbddcb6e.mp3"
+]
+},
+"مالك عيان هكا": {
+"m": [
+"audio/hamid-30a2e228a1.mp3"
+]
+},
+"تخيل البارح ركبت فتران غالط": {
+"f": [
+"audio/ghizlane-714c51de07.mp3"
+]
+},
+"لا و فين وصلتي": {
+"m": [
+"audio/hamid-9b5a2c2f78.mp3"
+]
+},
+"وصلت لطنجة تخلعت فاللول": {
+"f": [
+"audio/ghizlane-95804250c3.mp3"
+]
+},
+"و شنو درتي": {
+"m": [
+"audio/hamid-50c8f383d3.mp3"
+]
+},
+"سولت واحد السيد و عاونّي بزاف": {
+"f": [
+"audio/ghizlane-2c94573108.mp3"
+]
+},
+"سبحان الله الناس مزيانين": {
+"m": [
+"audio/hamid-fde36ebfaa.mp3"
+]
+},
+"فاللخر بديت كنضحك عجبني الحال": {
+"f": [
+"audio/ghizlane-4104cb8603.mp3"
+]
+},
+"كيلو": {
+"f": [
+"audio/ghizlane-fbd87d0ecd.mp3"
+],
+"m": [
+"audio/hamid-fbd87d0ecd.mp3",
+"audio/jawad-fbd87d0ecd.mp3"
+]
+},
+"نص كيلو": {
+"f": [
+"audio/ghizlane-3be841e008.mp3"
+],
+"m": [
+"audio/hamid-3be841e008.mp3",
+"audio/jawad-3be841e008.mp3"
+]
+},
+"ربع كيلو": {
+"f": [
+"audio/ghizlane-cddccf504f.mp3"
+],
+"m": [
+"audio/hamid-cddccf504f.mp3",
+"audio/jawad-cddccf504f.mp3"
+]
+},
+"خيزو": {
+"f": [
+"audio/ghizlane-5b4ba6af49.mp3"
+],
+"m": [
+"audio/hamid-5b4ba6af49.mp3",
+"audio/jawad-5b4ba6af49.mp3"
+]
+},
+"خيار": {
+"f": [
+"audio/ghizlane-9e1bfa85cd.mp3"
+],
+"m": [
+"audio/hamid-9e1bfa85cd.mp3",
+"audio/jawad-9e1bfa85cd.mp3"
+]
+},
+"الفلفلة": {
+"f": [
+"audio/ghizlane-85003abb90.mp3"
+],
+"m": [
+"audio/hamid-85003abb90.mp3",
+"audio/jawad-85003abb90.mp3"
+]
+},
+"الدنجال": {
+"f": [
+"audio/ghizlane-9a52e93285.mp3"
+],
+"m": [
+"audio/hamid-9a52e93285.mp3",
+"audio/jawad-9a52e93285.mp3"
+]
+},
+"التومة": {
+"f": [
+"audio/ghizlane-f29cef4b52.mp3"
+],
+"m": [
+"audio/hamid-f29cef4b52.mp3",
+"audio/jawad-f29cef4b52.mp3"
+]
+},
+"الحامض": {
+"f": [
+"audio/ghizlane-831deb0b18.mp3"
+],
+"m": [
+"audio/hamid-831deb0b18.mp3",
+"audio/jawad-831deb0b18.mp3"
+]
+},
+"التفاح": {
+"f": [
+"audio/ghizlane-26bd6898a3.mp3"
+],
+"m": [
+"audio/hamid-26bd6898a3.mp3",
+"audio/jawad-26bd6898a3.mp3"
+]
+},
+"البنان": {
+"f": [
+"audio/ghizlane-651be90319.mp3"
+],
+"m": [
+"audio/hamid-651be90319.mp3",
+"audio/jawad-651be90319.mp3"
+]
+},
+"العنب": {
+"f": [
+"audio/ghizlane-241dbb900d.mp3"
+],
+"m": [
+"audio/hamid-241dbb900d.mp3",
+"audio/jawad-241dbb900d.mp3"
+]
+},
+"الدلاح": {
+"f": [
+"audio/ghizlane-56f712ae05.mp3"
+],
+"m": [
+"audio/hamid-56f712ae05.mp3",
+"audio/jawad-56f712ae05.mp3"
+]
+},
+"التمر": {
+"f": [
+"audio/ghizlane-c188f8a9b5.mp3"
+],
+"m": [
+"audio/hamid-c188f8a9b5.mp3",
+"audio/jawad-c188f8a9b5.mp3"
+]
+},
+"اللوز": {
+"m": [
+"audio/hamid-a478cf9d52.mp3",
+"audio/jawad-a478cf9d52.mp3"
+]
+},
+"العسل": {
+"f": [
+"audio/ghizlane-b1e147bdb6.mp3"
+],
+"m": [
+"audio/hamid-b1e147bdb6.mp3",
+"audio/jawad-b1e147bdb6.mp3"
+]
+},
+"الزبدة": {
+"f": [
+"audio/ghizlane-e3c646a6ab.mp3"
+],
+"m": [
+"audio/hamid-e3c646a6ab.mp3",
+"audio/jawad-e3c646a6ab.mp3"
+]
+},
+"الطحين": {
+"f": [
+"audio/ghizlane-492c761f8a.mp3"
+],
+"m": [
+"audio/hamid-492c761f8a.mp3",
+"audio/jawad-492c761f8a.mp3"
+]
+},
+"الروز": {
+"f": [
+"audio/ghizlane-f577860759.mp3"
+],
+"m": [
+"audio/hamid-f577860759.mp3",
+"audio/jawad-f577860759.mp3"
+]
+},
+"العدس": {
+"f": [
+"audio/ghizlane-24300f6b71.mp3"
+],
+"m": [
+"audio/hamid-24300f6b71.mp3",
+"audio/jawad-24300f6b71.mp3"
+]
+},
+"الكامون": {
+"f": [
+"audio/ghizlane-8111c693f9.mp3"
+],
+"m": [
+"audio/hamid-8111c693f9.mp3",
+"audio/jawad-8111c693f9.mp3"
+]
+},
+"النعناع": {
+"f": [
+"audio/ghizlane-1f3a7fea48.mp3"
+],
+"m": [
+"audio/hamid-1f3a7fea48.mp3",
+"audio/jawad-1f3a7fea48.mp3"
+]
+},
+"القزبور": {
+"f": [
+"audio/ghizlane-c17b31de48.mp3"
+],
+"m": [
+"audio/hamid-c17b31de48.mp3",
+"audio/jawad-c17b31de48.mp3"
+]
+},
+"الإبزار": {
+"f": [
+"audio/ghizlane-5c5458e925.mp3"
+],
+"m": [
+"audio/hamid-5c5458e925.mp3",
+"audio/jawad-5c5458e925.mp3"
+]
+},
+"قطع": {
+"f": [
+"audio/ghizlane-6b0a0ffe88.mp3"
+],
+"m": [
+"audio/hamid-6b0a0ffe88.mp3",
+"audio/jawad-6b0a0ffe88.mp3"
+]
+},
+"خلط": {
+"f": [
+"audio/ghizlane-f492546bcb.mp3"
+],
+"m": [
+"audio/hamid-f492546bcb.mp3",
+"audio/jawad-f492546bcb.mp3"
+]
+},
+"العافية": {
+"f": [
+"audio/ghizlane-7378c70b57.mp3"
+],
+"m": [
+"audio/hamid-7378c70b57.mp3",
+"audio/jawad-7378c70b57.mp3"
+]
+},
+"عطيني كيلو د خيزو": {
+"f": [
+"audio/ghizlane-cd9e2b5411.mp3"
+],
+"m": [
+"audio/hamid-cd9e2b5411.mp3"
+]
+},
+"نص كيلو د اللوز عافاك": {
+"f": [
+"audio/ghizlane-2f6e3aae5f.mp3"
+],
+"m": [
+"audio/hamid-2f6e3aae5f.mp3"
+]
+},
+"زيد شوية د الملحة": {
+"f": [
+"audio/ghizlane-21404c66e1.mp3"
+],
+"m": [
+"audio/hamid-21404c66e1.mp3"
+]
+},
+"كاين بزاف د الناس": {
+"f": [
+"audio/ghizlane-6ee4169fb0.mp3"
+],
+"m": [
+"audio/hamid-6ee4169fb0.mp3"
+]
+},
+"جيب ليا كاس د الما": {
+"f": [
+"audio/ghizlane-3b546822a7.mp3"
+],
+"m": [
+"audio/hamid-3b546822a7.mp3"
+]
+},
+"بشحال الكيلو": {
+"f": [
+"audio/ghizlane-addb60c21c.mp3"
+],
+"m": [
+"audio/hamid-addb60c21c.mp3"
+]
+},
+"سلام بشحال ماطيشة": {
+"f": [
+"audio/ghizlane-fc5816848a.mp3"
+]
+},
+"خمسة دراهم الكيلو شحال بغيتي": {
+"m": [
+"audio/hamid-5a381622e7.mp3"
+]
+},
+"عطيني كيلو و نص كيلو د خيزو": {
+"f": [
+"audio/ghizlane-7a4f9fceab.mp3"
+]
+},
+"غادي تطيب طاجين": {
+"m": [
+"audio/hamid-5d6c8af37b.mp3"
+]
+},
+"بغيت نجرب كيفاش كنديروه": {
+"f": [
+"audio/ghizlane-34eeba894c.mp3"
+]
+},
+"ساهل دير البصلة و اللحم فوق العافية و زيد الكامون": {
+"m": [
+"audio/hamid-1bb62a85ec.mp3"
+]
+},
+"و الخضرة": {
+"f": [
+"audio/ghizlane-4adb4f546b.mp3"
+]
+},
+"من بعد نص ساعة و خليه بشوية": {
+"m": [
+"audio/hamid-d18fe89425.mp3"
+]
+},
+"الراس": {
+"f": [
+"audio/ghizlane-df9d7dbf26.mp3"
+],
+"m": [
+"audio/hamid-df9d7dbf26.mp3",
+"audio/jawad-df9d7dbf26.mp3"
+]
+},
+"الكرش": {
+"f": [
+"audio/ghizlane-48b0263713.mp3"
+],
+"m": [
+"audio/hamid-48b0263713.mp3",
+"audio/jawad-48b0263713.mp3"
+]
+},
+"الضهر": {
+"f": [
+"audio/ghizlane-e0008fed28.mp3"
+],
+"m": [
+"audio/hamid-e0008fed28.mp3",
+"audio/jawad-e0008fed28.mp3"
+]
+},
+"الحلق": {
+"f": [
+"audio/ghizlane-991c9eac3d.mp3"
+],
+"m": [
+"audio/hamid-991c9eac3d.mp3",
+"audio/jawad-991c9eac3d.mp3"
+]
+},
+"السنان": {
+"f": [
+"audio/ghizlane-bb7863cf6d.mp3"
+],
+"m": [
+"audio/hamid-bb7863cf6d.mp3",
+"audio/jawad-bb7863cf6d.mp3"
+]
+},
+"الودن": {
+"f": [
+"audio/ghizlane-773576c86a.mp3"
+],
+"m": [
+"audio/hamid-773576c86a.mp3",
+"audio/jawad-773576c86a.mp3"
+]
+},
+"النيف": {
+"f": [
+"audio/ghizlane-9f20b74832.mp3"
+],
+"m": [
+"audio/hamid-9f20b74832.mp3",
+"audio/jawad-9f20b74832.mp3"
+]
+},
+"الفم": {
+"f": [
+"audio/ghizlane-a99921f9a7.mp3"
+],
+"m": [
+"audio/hamid-a99921f9a7.mp3",
+"audio/jawad-a99921f9a7.mp3"
+]
+},
+"القلب": {
+"f": [
+"audio/ghizlane-81bf3cfb3c.mp3"
+],
+"m": [
+"audio/hamid-81bf3cfb3c.mp3",
+"audio/jawad-81bf3cfb3c.mp3"
+]
+},
+"الدم": {
+"f": [
+"audio/ghizlane-d3200a8318.mp3"
+],
+"m": [
+"audio/hamid-d3200a8318.mp3",
+"audio/jawad-d3200a8318.mp3"
+]
+},
+"الركبة": {
+"f": [
+"audio/ghizlane-bcd590c15a.mp3"
+],
+"m": [
+"audio/hamid-bcd590c15a.mp3",
+"audio/jawad-bcd590c15a.mp3"
+]
+},
+"الكتف": {
+"f": [
+"audio/ghizlane-bafa5be588.mp3"
+],
+"m": [
+"audio/hamid-bafa5be588.mp3",
+"audio/jawad-bafa5be588.mp3"
+]
+},
+"طبيب السنان": {
+"f": [
+"audio/ghizlane-ca14d2d439.mp3"
+],
+"m": [
+"audio/hamid-ca14d2d439.mp3",
+"audio/jawad-ca14d2d439.mp3"
+]
+},
+"كنكح": {
+"f": [
+"audio/ghizlane-cf532e1808.mp3"
+],
+"m": [
+"audio/hamid-cf532e1808.mp3",
+"audio/jawad-cf532e1808.mp3"
+]
+},
+"الفرملي": {
+"f": [
+"audio/ghizlane-d8f4423957.mp3"
+],
+"m": [
+"audio/hamid-d8f4423957.mp3",
+"audio/jawad-d8f4423957.mp3"
+]
+},
+"فيا الرواح": {
+"f": [
+"audio/ghizlane-4c3b1578ad.mp3"
+],
+"m": [
+"audio/hamid-4c3b1578ad.mp3",
+"audio/jawad-4c3b1578ad.mp3"
+]
+},
+"طحت": {
+"f": [
+"audio/ghizlane-f664f10c52.mp3"
+],
+"m": [
+"audio/hamid-f664f10c52.mp3",
+"audio/jawad-f664f10c52.mp3"
+]
+},
+"كنحس ب": {
+"f": [
+"audio/ghizlane-f908128937.mp3"
+],
+"m": [
+"audio/hamid-f908128937.mp3",
+"audio/jawad-f908128937.mp3"
+]
+},
+"دوخت": {
+"f": [
+"audio/ghizlane-1bbbe0bb67.mp3"
+],
+"m": [
+"audio/hamid-1bbbe0bb67.mp3",
+"audio/jawad-1bbbe0bb67.mp3"
+]
+},
+"الحبة": {
+"f": [
+"audio/ghizlane-b5402bb5d2.mp3"
+],
+"m": [
+"audio/hamid-b5402bb5d2.mp3",
+"audio/jawad-b5402bb5d2.mp3"
+]
+},
+"رتاح": {
+"f": [
+"audio/ghizlane-af46d94f7e.mp3"
+],
+"m": [
+"audio/hamid-af46d94f7e.mp3",
+"audio/jawad-af46d94f7e.mp3"
+]
+},
+"نقصت من الوزن": {
+"f": [
+"audio/ghizlane-647c806c3a.mp3"
+],
+"m": [
+"audio/hamid-647c806c3a.mp3",
+"audio/jawad-647c806c3a.mp3"
+]
+},
+"صحتي مزيانة": {
+"f": [
+"audio/ghizlane-436e99b1c7.mp3"
+],
+"m": [
+"audio/hamid-436e99b1c7.mp3",
+"audio/jawad-436e99b1c7.mp3"
+]
+},
+"حسن ليك ترتاح": {
+"f": [
+"audio/ghizlane-f02f0793e5.mp3"
+],
+"m": [
+"audio/hamid-f02f0793e5.mp3"
+]
+},
+"خاصك تشرب الما": {
+"f": [
+"audio/ghizlane-f0c18f22be.mp3"
+],
+"m": [
+"audio/hamid-f0c18f22be.mp3"
+]
+},
+"ضروري تشوف الطبيب": {
+"f": [
+"audio/ghizlane-23d58e7eaa.mp3"
+],
+"m": [
+"audio/hamid-23d58e7eaa.mp3"
+]
+},
+"ما خاصكش تخدم اليوم": {
+"f": [
+"audio/ghizlane-1a27b074cd.mp3"
+],
+"m": [
+"audio/hamid-1a27b074cd.mp3"
+]
+},
+"كيضرني ضهري": {
+"f": [
+"audio/ghizlane-7bf82ad3a3.mp3"
+],
+"m": [
+"audio/hamid-7bf82ad3a3.mp3"
+]
+},
+"كنحس بالعيا": {
+"f": [
+"audio/ghizlane-b4f498b2fb.mp3"
+],
+"m": [
+"audio/hamid-b4f498b2fb.mp3"
+]
+},
+"شنو كيضرك": {
+"m": [
+"audio/hamid-ef8d3b73cd.mp3"
+]
+},
+"كيضرني ضهري طحت هادي يومين": {
+"f": [
+"audio/ghizlane-f05532662d.mp3"
+]
+},
+"واش كيضرك ملي كتمشي": {
+"m": [
+"audio/hamid-5dd532b742.mp3"
+]
+},
+"إيه و ما كنقدرش ننعس": {
+"f": [
+"audio/ghizlane-066aaaf65d.mp3"
+]
+},
+"ماشي خطير خود الحبة فالصباح و فالليل": {
+"m": [
+"audio/hamid-52fb8676fd.mp3"
+]
+},
+"واش نقدر نلعب الكورة": {
+"f": [
+"audio/ghizlane-43027831bc.mp3"
+]
+},
+"لا خاصك ترتاح سيمانة": {
+"m": [
+"audio/hamid-febdd76ad5.mp3"
+]
+},
+"واخا أ الطبيب شكرا بزاف": {
+"f": [
+"audio/ghizlane-6cd47ec128.mp3"
+]
+},
+"ضريف": {
+"f": [
+"audio/ghizlane-79fe5038b6.mp3"
+],
+"m": [
+"audio/hamid-79fe5038b6.mp3",
+"audio/jawad-79fe5038b6.mp3"
+]
+},
+"معقول": {
+"f": [
+"audio/ghizlane-8da27b81e4.mp3"
+],
+"m": [
+"audio/hamid-8da27b81e4.mp3",
+"audio/jawad-8da27b81e4.mp3"
+]
+},
+"مجتهد": {
+"f": [
+"audio/ghizlane-c103f9d6cd.mp3"
+],
+"m": [
+"audio/hamid-c103f9d6cd.mp3",
+"audio/jawad-c103f9d6cd.mp3"
+]
+},
+"معگاز": {
+"f": [
+"audio/ghizlane-58f9c87b8f.mp3"
+],
+"m": [
+"audio/hamid-58f9c87b8f.mp3",
+"audio/jawad-58f9c87b8f.mp3"
+]
+},
+"دكي": {
+"f": [
+"audio/ghizlane-573520e50d.mp3"
+],
+"m": [
+"audio/hamid-573520e50d.mp3",
+"audio/jawad-573520e50d.mp3"
+]
+},
+"حمق": {
+"f": [
+"audio/ghizlane-66b0385e4e.mp3"
+],
+"m": [
+"audio/hamid-66b0385e4e.mp3",
+"audio/jawad-66b0385e4e.mp3"
+]
+},
+"حشمان": {
+"f": [
+"audio/ghizlane-c687cad4f1.mp3"
+],
+"m": [
+"audio/hamid-c687cad4f1.mp3",
+"audio/jawad-c687cad4f1.mp3"
+]
+},
+"تقيل": {
+"f": [
+"audio/ghizlane-993aa3e9e3.mp3"
+],
+"m": [
+"audio/hamid-993aa3e9e3.mp3",
+"audio/jawad-993aa3e9e3.mp3"
+]
+},
+"خفيف": {
+"f": [
+"audio/ghizlane-6cb0c09f51.mp3"
+],
+"m": [
+"audio/hamid-6cb0c09f51.mp3",
+"audio/jawad-6cb0c09f51.mp3"
+]
+},
+"الدم ديالو خفيف": {
+"f": [
+"audio/ghizlane-8572cd8997.mp3"
+],
+"m": [
+"audio/hamid-8572cd8997.mp3",
+"audio/jawad-8572cd8997.mp3"
+]
+},
+"كداب": {
+"f": [
+"audio/ghizlane-3fe222b9f2.mp3"
+],
+"m": [
+"audio/hamid-3fe222b9f2.mp3",
+"audio/jawad-3fe222b9f2.mp3"
+]
+},
+"كريم": {
+"f": [
+"audio/ghizlane-b7d30b5568.mp3"
+],
+"m": [
+"audio/hamid-b7d30b5568.mp3",
+"audio/jawad-b7d30b5568.mp3"
+]
+},
+"سقرام": {
+"f": [
+"audio/ghizlane-6868f0e548.mp3"
+],
+"m": [
+"audio/hamid-6868f0e548.mp3",
+"audio/jawad-6868f0e548.mp3"
+]
+},
+"معروف": {
+"f": [
+"audio/ghizlane-e972cd0298.mp3"
+],
+"m": [
+"audio/hamid-e972cd0298.mp3",
+"audio/jawad-e972cd0298.mp3"
+]
+},
+"حسن صديق عندي": {
+"f": [
+"audio/ghizlane-f40ee3e405.mp3"
+],
+"m": [
+"audio/hamid-f40ee3e405.mp3",
+"audio/jawad-f40ee3e405.mp3"
+]
+},
+"كنعرفو مزيان": {
+"f": [
+"audio/ghizlane-2792c17cf8.mp3"
+],
+"m": [
+"audio/hamid-2792c17cf8.mp3",
+"audio/jawad-2792c17cf8.mp3"
+]
+},
+"كنتفاهمو": {
+"f": [
+"audio/ghizlane-25240cc48b.mp3"
+],
+"m": [
+"audio/hamid-25240cc48b.mp3",
+"audio/jawad-25240cc48b.mp3"
+]
+},
+"تخاصمنا": {
+"f": [
+"audio/ghizlane-0e80119b16.mp3"
+],
+"m": [
+"audio/hamid-0e80119b16.mp3",
+"audio/jawad-0e80119b16.mp3"
+]
+},
+"تصالحنا": {
+"f": [
+"audio/ghizlane-a17adb3f71.mp3"
+],
+"m": [
+"audio/hamid-a17adb3f71.mp3",
+"audio/jawad-a17adb3f71.mp3"
+]
+},
+"كنتيق فيه": {
+"f": [
+"audio/ghizlane-474da8dece.mp3"
+],
+"m": [
+"audio/hamid-474da8dece.mp3",
+"audio/jawad-474da8dece.mp3"
+]
+},
+"كيعجبني": {
+"f": [
+"audio/ghizlane-6756895a7b.mp3"
+],
+"m": [
+"audio/hamid-6756895a7b.mp3",
+"audio/jawad-6756895a7b.mp3"
+]
+},
+"كنبغيك": {
+"f": [
+"audio/ghizlane-3d99920c61.mp3"
+],
+"m": [
+"audio/hamid-3d99920c61.mp3",
+"audio/jawad-3d99920c61.mp3"
+]
+},
+"تعرفت عليه": {
+"f": [
+"audio/ghizlane-2ce31fd439.mp3"
+],
+"m": [
+"audio/hamid-2ce31fd439.mp3",
+"audio/jawad-2ce31fd439.mp3"
+]
+},
+"بوحدي": {
+"f": [
+"audio/ghizlane-27a5c5b791.mp3"
+],
+"m": [
+"audio/hamid-27a5c5b791.mp3",
+"audio/jawad-27a5c5b791.mp3"
+]
+},
+"بحال خويا": {
+"f": [
+"audio/ghizlane-62f8039d7b.mp3"
+],
+"m": [
+"audio/hamid-62f8039d7b.mp3",
+"audio/jawad-62f8039d7b.mp3"
+]
+},
+"هو كبر واحد فالعائلة": {
+"f": [
+"audio/ghizlane-ef16124a8b.mp3"
+],
+"m": [
+"audio/hamid-ef16124a8b.mp3"
+]
+},
+"هادا حسن مطعم": {
+"f": [
+"audio/ghizlane-f901c03a6e.mp3"
+],
+"m": [
+"audio/hamid-f901c03a6e.mp3"
+]
+},
+"أنا صغر واحد": {
+"f": [
+"audio/ghizlane-d30486ae8f.mp3"
+],
+"m": [
+"audio/hamid-d30486ae8f.mp3"
+]
+},
+"كتخدم كتر مني": {
+"m": [
+"audio/hamid-3a68248eca.mp3"
+]
+},
+"ساكن بوحدي": {
+"f": [
+"audio/ghizlane-7d97903f08.mp3"
+],
+"m": [
+"audio/hamid-7d97903f08.mp3"
+]
+},
+"كيف داير هاداك اللي ساكن معاك": {
+"m": [
+"audio/hamid-3d4707c32a.mp3"
+]
+},
+"ضريف بزاف ولكن معگاز شوية": {
+"f": [
+"audio/ghizlane-60150ad8a9.mp3"
+]
+},
+"علاش ما كيغسلش الماعن": {
+"m": [
+"audio/hamid-fcc935e82e.mp3"
+]
+},
+"عمرو البارح تخاصمنا على هادشي": {
+"f": [
+"audio/ghizlane-6634b22ea5.mp3"
+]
+},
+"و تصالحتو": {
+"m": [
+"audio/hamid-8104960c71.mp3"
+]
+},
+"إيه جاب ليا الحلوة و ضحكنا": {
+"f": [
+"audio/ghizlane-6764400924.mp3"
+]
+},
+"هاها الدم ديالو خفيف": {
+"m": [
+"audio/hamid-1334c3305c.mp3"
+]
+},
+"بصح دابا بحال خويا": {
+"f": [
+"audio/ghizlane-2455903dd3.mp3"
+]
+},
+"السفر": {
+"f": [
+"audio/ghizlane-aa2a11ed25.mp3"
+],
+"m": [
+"audio/hamid-aa2a11ed25.mp3",
+"audio/jawad-aa2a11ed25.mp3"
+]
+},
+"مسافر": {
+"f": [
+"audio/ghizlane-270c70b0bd.mp3"
+],
+"m": [
+"audio/hamid-270c70b0bd.mp3",
+"audio/jawad-270c70b0bd.mp3"
+]
+},
+"المغرب": {
+"f": [
+"audio/ghizlane-94b11d17a7.mp3"
+],
+"m": [
+"audio/hamid-94b11d17a7.mp3",
+"audio/jawad-94b11d17a7.mp3"
+]
+},
+"مراكش": {
+"f": [
+"audio/ghizlane-337728ec26.mp3"
+],
+"m": [
+"audio/hamid-337728ec26.mp3",
+"audio/jawad-337728ec26.mp3"
+]
+},
+"فاس": {
+"f": [
+"audio/ghizlane-1f6a859b3e.mp3"
+],
+"m": [
+"audio/hamid-1f6a859b3e.mp3",
+"audio/jawad-1f6a859b3e.mp3"
+]
+},
+"طنجة": {
+"f": [
+"audio/ghizlane-69f6986f8d.mp3"
+],
+"m": [
+"audio/hamid-69f6986f8d.mp3",
+"audio/jawad-69f6986f8d.mp3"
+]
+},
+"كازا": {
+"f": [
+"audio/ghizlane-f009528662.mp3"
+],
+"m": [
+"audio/hamid-f009528662.mp3",
+"audio/jawad-f009528662.mp3"
+]
+},
+"الجبل": {
+"f": [
+"audio/ghizlane-0ae9f7c6a3.mp3"
+],
+"m": [
+"audio/hamid-0ae9f7c6a3.mp3",
+"audio/jawad-0ae9f7c6a3.mp3"
+]
+},
+"الصحرا": {
+"f": [
+"audio/ghizlane-610cc61199.mp3"
+],
+"m": [
+"audio/hamid-610cc61199.mp3",
+"audio/jawad-610cc61199.mp3"
+]
+},
+"الواد": {
+"f": [
+"audio/ghizlane-664830762f.mp3"
+],
+"m": [
+"audio/hamid-664830762f.mp3",
+"audio/jawad-664830762f.mp3"
+]
+},
+"الغابة": {
+"f": [
+"audio/ghizlane-4a34eefd28.mp3"
+],
+"m": [
+"audio/hamid-4a34eefd28.mp3",
+"audio/jawad-4a34eefd28.mp3"
+]
+},
+"البلاد": {
+"f": [
+"audio/ghizlane-fc92f88429.mp3"
+],
+"m": [
+"audio/hamid-fc92f88429.mp3",
+"audio/jawad-fc92f88429.mp3"
+]
+},
+"العروبية": {
+"f": [
+"audio/ghizlane-d2f7c33ade.mp3"
+],
+"m": [
+"audio/hamid-d2f7c33ade.mp3",
+"audio/jawad-d2f7c33ade.mp3"
+]
+},
+"الجمل": {
+"f": [
+"audio/ghizlane-ca0f34ad41.mp3"
+],
+"m": [
+"audio/hamid-ca0f34ad41.mp3",
+"audio/jawad-ca0f34ad41.mp3"
+]
+},
+"العود": {
+"f": [
+"audio/ghizlane-acff45bb58.mp3"
+],
+"m": [
+"audio/hamid-acff45bb58.mp3",
+"audio/jawad-acff45bb58.mp3"
+]
+},
+"الحمار": {
+"f": [
+"audio/ghizlane-c0cae59f5a.mp3"
+],
+"m": [
+"audio/hamid-c0cae59f5a.mp3",
+"audio/jawad-c0cae59f5a.mp3"
+]
+},
+"المش": {
+"f": [
+"audio/ghizlane-346f15b680.mp3"
+],
+"m": [
+"audio/hamid-346f15b680.mp3",
+"audio/jawad-346f15b680.mp3"
+]
+},
+"الكلب": {
+"f": [
+"audio/ghizlane-4f0ade241e.mp3"
+],
+"m": [
+"audio/hamid-4f0ade241e.mp3",
+"audio/jawad-4f0ade241e.mp3"
+]
+},
+"الطيارة": {
+"f": [
+"audio/ghizlane-7702052e39.mp3"
+],
+"m": [
+"audio/hamid-7702052e39.mp3",
+"audio/jawad-7702052e39.mp3"
+]
+},
+"الطونوبيل": {
+"f": [
+"audio/ghizlane-9fbb144d5e.mp3"
+],
+"m": [
+"audio/hamid-9fbb144d5e.mp3",
+"audio/jawad-9fbb144d5e.mp3"
+]
+},
+"البيسكليت": {
+"f": [
+"audio/ghizlane-30b3b14257.mp3"
+],
+"m": [
+"audio/hamid-30b3b14257.mp3",
+"audio/jawad-30b3b14257.mp3"
+]
+},
+"خاوي": {
+"f": [
+"audio/ghizlane-103e983e17.mp3"
+],
+"m": [
+"audio/hamid-103e983e17.mp3",
+"audio/jawad-103e983e17.mp3"
+]
+},
+"عامر": {
+"f": [
+"audio/ghizlane-e05bf66868.mp3"
+],
+"m": [
+"audio/hamid-e05bf66868.mp3",
+"audio/jawad-e05bf66868.mp3"
+]
+},
+"ورقة لفاس عافاك": {
+"f": [
+"audio/ghizlane-a98cbbc80e.mp3"
+],
+"m": [
+"audio/hamid-a98cbbc80e.mp3",
+"audio/jawad-a98cbbc80e.mp3"
+]
+},
+"مشي و جي": {
+"f": [
+"audio/ghizlane-8f54040e01.mp3"
+],
+"m": [
+"audio/hamid-8f54040e01.mp3",
+"audio/jawad-8f54040e01.mp3"
+]
+},
+"الخريطة": {
+"f": [
+"audio/ghizlane-65d841ec09.mp3"
+],
+"m": [
+"audio/hamid-65d841ec09.mp3",
+"audio/jawad-65d841ec09.mp3"
+]
+},
+"واش عمرك مشيتي لفاس": {
+"f": [
+"audio/ghizlane-f847765878.mp3"
+],
+"m": [
+"audio/hamid-f847765878.mp3"
+]
+},
+"عمري ما شفت الصحرا": {
+"f": [
+"audio/ghizlane-7e59209c53.mp3"
+],
+"m": [
+"audio/hamid-7e59209c53.mp3"
+]
+},
+"عمرو ما كلا سكسو": {
+"f": [
+"audio/ghizlane-914ac354dc.mp3"
+],
+"m": [
+"audio/hamid-914ac354dc.mp3"
+]
+},
+"مشيت لطنجة بالطونوبيل": {
+"f": [
+"audio/ghizlane-38495726f0.mp3"
+],
+"m": [
+"audio/hamid-38495726f0.mp3"
+]
+},
+"التران عامر": {
+"f": [
+"audio/ghizlane-0adbf2a8cd.mp3"
+],
+"m": [
+"audio/hamid-0adbf2a8cd.mp3"
+]
+},
+"الجبل زوين": {
+"f": [
+"audio/ghizlane-4b8d243655.mp3"
+],
+"m": [
+"audio/hamid-4b8d243655.mp3"
+]
+},
+"سلام ورقة لفاس عافاك": {
+"f": [
+"audio/ghizlane-0a6e39c619.mp3"
+]
+},
+"مشي ولا مشي و جي": {
+"m": [
+"audio/hamid-6bed40bbaf.mp3"
+]
+},
+"مشي و جي إمتى كيخرج": {
+"f": [
+"audio/ghizlane-2d6ae4889b.mp3"
+]
+},
+"فالتسعود و نص واش عمرك مشيتي لفاس": {
+"m": [
+"audio/hamid-6399a5c5d9.mp3"
+]
+},
+"عمري گال ليا صاحبي المدينة واعرة": {
+"f": [
+"audio/ghizlane-4e2b25c850.mp3"
+]
+},
+"عندو الحق ولكن رد بالك ساهل تتلف": {
+"m": [
+"audio/hamid-a14ad40668.mp3"
+]
+},
+"عندي الخريطة فالتيليفون": {
+"f": [
+"audio/ghizlane-f7868a2add.mp3"
+]
+},
+"ألو": {
+"f": [
+"audio/ghizlane-c2692e92b9.mp3"
+],
+"m": [
+"audio/hamid-c2692e92b9.mp3"
+]
+},
+"شكون معايا": {
+"f": [
+"audio/ghizlane-b947cddb9f.mp3"
+],
+"m": [
+"audio/hamid-b947cddb9f.mp3",
+"audio/jawad-b947cddb9f.mp3"
+]
+},
+"ما كنسمعكش": {
+"f": [
+"audio/ghizlane-ab9d2be127.mp3"
+],
+"m": [
+"audio/hamid-ab9d2be127.mp3",
+"audio/jawad-ab9d2be127.mp3"
+]
+},
+"غادي نعيط ليك من بعد": {
+"f": [
+"audio/ghizlane-d3e8b09939.mp3"
+],
+"m": [
+"audio/hamid-d3e8b09939.mp3",
+"audio/jawad-d3e8b09939.mp3"
+]
+},
+"تقطع الخط": {
+"f": [
+"audio/ghizlane-6233357b72.mp3"
+],
+"m": [
+"audio/hamid-6233357b72.mp3",
+"audio/jawad-6233357b72.mp3"
+]
+},
+"الريزو": {
+"m": [
+"audio/hamid-524aa6ab99.mp3",
+"audio/jawad-524aa6ab99.mp3"
+]
+},
+"ما كاينش الريزو": {
+"f": [
+"audio/ghizlane-e2063c5b1b.mp3"
+],
+"m": [
+"audio/hamid-e2063c5b1b.mp3",
+"audio/jawad-e2063c5b1b.mp3"
+]
+},
+"الباتري": {
+"f": [
+"audio/ghizlane-0f53c37695.mp3"
+],
+"m": [
+"audio/hamid-0f53c37695.mp3",
+"audio/jawad-0f53c37695.mp3"
+]
+},
+"تسالا الباتري": {
+"f": [
+"audio/ghizlane-fd86933b81.mp3"
+],
+"m": [
+"audio/hamid-fd86933b81.mp3",
+"audio/jawad-fd86933b81.mp3"
+]
+},
+"الشارجور": {
+"f": [
+"audio/ghizlane-dd40582231.mp3"
+],
+"m": [
+"audio/hamid-dd40582231.mp3",
+"audio/jawad-dd40582231.mp3"
+]
+},
+"التطبيق": {
+"f": [
+"audio/ghizlane-6d0ff9f699.mp3"
+],
+"m": [
+"audio/hamid-6d0ff9f699.mp3",
+"audio/jawad-6d0ff9f699.mp3"
+]
+},
+"الفيديو": {
+"f": [
+"audio/ghizlane-f8fbd29279.mp3"
+],
+"m": [
+"audio/hamid-f8fbd29279.mp3",
+"audio/jawad-f8fbd29279.mp3"
+]
+},
+"الكود": {
+"f": [
+"audio/ghizlane-9fcc5a6d60.mp3"
+],
+"m": [
+"audio/hamid-9fcc5a6d60.mp3",
+"audio/jawad-9fcc5a6d60.mp3"
+]
+},
+"شنو الكود د الويفي": {
+"f": [
+"audio/ghizlane-51aa277228.mp3"
+],
+"m": [
+"audio/hamid-51aa277228.mp3",
+"audio/jawad-51aa277228.mp3"
+]
+},
+"كتب": {
+"f": [
+"audio/ghizlane-908b9e887a.mp3"
+],
+"m": [
+"audio/hamid-908b9e887a.mp3",
+"audio/jawad-908b9e887a.mp3"
 ]
 },
 "قرا": {
 "f": [
-"audio/sarah-93e1e4deb6.mp3",
-"audio/laura-93e1e4deb6.mp3"
+"audio/ghizlane-93e1e4deb6.mp3"
 ],
 "m": [
-"audio/george-93e1e4deb6.mp3"
+"audio/hamid-93e1e4deb6.mp3",
+"audio/jawad-93e1e4deb6.mp3"
 ]
 },
-"كرا": {
+"سمع": {
 "f": [
-"audio/sarah-5ef0c38ec8.mp3",
-"audio/laura-5ef0c38ec8.mp3"
+"audio/ghizlane-e3a47e0e66.mp3"
 ],
 "m": [
-"audio/george-5ef0c38ec8.mp3"
+"audio/hamid-e3a47e0e66.mp3",
+"audio/jawad-e3a47e0e66.mp3"
 ]
 },
-"قال": {
+"جاوبني": {
 "f": [
-"audio/sarah-dca6d999de.mp3",
-"audio/laura-dca6d999de.mp3"
+"audio/ghizlane-6df18a84a0.mp3"
 ],
 "m": [
-"audio/george-dca6d999de.mp3"
+"audio/hamid-6df18a84a0.mp3",
+"audio/jawad-6df18a84a0.mp3"
 ]
 },
-"كال": {
+"ما جاوبتينيش": {
 "f": [
-"audio/sarah-a7f3dba208.mp3",
-"audio/laura-a7f3dba208.mp3"
+"audio/ghizlane-6421d77948.mp3"
 ],
 "m": [
-"audio/george-a7f3dba208.mp3"
-]
-},
-"علم": {
-"f": [
-"audio/sarah-aa0db0809f.mp3",
-"audio/laura-aa0db0809f.mp3"
-],
-"m": [
-"audio/george-aa0db0809f.mp3"
-]
-},
-"ألم": {
-"f": [
-"audio/sarah-7deb4cdbf9.mp3",
-"audio/laura-7deb4cdbf9.mp3"
-],
-"m": [
-"audio/george-7deb4cdbf9.mp3"
-]
-},
-"عمل": {
-"f": [
-"audio/sarah-e9fa898f9b.mp3",
-"audio/laura-e9fa898f9b.mp3"
-],
-"m": [
-"audio/george-e9fa898f9b.mp3"
-]
-},
-"أمل": {
-"f": [
-"audio/sarah-60cd6c3d21.mp3",
-"audio/laura-60cd6c3d21.mp3"
-],
-"m": [
-"audio/george-60cd6c3d21.mp3"
-]
-},
-"خالي": {
-"f": [
-"audio/sarah-6dfd49bc23.mp3",
-"audio/laura-6dfd49bc23.mp3"
-],
-"m": [
-"audio/george-6dfd49bc23.mp3"
-]
-},
-"غير": {
-"f": [
-"audio/sarah-60303ab84c.mp3",
-"audio/laura-60303ab84c.mp3"
-],
-"m": [
-"audio/george-60303ab84c.mp3"
-]
-},
-"خير": {
-"f": [
-"audio/sarah-aba19462e9.mp3",
-"audio/laura-aba19462e9.mp3"
-],
-"m": [
-"audio/george-aba19462e9.mp3"
-]
-},
-"غاب": {
-"f": [
-"audio/sarah-cb14d65574.mp3",
-"audio/laura-cb14d65574.mp3"
-],
-"m": [
-"audio/george-cb14d65574.mp3"
-]
-},
-"خاب": {
-"f": [
-"audio/sarah-88e39c2ab9.mp3",
-"audio/laura-88e39c2ab9.mp3"
-],
-"m": [
-"audio/george-88e39c2ab9.mp3"
-]
-},
-"سيف": {
-"f": [
-"audio/sarah-a20d192b8c.mp3",
-"audio/laura-a20d192b8c.mp3"
-],
-"m": [
-"audio/george-a20d192b8c.mp3"
-]
-},
-"صيف": {
-"f": [
-"audio/sarah-d81e09eee8.mp3",
-"audio/laura-d81e09eee8.mp3"
-],
-"m": [
-"audio/george-d81e09eee8.mp3"
-]
-},
-"سور": {
-"f": [
-"audio/sarah-bcff065ed7.mp3",
-"audio/laura-bcff065ed7.mp3"
-],
-"m": [
-"audio/george-bcff065ed7.mp3"
+"audio/hamid-6421d77948.mp3",
+"audio/jawad-6421d77948.mp3"
 ]
 },
 "صور": {
 "f": [
-"audio/sarah-dd422aafdf.mp3",
-"audio/laura-dd422aafdf.mp3"
+"audio/ghizlane-dd422aafdf.mp3"
 ],
 "m": [
-"audio/george-dd422aafdf.mp3"
+"audio/hamid-dd422aafdf.mp3",
+"audio/jawad-dd422aafdf.mp3"
+]
+},
+"مسح": {
+"f": [
+"audio/ghizlane-0d97fd6e06.mp3"
+],
+"m": [
+"audio/hamid-0d97fd6e06.mp3",
+"audio/jawad-0d97fd6e06.mp3"
+]
+},
+"الرسالة": {
+"f": [
+"audio/ghizlane-bf04bed9b3.mp3"
+],
+"m": [
+"audio/hamid-bf04bed9b3.mp3",
+"audio/jawad-bf04bed9b3.mp3"
+]
+},
+"الخبار": {
+"f": [
+"audio/ghizlane-4c3f44da49.mp3"
+],
+"m": [
+"audio/hamid-4c3f44da49.mp3",
+"audio/jawad-4c3f44da49.mp3"
+]
+},
+"شنو خبارك": {
+"f": [
+"audio/ghizlane-ec0ad1cd4c.mp3"
+],
+"m": [
+"audio/hamid-ec0ad1cd4c.mp3",
+"audio/jawad-ec0ad1cd4c.mp3"
+]
+},
+"عمر ليا": {
+"f": [
+"audio/ghizlane-dc1ff8069b.mp3"
+],
+"m": [
+"audio/hamid-dc1ff8069b.mp3",
+"audio/jawad-dc1ff8069b.mp3"
+]
+},
+"تهرس ليا التيليفون": {
+"f": [
+"audio/ghizlane-cf7512e98b.mp3"
+],
+"m": [
+"audio/hamid-cf7512e98b.mp3"
+]
+},
+"الحانوت كيتحل فالتسعود": {
+"f": [
+"audio/ghizlane-8f683bda20.mp3"
+],
+"m": [
+"audio/hamid-8f683bda20.mp3"
+]
+},
+"تباع البارح": {
+"f": [
+"audio/ghizlane-a1899fe673.mp3"
+],
+"m": [
+"audio/hamid-a1899fe673.mp3"
+]
+},
+"عيطت ليك ما جاوبتينيش": {
+"f": [
+"audio/ghizlane-a309581dbe.mp3"
+],
+"m": [
+"audio/hamid-a309581dbe.mp3"
+]
+},
+"صيفط ليا العنوان": {
+"f": [
+"audio/ghizlane-2affcac98d.mp3"
+],
+"m": [
+"audio/hamid-2affcac98d.mp3"
+]
+},
+"ألو فين نتا عيطت ليك جوج د المرات": {
+"m": [
+"audio/hamid-8d725fe3ff.mp3"
+]
+},
+"ألو ما كنسمعكش مزيان أنا فالتران": {
+"f": [
+"audio/ghizlane-43cedc47d0.mp3"
+]
+},
+"إمتى غادي توصل": {
+"m": [
+"audio/hamid-cd1c6af2c8.mp3"
+]
+},
+"من بعد ساعة الباتري غادي يسالي": {
+"f": [
+"audio/ghizlane-5b6149a83f.mp3"
+]
+},
+"واخا غادي نتسناك حدا الباب": {
+"m": [
+"audio/hamid-45b2ed4249.mp3"
+]
+},
+"صيفط ليا العنوان فميساج عافاك": {
+"f": [
+"audio/ghizlane-239b743631.mp3"
+]
+},
+"دابا نصيفطو ليك و جيب معاك الشارجور": {
+"m": [
+"audio/hamid-ed91a5f422.mp3"
+]
+},
+"صافي نتلاقاو": {
+"f": [
+"audio/ghizlane-3f5632fd43.mp3"
+]
+},
+"متافق": {
+"f": [
+"audio/ghizlane-a3d8d64684.mp3"
+],
+"m": [
+"audio/hamid-a3d8d64684.mp3",
+"audio/jawad-a3d8d64684.mp3"
+]
+},
+"ما متافقش": {
+"f": [
+"audio/ghizlane-4161217c81.mp3"
+],
+"m": [
+"audio/hamid-4161217c81.mp3",
+"audio/jawad-4161217c81.mp3"
+]
+},
+"بالنسبة ليا": {
+"f": [
+"audio/ghizlane-82662e1f0f.mp3"
+],
+"m": [
+"audio/hamid-82662e1f0f.mp3",
+"audio/jawad-82662e1f0f.mp3"
+]
+},
+"ما كنضنش": {
+"f": [
+"audio/ghizlane-bf5d7934ee.mp3"
+],
+"m": [
+"audio/hamid-bf5d7934ee.mp3",
+"audio/jawad-bf5d7934ee.mp3"
+]
+},
+"أكيد": {
+"f": [
+"audio/ghizlane-5914532b36.mp3"
+],
+"m": [
+"audio/hamid-5914532b36.mp3",
+"audio/jawad-5914532b36.mp3"
+]
+},
+"معلوم": {
+"f": [
+"audio/ghizlane-7307062fb0.mp3"
+],
+"m": [
+"audio/hamid-7307062fb0.mp3",
+"audio/jawad-7307062fb0.mp3"
+]
+},
+"محال": {
+"f": [
+"audio/ghizlane-f449435ea2.mp3"
+],
+"m": [
+"audio/hamid-f449435ea2.mp3",
+"audio/jawad-f449435ea2.mp3"
+]
+},
+"ما تقلقش": {
+"f": [
+"audio/ghizlane-468cdbc8d7.mp3"
+],
+"m": [
+"audio/hamid-468cdbc8d7.mp3",
+"audio/jawad-468cdbc8d7.mp3"
+]
+},
+"ما عندي ما ندير": {
+"f": [
+"audio/ghizlane-dcb99617a7.mp3"
+],
+"m": [
+"audio/hamid-dcb99617a7.mp3",
+"audio/jawad-dcb99617a7.mp3"
+]
+},
+"شغلك هاداك": {
+"f": [
+"audio/ghizlane-30659b5f26.mp3"
+],
+"m": [
+"audio/hamid-30659b5f26.mp3",
+"audio/jawad-30659b5f26.mp3"
+]
+},
+"ماشي شغلي": {
+"f": [
+"audio/ghizlane-d652888da5.mp3"
+],
+"m": [
+"audio/hamid-d652888da5.mp3",
+"audio/jawad-d652888da5.mp3"
+]
+},
+"فهمتي غالط": {
+"f": [
+"audio/ghizlane-a907a2ffb0.mp3"
+],
+"m": [
+"audio/hamid-a907a2ffb0.mp3",
+"audio/jawad-a907a2ffb0.mp3"
+]
+},
+"هادي ماشي هضرة": {
+"f": [
+"audio/ghizlane-d4d49a60b3.mp3"
+],
+"m": [
+"audio/hamid-d4d49a60b3.mp3",
+"audio/jawad-d4d49a60b3.mp3"
+]
+},
+"باز": {
+"f": [
+"audio/ghizlane-fc30c6605b.mp3"
+],
+"m": [
+"audio/hamid-fc30c6605b.mp3",
+"audio/jawad-fc30c6605b.mp3"
+]
+},
+"أ صاحبي": {
+"f": [
+"audio/ghizlane-0f77607e2a.mp3"
+],
+"m": [
+"audio/hamid-0f77607e2a.mp3",
+"audio/jawad-0f77607e2a.mp3"
+]
+},
+"أ خويا": {
+"f": [
+"audio/ghizlane-2aa9e6d6f7.mp3"
+],
+"m": [
+"audio/hamid-2aa9e6d6f7.mp3",
+"audio/jawad-2aa9e6d6f7.mp3"
+]
+},
+"ناضي": {
+"f": [
+"audio/ghizlane-66e15b197a.mp3"
+],
+"m": [
+"audio/hamid-66e15b197a.mp3",
+"audio/jawad-66e15b197a.mp3"
+]
+},
+"هبيل": {
+"f": [
+"audio/ghizlane-d387e87add.mp3"
+],
+"m": [
+"audio/hamid-d387e87add.mp3",
+"audio/jawad-d387e87add.mp3"
+]
+},
+"كنضحك معاك": {
+"f": [
+"audio/ghizlane-b6a74b99cc.mp3"
+],
+"m": [
+"audio/hamid-b6a74b99cc.mp3",
+"audio/jawad-b6a74b99cc.mp3"
+]
+},
+"بالمعقول": {
+"f": [
+"audio/ghizlane-36e53729cd.mp3"
+],
+"m": [
+"audio/hamid-36e53729cd.mp3",
+"audio/jawad-36e53729cd.mp3"
+]
+},
+"متلا": {
+"f": [
+"audio/ghizlane-418c49d5ba.mp3"
+],
+"m": [
+"audio/hamid-418c49d5ba.mp3",
+"audio/jawad-418c49d5ba.mp3"
+]
+},
+"على الأقل": {
+"f": [
+"audio/ghizlane-74f1b5db89.mp3"
+],
+"m": [
+"audio/hamid-74f1b5db89.mp3",
+"audio/jawad-74f1b5db89.mp3"
+]
+},
+"كيف ما بغيتي": {
+"f": [
+"audio/ghizlane-25e0841d78.mp3"
+],
+"m": [
+"audio/hamid-25e0841d78.mp3",
+"audio/jawad-25e0841d78.mp3"
+]
+},
+"ما كاين مشكل": {
+"f": [
+"audio/ghizlane-14a5a70674.mp3"
+],
+"m": [
+"audio/hamid-14a5a70674.mp3",
+"audio/jawad-14a5a70674.mp3"
+]
+},
+"الله يعاون": {
+"f": [
+"audio/ghizlane-b6cf2bd94d.mp3"
+],
+"m": [
+"audio/hamid-b6cf2bd94d.mp3",
+"audio/jawad-b6cf2bd94d.mp3"
+]
+},
+"إلا كان عندي الوقت غادي نجي": {
+"f": [
+"audio/ghizlane-3fd5789b71.mp3"
+],
+"m": [
+"audio/hamid-3fd5789b71.mp3"
+]
+},
+"كون كان عندي الفلوس كون شريتها": {
+"f": [
+"audio/ghizlane-0e34188a47.mp3"
+],
+"m": [
+"audio/hamid-0e34188a47.mp3"
+]
+},
+"كون كنت فبلاصتك": {
+"f": [
+"audio/ghizlane-e3de76d4c8.mp3"
+],
+"m": [
+"audio/hamid-e3de76d4c8.mp3"
+]
+},
+"كون غير جيتي": {
+"f": [
+"audio/ghizlane-2bf4b01f18.mp3"
+],
+"m": [
+"audio/hamid-2bf4b01f18.mp3"
+]
+},
+"ما متافقش معاك": {
+"f": [
+"audio/ghizlane-4724381cbf.mp3"
+],
+"m": [
+"audio/hamid-4724381cbf.mp3"
+]
+},
+"بالنسبة ليا غالي بزاف": {
+"f": [
+"audio/ghizlane-7092d2617d.mp3"
+],
+"m": [
+"audio/hamid-7092d2617d.mp3"
+]
+},
+"كون كان عندي الفلوس كون مشيت نسكن فالعروبية": {
+"m": [
+"audio/hamid-f85f62684e.mp3"
+]
+},
+"بالمعقول شنو غادي تدير تما": {
+"f": [
+"audio/ghizlane-525d149529.mp3"
+]
+},
+"والو نرتاح هنا كاين بزاف د الصداع": {
+"m": [
+"audio/hamid-ce6c4c9caa.mp3"
+]
+},
+"ما متافقش معاك فالمدينة كاين كلشي": {
+"f": [
+"audio/ghizlane-2a128a6dce.mp3"
+]
+},
+"بالنسبة ليك أنا عييت من الطونوبيلات": {
+"m": [
+"audio/hamid-89d7422bd3.mp3"
+]
+},
+"على الأقل هنا كاينة الخدمة": {
+"f": [
+"audio/ghizlane-64d2fae8e3.mp3"
+]
+},
+"هادي بصح عندك الحق": {
+"m": [
+"audio/hamid-e1aeaab5eb.mp3"
+]
+},
+"يالاه نشربو شي أتاي و نكملو الهضرة": {
+"f": [
+"audio/ghizlane-479a014399.mp3"
+]
+},
+"فحم": {
+"f": [
+"audio/ghizlane-fc10757a22.mp3"
+],
+"m": [
+"audio/hamid-fc10757a22.mp3",
+"audio/jawad-fc10757a22.mp3"
+]
+},
+"فهم": {
+"f": [
+"audio/ghizlane-3e7ad5d528.mp3"
+],
+"m": [
+"audio/hamid-3e7ad5d528.mp3",
+"audio/jawad-3e7ad5d528.mp3"
+]
+},
+"حدّ": {
+"f": [
+"audio/ghizlane-95324ab2b1.mp3"
+],
+"m": [
+"audio/hamid-95324ab2b1.mp3",
+"audio/jawad-95324ab2b1.mp3"
+]
+},
+"هدّ": {
+"f": [
+"audio/ghizlane-c418ba2bb3.mp3"
+],
+"m": [
+"audio/hamid-c418ba2bb3.mp3",
+"audio/jawad-c418ba2bb3.mp3"
+]
+},
+"حال": {
+"f": [
+"audio/ghizlane-c99849f27f.mp3"
+],
+"m": [
+"audio/hamid-c99849f27f.mp3",
+"audio/jawad-c99849f27f.mp3"
+]
+},
+"خال": {
+"f": [
+"audio/ghizlane-d186bd9833.mp3"
+],
+"m": [
+"audio/hamid-d186bd9833.mp3",
+"audio/jawad-d186bd9833.mp3"
+]
+},
+"حيط": {
+"f": [
+"audio/ghizlane-93f6962933.mp3"
+],
+"m": [
+"audio/hamid-93f6962933.mp3",
+"audio/jawad-93f6962933.mp3"
+]
+},
+"خيط": {
+"f": [
+"audio/ghizlane-1ee0564708.mp3"
+],
+"m": [
+"audio/hamid-1ee0564708.mp3",
+"audio/jawad-1ee0564708.mp3"
+]
+},
+"خل": {
+"f": [
+"audio/ghizlane-7132b02cc8.mp3"
+],
+"m": [
+"audio/hamid-7132b02cc8.mp3",
+"audio/jawad-7132b02cc8.mp3"
+]
+},
+"قلب": {
+"f": [
+"audio/ghizlane-82f1b4b7d9.mp3"
+],
+"m": [
+"audio/hamid-82f1b4b7d9.mp3",
+"audio/jawad-82f1b4b7d9.mp3"
+]
+},
+"كلب": {
+"f": [
+"audio/ghizlane-ec0c56b3b9.mp3"
+],
+"m": [
+"audio/hamid-ec0c56b3b9.mp3",
+"audio/jawad-ec0c56b3b9.mp3"
+]
+},
+"كرا": {
+"f": [
+"audio/ghizlane-5ef0c38ec8.mp3"
+],
+"m": [
+"audio/hamid-5ef0c38ec8.mp3",
+"audio/jawad-5ef0c38ec8.mp3"
+]
+},
+"قال": {
+"f": [
+"audio/ghizlane-dca6d999de.mp3"
+],
+"m": [
+"audio/hamid-dca6d999de.mp3",
+"audio/jawad-dca6d999de.mp3"
+]
+},
+"كال": {
+"m": [
+"audio/hamid-a7f3dba208.mp3",
+"audio/jawad-a7f3dba208.mp3"
+]
+},
+"علم": {
+"f": [
+"audio/ghizlane-aa0db0809f.mp3"
+],
+"m": [
+"audio/hamid-aa0db0809f.mp3",
+"audio/jawad-aa0db0809f.mp3"
+]
+},
+"ألم": {
+"f": [
+"audio/ghizlane-7deb4cdbf9.mp3"
+],
+"m": [
+"audio/hamid-7deb4cdbf9.mp3",
+"audio/jawad-7deb4cdbf9.mp3"
+]
+},
+"عمل": {
+"f": [
+"audio/ghizlane-e9fa898f9b.mp3"
+],
+"m": [
+"audio/hamid-e9fa898f9b.mp3",
+"audio/jawad-e9fa898f9b.mp3"
+]
+},
+"أمل": {
+"f": [
+"audio/ghizlane-60cd6c3d21.mp3"
+],
+"m": [
+"audio/hamid-60cd6c3d21.mp3",
+"audio/jawad-60cd6c3d21.mp3"
+]
+},
+"خالي": {
+"f": [
+"audio/ghizlane-6dfd49bc23.mp3"
+],
+"m": [
+"audio/hamid-6dfd49bc23.mp3",
+"audio/jawad-6dfd49bc23.mp3"
+]
+},
+"غير": {
+"f": [
+"audio/ghizlane-60303ab84c.mp3"
+],
+"m": [
+"audio/hamid-60303ab84c.mp3",
+"audio/jawad-60303ab84c.mp3"
+]
+},
+"خير": {
+"f": [
+"audio/ghizlane-aba19462e9.mp3"
+],
+"m": [
+"audio/hamid-aba19462e9.mp3",
+"audio/jawad-aba19462e9.mp3"
+]
+},
+"غاب": {
+"m": [
+"audio/hamid-cb14d65574.mp3",
+"audio/jawad-cb14d65574.mp3"
+]
+},
+"خاب": {
+"f": [
+"audio/ghizlane-88e39c2ab9.mp3"
+],
+"m": [
+"audio/hamid-88e39c2ab9.mp3",
+"audio/jawad-88e39c2ab9.mp3"
+]
+},
+"سيف": {
+"m": [
+"audio/hamid-a20d192b8c.mp3",
+"audio/jawad-a20d192b8c.mp3"
+]
+},
+"صيف": {
+"f": [
+"audio/ghizlane-d81e09eee8.mp3"
+],
+"m": [
+"audio/hamid-d81e09eee8.mp3",
+"audio/jawad-d81e09eee8.mp3"
+]
+},
+"سور": {
+"f": [
+"audio/ghizlane-bcff065ed7.mp3"
+],
+"m": [
+"audio/hamid-bcff065ed7.mp3",
+"audio/jawad-bcff065ed7.mp3"
 ]
 },
 "سب": {
 "f": [
-"audio/sarah-00257fc306.mp3",
-"audio/laura-00257fc306.mp3"
+"audio/ghizlane-00257fc306.mp3"
 ],
 "m": [
-"audio/george-00257fc306.mp3"
+"audio/hamid-00257fc306.mp3",
+"audio/jawad-00257fc306.mp3"
 ]
 },
 "صب": {
 "f": [
-"audio/sarah-72b7cb0e34.mp3",
-"audio/laura-72b7cb0e34.mp3"
+"audio/ghizlane-72b7cb0e34.mp3"
 ],
 "m": [
-"audio/george-72b7cb0e34.mp3"
+"audio/hamid-72b7cb0e34.mp3",
+"audio/jawad-72b7cb0e34.mp3"
 ]
 },
 "تين": {
 "f": [
-"audio/sarah-98ec5b658b.mp3",
-"audio/laura-98ec5b658b.mp3"
+"audio/ghizlane-98ec5b658b.mp3"
 ],
 "m": [
-"audio/george-98ec5b658b.mp3"
+"audio/hamid-98ec5b658b.mp3",
+"audio/jawad-98ec5b658b.mp3"
 ]
 },
 "طين": {
 "f": [
-"audio/sarah-97e7ab15ca.mp3",
-"audio/laura-97e7ab15ca.mp3"
+"audio/ghizlane-97e7ab15ca.mp3"
 ],
 "m": [
-"audio/george-97e7ab15ca.mp3"
+"audio/hamid-97e7ab15ca.mp3",
+"audio/jawad-97e7ab15ca.mp3"
 ]
 },
 "تاب": {
 "f": [
-"audio/sarah-c81a98ffc1.mp3",
-"audio/laura-c81a98ffc1.mp3"
+"audio/ghizlane-c81a98ffc1.mp3"
 ],
 "m": [
-"audio/george-c81a98ffc1.mp3"
+"audio/hamid-c81a98ffc1.mp3",
+"audio/jawad-c81a98ffc1.mp3"
 ]
 },
 "طاب": {
 "f": [
-"audio/sarah-fea1da9bfe.mp3",
-"audio/laura-fea1da9bfe.mp3"
+"audio/ghizlane-fea1da9bfe.mp3"
 ],
 "m": [
-"audio/george-fea1da9bfe.mp3"
+"audio/hamid-fea1da9bfe.mp3",
+"audio/jawad-fea1da9bfe.mp3"
 ]
 }
 };
 const EAR_CLIPS = {
 "حنا": [
-"audio/laura-d2bf992b80.mp3"
+"audio/ghizlane-d2bf992b80.mp3",
+"audio/hamid-d2bf992b80.mp3",
+"audio/jawad-d2bf992b80.mp3"
 ],
 "هنا": [
-"audio/sarah-8f493b6134.mp3",
-"audio/laura-8f493b6134.mp3",
-"audio/george-8f493b6134.mp3"
+"audio/ghizlane-8f493b6134.mp3",
+"audio/jawad-8f493b6134.mp3"
+],
+"فحم": [
+"audio/jawad-fc10757a22.mp3"
 ],
 "فهم": [
-"audio/sarah-3e7ad5d528.mp3",
-"audio/laura-3e7ad5d528.mp3",
-"audio/george-3e7ad5d528.mp3"
+"audio/ghizlane-3e7ad5d528.mp3",
+"audio/hamid-3e7ad5d528.mp3",
+"audio/jawad-3e7ad5d528.mp3"
 ],
 "حدّ": [
-"audio/sarah-95324ab2b1.mp3",
-"audio/laura-95324ab2b1.mp3",
-"audio/george-95324ab2b1.mp3"
+"audio/ghizlane-95324ab2b1.mp3",
+"audio/hamid-95324ab2b1.mp3",
+"audio/jawad-95324ab2b1.mp3"
+],
+"هدّ": [
+"audio/ghizlane-c418ba2bb3.mp3",
+"audio/hamid-c418ba2bb3.mp3",
+"audio/jawad-c418ba2bb3.mp3"
 ],
 "حال": [
-"audio/george-c99849f27f.mp3"
+"audio/ghizlane-c99849f27f.mp3",
+"audio/hamid-c99849f27f.mp3",
+"audio/jawad-c99849f27f.mp3"
 ],
 "خال": [
-"audio/sarah-d186bd9833.mp3"
+"audio/ghizlane-d186bd9833.mp3",
+"audio/hamid-d186bd9833.mp3",
+"audio/jawad-d186bd9833.mp3"
 ],
 "حيط": [
-"audio/sarah-93f6962933.mp3",
-"audio/laura-93f6962933.mp3",
-"audio/george-93f6962933.mp3"
+"audio/ghizlane-93f6962933.mp3",
+"audio/hamid-93f6962933.mp3",
+"audio/jawad-93f6962933.mp3"
 ],
 "خيط": [
-"audio/sarah-1ee0564708.mp3",
-"audio/laura-1ee0564708.mp3",
-"audio/george-1ee0564708.mp3"
+"audio/ghizlane-1ee0564708.mp3",
+"audio/hamid-1ee0564708.mp3",
+"audio/jawad-1ee0564708.mp3"
 ],
 "حل": [
-"audio/sarah-fc4046c90f.mp3",
-"audio/george-fc4046c90f.mp3"
+"audio/ghizlane-fc4046c90f.mp3",
+"audio/hamid-fc4046c90f.mp3",
+"audio/jawad-fc4046c90f.mp3"
 ],
 "خل": [
-"audio/sarah-7132b02cc8.mp3",
-"audio/george-7132b02cc8.mp3"
+"audio/ghizlane-7132b02cc8.mp3",
+"audio/hamid-7132b02cc8.mp3",
+"audio/jawad-7132b02cc8.mp3"
 ],
 "قلب": [
-"audio/sarah-82f1b4b7d9.mp3",
-"audio/laura-82f1b4b7d9.mp3",
-"audio/george-82f1b4b7d9.mp3"
+"audio/ghizlane-82f1b4b7d9.mp3",
+"audio/hamid-82f1b4b7d9.mp3",
+"audio/jawad-82f1b4b7d9.mp3"
 ],
 "كلب": [
-"audio/sarah-ec0c56b3b9.mp3",
-"audio/laura-ec0c56b3b9.mp3",
-"audio/george-ec0c56b3b9.mp3"
+"audio/ghizlane-ec0c56b3b9.mp3",
+"audio/hamid-ec0c56b3b9.mp3",
+"audio/jawad-ec0c56b3b9.mp3"
+],
+"قرا": [
+"audio/ghizlane-93e1e4deb6.mp3",
+"audio/jawad-93e1e4deb6.mp3"
 ],
 "كرا": [
-"audio/sarah-5ef0c38ec8.mp3",
-"audio/laura-5ef0c38ec8.mp3",
-"audio/george-5ef0c38ec8.mp3"
+"audio/ghizlane-5ef0c38ec8.mp3",
+"audio/hamid-5ef0c38ec8.mp3",
+"audio/jawad-5ef0c38ec8.mp3"
 ],
 "قال": [
-"audio/sarah-dca6d999de.mp3",
-"audio/laura-dca6d999de.mp3",
-"audio/george-dca6d999de.mp3"
+"audio/hamid-dca6d999de.mp3",
+"audio/jawad-dca6d999de.mp3"
 ],
 "كال": [
-"audio/laura-a7f3dba208.mp3"
+"audio/hamid-a7f3dba208.mp3",
+"audio/jawad-a7f3dba208.mp3"
 ],
 "علم": [
-"audio/george-aa0db0809f.mp3"
+"audio/ghizlane-aa0db0809f.mp3",
+"audio/jawad-aa0db0809f.mp3"
 ],
 "ألم": [
-"audio/george-7deb4cdbf9.mp3"
+"audio/hamid-7deb4cdbf9.mp3",
+"audio/jawad-7deb4cdbf9.mp3"
 ],
 "عمل": [
-"audio/sarah-e9fa898f9b.mp3"
+"audio/ghizlane-e9fa898f9b.mp3",
+"audio/jawad-e9fa898f9b.mp3"
 ],
 "أمل": [
-"audio/sarah-60cd6c3d21.mp3",
-"audio/laura-60cd6c3d21.mp3",
-"audio/george-60cd6c3d21.mp3"
+"audio/ghizlane-60cd6c3d21.mp3",
+"audio/hamid-60cd6c3d21.mp3",
+"audio/jawad-60cd6c3d21.mp3"
 ],
 "غالي": [
-"audio/sarah-35142f13b1.mp3",
-"audio/laura-35142f13b1.mp3",
-"audio/george-35142f13b1.mp3"
+"audio/ghizlane-35142f13b1.mp3",
+"audio/hamid-35142f13b1.mp3",
+"audio/jawad-35142f13b1.mp3"
 ],
 "خالي": [
-"audio/sarah-6dfd49bc23.mp3",
-"audio/george-6dfd49bc23.mp3"
+"audio/ghizlane-6dfd49bc23.mp3",
+"audio/hamid-6dfd49bc23.mp3",
+"audio/jawad-6dfd49bc23.mp3"
 ],
 "غير": [
-"audio/sarah-60303ab84c.mp3",
-"audio/laura-60303ab84c.mp3",
-"audio/george-60303ab84c.mp3"
+"audio/ghizlane-60303ab84c.mp3",
+"audio/hamid-60303ab84c.mp3",
+"audio/jawad-60303ab84c.mp3"
 ],
 "خير": [
-"audio/laura-aba19462e9.mp3",
-"audio/george-aba19462e9.mp3"
+"audio/ghizlane-aba19462e9.mp3",
+"audio/hamid-aba19462e9.mp3",
+"audio/jawad-aba19462e9.mp3"
+],
+"غاب": [
+"audio/hamid-cb14d65574.mp3",
+"audio/jawad-cb14d65574.mp3"
 ],
 "خاب": [
-"audio/sarah-88e39c2ab9.mp3"
+"audio/ghizlane-88e39c2ab9.mp3",
+"audio/hamid-88e39c2ab9.mp3",
+"audio/jawad-88e39c2ab9.mp3"
+],
+"سيف": [
+"audio/hamid-a20d192b8c.mp3",
+"audio/jawad-a20d192b8c.mp3"
+],
+"صيف": [
+"audio/ghizlane-d81e09eee8.mp3",
+"audio/hamid-d81e09eee8.mp3"
 ],
 "سور": [
-"audio/sarah-bcff065ed7.mp3"
+"audio/ghizlane-bcff065ed7.mp3",
+"audio/hamid-bcff065ed7.mp3",
+"audio/jawad-bcff065ed7.mp3"
 ],
 "صور": [
-"audio/george-dd422aafdf.mp3"
+"audio/ghizlane-dd422aafdf.mp3",
+"audio/hamid-dd422aafdf.mp3",
+"audio/jawad-dd422aafdf.mp3"
 ],
 "سب": [
-"audio/sarah-00257fc306.mp3",
-"audio/laura-00257fc306.mp3",
-"audio/george-00257fc306.mp3"
+"audio/ghizlane-00257fc306.mp3",
+"audio/hamid-00257fc306.mp3",
+"audio/jawad-00257fc306.mp3"
+],
+"صب": [
+"audio/ghizlane-72b7cb0e34.mp3",
+"audio/hamid-72b7cb0e34.mp3",
+"audio/jawad-72b7cb0e34.mp3"
+],
+"طين": [
+"audio/hamid-97e7ab15ca.mp3",
+"audio/jawad-97e7ab15ca.mp3"
 ],
 "تاب": [
-"audio/laura-c81a98ffc1.mp3"
+"audio/ghizlane-c81a98ffc1.mp3",
+"audio/hamid-c81a98ffc1.mp3",
+"audio/jawad-c81a98ffc1.mp3"
+],
+"طاب": [
+"audio/ghizlane-fea1da9bfe.mp3",
+"audio/hamid-fea1da9bfe.mp3",
+"audio/jawad-fea1da9bfe.mp3"
 ]
 };

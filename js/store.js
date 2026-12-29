@@ -1,6 +1,6 @@
 // Course index, saved progress, dates and the learning model.
 "use strict";
-const APP_VERSION = "2.0.0";
+const APP_VERSION = "2.2.0";
 const KEY = "darija.v2", OLD_KEY = "darija.v1";
 
 // ---------- course ----------

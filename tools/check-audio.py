@@ -38,7 +38,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--retake", type=int, default=0); ap.add_argument("--below", type=float, default=0.55); a = ap.parse_args()
     key = os.environ.get("ELEVENLABS_API_KEY") or sys.exit("Set ELEVENLABS_API_KEY first.")
     done = json.load(open(OUT, encoding="utf8")) if os.path.exists(OUT) else {}
-    voices = {t: v[0] for s in ma.SETS.values() for t, v in s.items()}
+    voices = {t: v for s in ma.SETS.values() for t, v in s.items()}
     clips = [(t, k, text, ma.path_for(t, k)) for k, (text, _) in ma.texts().items() for t in voices if os.path.exists(os.path.join(ROOT, ma.path_for(t, k)))]
     done = {f: done[f] for *_, f in clips if f in done}
     def one(c):
@@ -47,7 +47,7 @@ def main():
         if not best: t = hear(key, data); best = [len(data), t, similarity(k, t)]
         for _ in range(a.retake):
             if best[2] >= a.below or re.search(r"\d", best[1]): break    # digits mean it understood a number
-            data = ma.tts(key, voices[tag], text); t = hear(key, data); s = similarity(k, t)
+            data = ma.tts(key, voices[tag][0], text, voices[tag][3]); t = hear(key, data); s = similarity(k, t)
             if s > best[2]: open(full, "wb").write(data); best = [len(data), t, s]
         return f, best
     with concurrent.futures.ThreadPoolExecutor(6) as ex:
