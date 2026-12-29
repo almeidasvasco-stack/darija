@@ -45,19 +45,19 @@ const server = http.createServer((q, r) => { let f = decodeURIComponent(q.url.sp
       assert(k.has("end")); assert.equal(r.met, r.want); assert.deepEqual(r.bad, []); assert.equal(r.ses, null); assert.equal(r.done, 1); assert.equal(r.streak, 1);
       await p.click("#ok"); assert.equal(await p.locator("#run.on").count(), 0); assert.deepEqual(p.errors, []);
     })),
-    () => test("60 days in a row: reviews stay manageable and the course finishes", async () => {
-      const p = await open(); const r = await p.evaluate(() => {
+    ...[[20, 170], [30, 100], [45, 70]].map(([min, days]) => () => test(`${days} days of ${min} minutes: reviews stay manageable and the course finishes`, async () => {
+      const p = await open(); const r = await p.evaluate(([min, days]) => {
         const real = Date, log = []; let now = real.now(); window.Date = class extends real { constructor(...a) { a.length ? super(...a) : super(now); } static now() { return now; } };
-        S.settings.minutes = 20; let stuck = 0;
-        for (let d = 0; d < 60; d++) {
-          const st = dailySteps(20); log.push([st.filter(s => s.k === "rev").length, st.filter(s => s.k === "new").length]);
+        S.settings.minutes = min; let stuck = 0, finished = 0;
+        for (let d = 0; d < days; d++) {
+          const st = dailySteps(min); log.push([st.filter(s => s.k === "rev").length, st.filter(s => s.k === "new").length]);
           for (const s of st) { if (s.k === "new") S.cards[s.id] = { seen: dayStr() }; else if (s.k === "rev" || s.k === "chk") gradeItem(s.id, s.skill, Math.random() < .1 ? 1 : 3); else if (s.k === "rule") S.pat[s.u] = { n: 1, ok: 1 }; }
-          if (st.length < 5) stuck++; now += 864e5;
+          if (st.length < 5) stuck++; if (!finished && learned().length === ITEMS.length) finished = d + 1; now += 864e5;
         }
-        window.Date = real; return { log, met: learned().length, stuck, all: ITEMS.length, say: canSay().length };
-      });
-      console.log("       reviews/new by day:", r.log.filter((_, i) => i % 6 === 0).map(x => x.join("/")).join("  "), "| met", r.met, "of", r.all, "| can say", r.say); assert.equal(r.stuck, 0); assert(r.met > 200);
-    }),
+        window.Date = real; return { log, met: learned().length, stuck, all: ITEMS.length, say: canSay().length, finished };
+      }, [min, days]);
+      console.log("       reviews/new by day:", r.log.filter((_, i) => i % 10 === 0).map(x => x.join("/")).join("  "), "| met", r.met, "of", r.all, "| can say", r.say, "| all met on day", r.finished); assert.equal(r.stuck, 0); assert(r.finished);
+    })),
     () => test("leave in the middle, reload, continue", async () => {
       const p = await open(); await p.click("#start"); await play(p, 12).catch(() => {}); const i = await p.evaluate(() => R.i); assert(i > 0); await p.click("#quit"); await p.reload();
       assert.match(await p.textContent("#start"), /Continue/); await p.click("#start"); assert.equal(await p.evaluate(() => R.i), i); await p.goBack(); assert.equal(await p.evaluate(() => R), null); assert.deepEqual(p.errors, []);
